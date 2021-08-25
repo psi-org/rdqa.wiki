@@ -1,4 +1,4 @@
-# Use cases
+# Use case
 where and when to use
 
 # Where does RDQA fits in your M&E plan
