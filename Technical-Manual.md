@@ -104,6 +104,7 @@ The next tables show the configuration required to set up the base program withi
 |Description of due date||
 ### Stage Data Elements
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
+
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 ||||||||
