@@ -49,6 +49,18 @@ The next tables show the configuration required to set up the base program withi
 
 ### Enrollment Details
 
+|**Enrollment Details**|**Value**|
+|------------|-----------|
+|Alloq future enrollment dates|No|
+|Allow future incident dates|No|
+|Code|No|
+|Color|#00ACC1|
+|Icon|Custom icon|
+|Description|-|
+|Tracked Entity Type|Assessment|
+|Category Combination|None|
+|Display front page list|Yes|
+
 ### Tracked Entity Attributes
 
 ### Program Attributes
