@@ -16,9 +16,9 @@ RDQA is a tracker program with three stages as shown in the next table.
 
 |Stage|Description|
 |------------|-----------|
-|Data Verification|Description of this phase I have not written yet|
-|M&E Assessment|Description of this phase I have not written yet|
-|Action Plan|Description of this phase I have not written yet|
+|Data Verification|Description I have not written yet|
+|M&E Assessment|Description I have not written yet|
+|Action Plan|Description I have not written yet|
 
 This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
 
@@ -110,6 +110,12 @@ The next tables show the configuration required to set up the base program withi
 ||||||||
 
 ### Stage Attributes
+|**Attribute Details**||**Notes**|
+|------------|-----------|-----------|
+|Code|||
+|Expected Value|||
+|Value in program stage|||
+
 #### HeaderTitle
 
 ## Stage: M&E System Assessment
