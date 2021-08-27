@@ -129,6 +129,9 @@ The next tables show the configuration required to set up the base program withi
 |Description of report date||
 |Description of due date||
 ### Stage Data Elements
+|**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
+|------------|-----------|-----------|-----------|-----------|-----------|-----------|
+||||||||
 
 ## Stage: Action Plan
 ### Stage Details
