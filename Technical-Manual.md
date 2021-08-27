@@ -51,3 +51,5 @@ The next tables show the configuration required to set up the base program withi
 
 ### Tracked Entity Attributes
 
+### Program Attributes
+#### PRG Program Type
