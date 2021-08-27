@@ -20,7 +20,7 @@ RDQA is a tracker program with three stages as shown in the next table.
 |M&E Assessment|Description of this phase I have not written yet|
 |Action Plan|Description of this phase I have not written yet|
 
-This technical guide provides the configuration required to create the default version of the app. To know more about how to make additional changes it, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
+This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
 
 ## Program
 
@@ -71,10 +71,17 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Reporting Period End|Date|No|Yes|-|No|
 |RDQA - Reporting Period (Concatenate)|Date|Yes|No|-|No|
 
-
-
 ### Program Attributes
 #### PRG Program Type
+
+|**Attribute Details**|**Value**|**Notes**|
+|------------|-----------|-----------|
+|Code|PROGRAM_TYPE|This code syntax is for backwards compatibility with HNQIS 1.X|
+|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event.
+RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.|
+
+
+ 
 
 ## Stage: Data Verification
 ### Stage Details
