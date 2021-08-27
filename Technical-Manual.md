@@ -23,7 +23,7 @@ RDQA is a tracker program with three stages as shown in the next table.
 |M&E Assessment|valor 2|
 |Action Plan|valor 2|
 
-This technical guide provides the default version of the app. To know more about how to configure it, please refer to: [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual)
+This technical guide provides the steps to create the default version of the app. To know more about how to configure it, please refer to: [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual)
 
 
 
