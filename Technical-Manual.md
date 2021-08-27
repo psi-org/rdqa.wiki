@@ -49,9 +49,9 @@ askdaksd
 
 ```
 
-|encabezado 1|otro titulo|
+|e|o|
 |------------|-----------|
-|valor 1|valor 2|
+|||
 
 HTML
 
