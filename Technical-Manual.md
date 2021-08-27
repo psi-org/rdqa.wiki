@@ -54,4 +54,30 @@ The next tables show the configuration required to set up the base program withi
 ### Program Attributes
 #### PRG Program Type
 
-## 
+## Stage: Data Verification
+### Stage Details
+### Stage Data Elements
+### Stage Attributes
+#### HeaderTitle
+
+## Stage: M&E System Assessment
+### Stage Details
+### Stage Data Elements
+
+## Stage: Action Plan
+### Stage Details
+### Stage Data Elements
+### Stage Attributes
+#### HeaderTitle
+
+## Attributes
+
+## Translations
+
+## Program Rules
+
+## Analytics 
+### Program Indicators
+### Dashboards
+#### RDQA Dashboard
+#### RDQA Data Quality Score
