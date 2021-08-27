@@ -5,8 +5,8 @@
 ## RDQA Excel Templates 
 The RDQA configuration excel file is available in 4 languages: 
 
-[English](https://teams.microsoft.com/l/file/1A0B4D31-EEAF-471F-BF5D-AA329A4C2208?tenantId=cd9cb8ec-e621-472a-979a-549ab5ba2470&fileType=xlsx&objectUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp%2FShared%20Documents%2FRDQA%20feedback%2FRDQA%20Tool_template_v1.xlsx&baseUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp&serviceName=teams&threadId=19:e382845f2f9f46d6a397b90701cede90@thread.skype&groupId=919ab59d-4aec-426a-8b9d-9a1c6925429b);
-[Spanish]
+[English](https://teams.microsoft.com/l/file/1A0B4D31-EEAF-471F-BF5D-AA329A4C2208?tenantId=cd9cb8ec-e621-472a-979a-549ab5ba2470&fileType=xlsx&objectUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp%2FShared%20Documents%2FRDQA%20feedback%2FRDQA%20Tool_template_v1.xlsx&baseUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp&serviceName=teams&threadId=19:e382845f2f9f46d6a397b90701cede90@thread.skype&groupId=919ab59d-4aec-426a-8b9d-9a1c6925429b)
+[Spanish](https://teams.microsoft.com/l/file/C1D8EB2F-0505-4FD1-A11D-306A350D9BFD?tenantId=cd9cb8ec-e621-472a-979a-549ab5ba2470&fileType=xlsx&objectUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp%2FShared%20Documents%2FRDQA%20prototype%2FTranslations%2FHerramienta%20RDQA%20Formato%20en%20espa%C3%B1ol.xlsx&baseUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp&serviceName=teams&threadId=19:23723806ac994a1884b42a0b86f060e3@thread.skype&groupId=919ab59d-4aec-426a-8b9d-9a1c6925429b)
 [French]
 [Portuguese]
 
