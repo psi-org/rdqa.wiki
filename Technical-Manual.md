@@ -10,7 +10,7 @@ The RDQA configuration excel file is available in 4 languages:
 * [French]
 * [Portuguese]
 
-## Metadata Management 
+# Metadata Management 
 
 RDQA is a tracker program with three stages as shown in the next table.
 
@@ -53,3 +53,5 @@ The next tables show the configuration required to set up the base program withi
 
 ### Program Attributes
 #### PRG Program Type
+
+## 
