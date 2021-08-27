@@ -25,7 +25,7 @@ This technical guide provides the configuration required to create the default v
 ## Program
 ### Program details
 
-The next table shows the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to (Missing this side of the guide)[https://en.wikipedia.org/wiki/List_of_cheeses]
+The next table shows the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this side of the guide](https://en.wikipedia.org/wiki/List_of_cheeses)
 
 |encabezado 1|otro titulo|
 |------------|-----------|
