@@ -66,10 +66,10 @@ The next tables show the configuration required to set up the base program withi
 |**Name**|**Value**|**Display in list**|**Mandatory**|**Option set**|**Searchable**|
 |------------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
-|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
-|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
-|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
-|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+|RDQA - OrgUnit|Text|Yes|No|-|No|
+|RDQA - Reporting Period Start|Date|No|Yes|-|No|
+|RDQA - Reporting Period End|Date|No|Yes|-|No|
+|RDQA - Reporting Period (Concatenate)|Date|Yes|No|-|No|
 
 
 
