@@ -22,6 +22,11 @@ RDQA is a tracker program with three stages as shown in the next table.
 
 This technical guide provides the configuration required to create the default version of the app. To know more about how to make additional changes it, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
 
+## Program
+### Program details
+
+The next table shows the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to (Missing this side of the guide)[]
+
 |encabezado 1|otro titulo|
 |------------|-----------|
 |valor 1|valor 2|
