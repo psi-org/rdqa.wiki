@@ -23,9 +23,10 @@ RDQA is a tracker program with three stages as shown in the next table.
 This technical guide provides the configuration required to create the default version of the app. To know more about how to make additional changes it, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
 
 ## Program
-### Program details
 
-The next table shows the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
+The next tables show the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
+
+### Program details
 
 |**Program details**|**Value**|
 |------------|-----------|
@@ -46,39 +47,7 @@ The next table shows the configuration required to set up the base program withi
 |Minimum number of attributes required to search|1|
 |Maximum number of tracked entity instances to return in search|0|
 
+### Enrollment Details
 
+### Tracked Entity Attributes
 
-
-
-This will help me later
-#TITULO 1
-## TITULO 2
-### TITULO 3
-
-[Titulo 1](https://github.com/psi-mis/LOCator_web-app/wiki/gsheet-overview)
-
-****__
-`sakdjaklsdjksdjakdls`
-
-```
-askld
-askdaksda
-asdkaskldas
-askdaksd
-
-```
-
-|e|o|
-|------------|-----------|
-|||
-
-HTML
-
-* 
-
-1.
- 
-> Note
-
-
-***
