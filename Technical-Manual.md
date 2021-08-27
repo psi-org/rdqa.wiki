@@ -33,8 +33,22 @@ The next table shows the configuration required to set up the base program withi
 |Short name|RDQA|
 |Code|-|
 |Color|#00ACC1|
-|valor 1|valor 2|
-|valor 1|valor 2|
+|Icon|Custom icon|
+|Description|-|
+|Tracked Entity Type|Assessment|
+|Category Combination|None|
+|Display front page list|Yes|
+|First front page list|No|
+|Access level|Open|
+|Completed events expiry days|0|
+|Expiry period type|NA|
+|Expiry days|0|
+|Minimum number of attributes required to search|1|
+|Maximum number of tracked entity instances to return in search|0|
+
+
+
+
 
 This will help me later
 #TITULO 1
