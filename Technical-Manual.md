@@ -51,15 +51,15 @@ The next tables show the configuration required to set up the base program withi
 
 |**Enrollment Details**|**Value**|
 |------------|-----------|
-|Alloq future enrollment dates|No|
+|Allow future enrollment dates|No|
 |Allow future incident dates|No|
-|Code|No|
-|Color|#00ACC1|
-|Icon|Custom icon|
-|Description|-|
-|Tracked Entity Type|Assessment|
-|Category Combination|None|
-|Display front page list|Yes|
+|Only enroll once (per tracked entity instance lifetime)|No|
+|Show incident date|No|
+|Description of incident date|NA|
+|Description of Enrollment date|-|
+|Ignore overdue events|No|
+|Feature type|NA|
+|Related Program|-|
 
 ### Tracked Entity Attributes
 
