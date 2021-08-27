@@ -77,9 +77,9 @@ The next tables show the configuration required to set up the base program withi
 |**Attribute Details**|**Value**|**Notes**|
 |------------|-----------|-----------|
 |Code|PROGRAM_TYPE|This code syntax is for backwards compatibility with HNQIS 1.X|
-|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.|
+|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. <br> RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.|
 
->Work this later, not sure how to make it edible since, despite using the right format, all text
+>Will come back later for PRG due to long description
  
 
 ## Stage: Data Verification
