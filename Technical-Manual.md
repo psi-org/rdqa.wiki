@@ -84,22 +84,74 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Details
 |**Program stage settings**|**Value**|
 |------------|-----------|
-|||
-|||
-|||
-|||
-|||
-|||
+|Name||
+|Color||
+|Icon||
+|Description||
+|Scheduled days from start||
+|Repeatable||
+|Period Type||
+|Display Generate event box when completed?||
+|Standard intervals days||
+|Auto-generated event||
+|Block data entry form after completed||
+|Ask user to complete program when stage is complete||
+|Ask user to create new event when stage is complete||
+|Generate events based on enrolment date||
+|Hide due date||
+|Feature Type||
+|Description of report date||
+|Description of due date||
 ### Stage Data Elements
 ### Stage Attributes
 #### HeaderTitle
 
 ## Stage: M&E System Assessment
 ### Stage Details
+|**Program stage settings**|**Value**|
+|------------|-----------|
+|Name||
+|Color||
+|Icon||
+|Description||
+|Scheduled days from start||
+|Repeatable||
+|Period Type||
+|Display Generate event box when completed?||
+|Standard intervals days||
+|Auto-generated event||
+|Block data entry form after completed||
+|Ask user to complete program when stage is complete||
+|Ask user to create new event when stage is complete||
+|Generate events based on enrolment date||
+|Hide due date||
+|Feature Type||
+|Description of report date||
+|Description of due date||
 ### Stage Data Elements
 
 ## Stage: Action Plan
 ### Stage Details
+|**Program stage settings**|**Value**|
+|------------|-----------|
+|Name||
+|Color||
+|Icon||
+|Description||
+|Scheduled days from start||
+|Repeatable||
+|Period Type||
+|Display Generate event box when completed?||
+|Standard intervals days||
+|Auto-generated event||
+|Block data entry form after completed||
+|Ask user to complete program when stage is complete||
+|Ask user to create new event when stage is complete||
+|Generate events based on enrolment date||
+|Hide due date||
+|Feature Type||
+|Description of report date||
+|Description of due date||
 ### Stage Data Elements
 ### Stage Attributes
 #### HeaderTitle
