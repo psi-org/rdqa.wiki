@@ -77,13 +77,19 @@ The next tables show the configuration required to set up the base program withi
 |**Attribute Details**|**Value**|**Notes**|
 |------------|-----------|-----------|
 |Code|PROGRAM_TYPE|This code syntax is for backwards compatibility with HNQIS 1.X|
-|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. <br> RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.|
-
->Will come back later for PRG due to long description
- 
+|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. <br> RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.| 
 
 ## Stage: Data Verification
+> I do not have access to the indicators, donors, projects xlsx file
 ### Stage Details
+|**Program stage settings**|**Value**|
+|------------|-----------|
+|||
+|||
+|||
+|||
+|||
+|||
 ### Stage Data Elements
 ### Stage Attributes
 #### HeaderTitle
