@@ -66,6 +66,12 @@ The next tables show the configuration required to set up the base program withi
 |**Name**|**Value**|**Display in list**|**Mandatory**|**Option set**|**Searchable**|
 |------------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+|RDQA - Health Area|Text|Yes|Yes|RDQA-Heatlh Areas|Yes|
+
+
 
 ### Program Attributes
 #### PRG Program Type
