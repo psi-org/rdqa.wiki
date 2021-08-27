@@ -27,12 +27,12 @@ This technical guide provides the configuration required to create the default v
 
 The next table shows the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
 
-|encabezado 1|otro titulo|
+|**Program details**|**Value**|
 |------------|-----------|
-|valor 1|valor 2|
-|valor 1|valor 2|
-|valor 1|valor 2|
-|valor 1|valor 2|
+|Name|RDQA Program|
+|Short name|RDQA|
+|Code|-|
+|Color|#00ACC1|
 |valor 1|valor 2|
 |valor 1|valor 2|
 
