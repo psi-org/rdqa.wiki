@@ -110,14 +110,13 @@ The next tables show the configuration required to set up the base program withi
 ||||||||
 
 ### Stage Attributes
+
+#### HeaderTitle
 |**Attribute Details**||**Notes**|
 |------------|-----------|-----------|
 |Code|||
 |Expected Value|||
 |Value in program stage|||
-
-#### HeaderTitle
-
 ## Stage: M&E System Assessment
 ### Stage Details
 |**Program stage settings**|**Value**|
@@ -174,6 +173,11 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Attributes
 
 #### HeaderTitle
+|**Attribute Details**||**Notes**|
+|------------|-----------|-----------|
+|Code|||
+|Expected Value|||
+|Value in program stage|||
 
 ## Attributes
 
