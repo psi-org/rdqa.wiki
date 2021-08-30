@@ -276,7 +276,7 @@ The next tables show the configuration required to set up the base program withi
 
 ## Attributes
 |**Object**|**Attribute name**|**Attribute code**|**Description**|**Value**|
-|------------|-----------|-----------|-----------|-----------|-----------|-----------|
+|------------|-----------|-----------|-----------|-----------|
 |Program|PRG Program Type|PROGRAM_TYPE|For TEI landing page, it shows Feedback tab, and feedback handles multi events|RDQA|
 |Program Stage|HeaderTitle|HeaderTitle|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|
 |Data Element|FeedbackText|FeedbackText|Controls the text displayed in the feedback tab|Markdown text
