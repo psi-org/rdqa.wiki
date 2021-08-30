@@ -173,7 +173,7 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Attributes
 
 #### HeaderTitle
-|**Attribute Details**|**Notes**|
+|**Attribute Details**||**Notes**|
 |------------|-----------|-----------|
 |Code|HeaderTitle||
 |Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
@@ -183,28 +183,36 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Details
 |**Program stage settings**|**Value**|
 |------------|-----------|
-|Name||
-|Color||
-|Icon||
-|Description||
-|Scheduled days from start||
-|Repeatable||
-|Period Type||
-|Display Generate event box when completed?||
-|Standard intervals days||
-|Auto-generated event||
-|Block data entry form after completed||
-|Ask user to complete program when stage is complete||
-|Ask user to create new event when stage is complete||
-|Generate events based on enrolment date||
-|Hide due date||
-|Feature Type||
-|Description of report date||
-|Description of due date||
+|Name|M&E System Assessment|
+|Color|#B0BEC5|
+|Icon|magnifying glass positive|
+|Description|-|
+|Scheduled days from start|0|
+|Repeatable|No|
+|Period Type|-|
+|Display Generate event box when completed?|No|
+|Standard intervals days|-|
+|Auto-generated event|Yes|
+|Open data entry form after enrollment|Yes|
+|Report data to use|Enrollment Date|
+|Block data entry form after completed|No|
+|Ask user to complete program when stage is complete|No|
+|Ask user to create new event when stage is complete|No|
+|Generate events based on enrolment date|No|
+|Hide due date|No|
+|Feature Type|None|
+|Description of report date|-|
+|Description of due date|-|
+
 ### Stage Data Elements
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
-||||||||
+|RDQA - Assessment - Assessed Staff|Assessed Staff|LONG_TEXT|No|-|No|Assessment (1/2)|
+|RDQA - Assessment - Assessment Team|Assessment Team|LONG_TEXT|No|-|No|Assessment (1/2)|
+|RDQA - Assessment - instructions1 2|INSTRUCTIONS TO THE QUALITY OFFICER|LONG_TEXT|No|-|No|Assessment (1/2)|
+|RDQA - Assessment - Explain data usage 2|1.9 Staff explain data use correctly|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - Explain indicators 2|1.1 Staff explained indicator correctly|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
+
 
 ## Stage: Action Plan
 ### Stage Details
