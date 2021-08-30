@@ -234,38 +234,54 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Details
 |**Program stage settings**|**Value**|
 |------------|-----------|
-|Name||
-|Color||
-|Icon||
-|Description||
-|Scheduled days from start||
-|Repeatable||
-|Period Type||
-|Display Generate event box when completed?||
-|Standard intervals days||
-|Auto-generated event||
-|Block data entry form after completed||
-|Ask user to complete program when stage is complete||
-|Ask user to create new event when stage is complete||
-|Generate events based on enrolment date||
-|Hide due date||
-|Feature Type||
-|Description of report date||
-|Description of due date||
+|Name|Action Plan|
+|Color|#607D8B|
+|Icon|Edit clinical file|
+|Description|-|
+|Scheduled days from start|0|
+|Repeatable|Yes|
+|Period Type|-|
+|Display Generate event box when completed?|No|
+|Standard intervals days|-|
+|Auto-generated event|Yes|
+|Open data entry form after enorllment|Yes|
+|Report date to use|Enrollment Date|
+|Block data entry form after completed|No|
+|Ask user to complete program when stage is complete|No|
+|Ask user to create new event when stage is complete|No|
+|Generate events based on enrolment date|No|
+|Hide due date|No|
+|Feature Type|None|
+|Description of report date|-|
+|Description of due date|-|
+
 ### Stage Data Elements
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
-||||||||
+|RDQA - ActionPlan - ActionPoint 2|Action Point|LONG_TEXT|No||No|-|
+|RDQA - ActionPlan - Priority 2|Priority level|TEXT|No|RDQA - Priority level|No|-|
+|RDQA - ActionPlan - Status 2|Status|TEXT|No|RDQA – Status|No|-|
+|RDQA - ActionPlan - Timeline 2|Timeline|DATE|No||No|-|
+|RDQA - ActionPlan - keyIssue 2|Action Item|LONG_TEXT|No||No|-|
+|RDQA - ActionPlan - responsible 2|Person(s) responsible|TEXT|No||No|-|
+
 ### Stage Attributes
 
 #### HeaderTitle
 |**Attribute Details**||**Notes**|
 |------------|-----------|-----------|
-|Code|||
-|Expected Value|||
-|Value in program stage|||
+|Code|HeaderTitle||
+|Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
+|Value in program stage|{{VPtL2UuAxwm}}||
 
 ## Attributes
+|**Object**|**Attribute name**|**Attribute code**|**Description**|**Value**|
+|------------|-----------|-----------|-----------|-----------|-----------|-----------|
+|Program|PRG Program Type|PROGRAM_TYPE|For TEI landing page, it shows Feedback tab, and feedback handles multi events|RDQA|
+|Program Stage|HeaderTitle|HeaderTitle|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|
+|Data Element|FeedbackText|FeedbackText|Controls the text displayed in the feedback tab|Markdown text
+Accepts bolds, italics and hyperlinks|
+|Data Element|FeedbackOrder|FeedbackOrder|Controls the order and indenting, as well as hide/ show (hides if null/ blank)|1<br>1.1<br>1.2..|
 
 ## Translations
 
