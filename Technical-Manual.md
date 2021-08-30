@@ -296,6 +296,11 @@ The next tables show the configuration required to set up the base program withi
 |PR27 - Recount Doc Source|`d2:hasValue('P1 Docs')`<br>`d2:hasValue('P2 Docs')`<br>`d2:hasValue('P3 Docs')`|`Assign value: #{P1 Docs} + #{P2 Docs} + #{P3 Docs}`<br>`to field RDQA - Accuracy - RecountSourceDocs 2`|
 |PR04 - case1 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports]|`d2:hasValue('RecountSourceDocs')`<br>` && d2:hasValue('RecountMISPlatform')`<br>` && #{RecountSourceDocs} == 0 && #{RecountMISPlatform} > 0`|`Assign value: #{RecountMISPlatform} * 100`<br>` to field RDQA - Accuracy - DocsvsMISPlatform 2`|
 |PR18 - case3 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSourceDocs')`<br>`&& d2:hasValue('RecountMISPlatform')`<br>`&& #{RecountSourceDocs} > 0 `<br>`&& (#{RecountSourceDocs} < #{RecountMISPlatform})`<br>`&& ((#{RecountMISPlatform} /#{RecountSourceDocs}) < 2)`|`Assign value: 200-((#{RecountMISPlatform}*100) /#{RecountSourceDocs})`<br>`to field RDQA - Accuracy - DocsvsMISPlatform - Variation 2`|
+|PR41 - Health Area 'MAL'|`A{healthArea} == 'MAL'`|`Show option group: RDQA- Malaria on RDQA - Indicator - Indicator 2`|
+|PR46 - Hide DE Other FP|`#{indicatorOPT} != 'FPOth'`|`Hide field: RDQA - Indicator - Other FP
+`|
+|PR31- Display OU|`true`|`Assign value: V{orgunit_code} to field RDQA - OrgUnit`|
+|PR09 - case3 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports]|`(d2:hasValue('RecountSummaryReport')`<br>`&& d2:hasValue('RecountMISPlatform'))`<br>&& #{RecountSummaryReport} > 0`<br>`&& #{RecountMISPlatform} >= 0`|`Assign value: (#{RecountMISPlatform} /#{RecountSummaryReport}) *100`<br>`to field RDQA - Accuracy - SummaryReportsvsMISPlatform 2`|
 
 
 >Will remove the || sign from the condition on PR30 and PR27 but will ask later for it.
