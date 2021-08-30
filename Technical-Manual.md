@@ -176,12 +176,9 @@ The next tables show the configuration required to set up the base program withi
 |**Attribute Details**||**Notes**|
 |------------|-----------|-----------|
 |Code|HeaderTitle||
-|Expected Value|Possible values:
-{{DEid.displayName}
-{{DEid.name}}
-{{DEid.code}}
-Example: {{o2rsyUSwyCX.displayName}}||
-|Value in program stage|||
+|Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
+|Value in program stage|{{o2rsyUSwyCX.displayName}}||
+
 ## Stage: M&E System Assessment
 ### Stage Details
 |**Program stage settings**|**Value**|
