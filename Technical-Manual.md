@@ -173,7 +173,7 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Attributes
 
 #### HeaderTitle
-|**Attribute Details**||**Notes**|
+|**Attribute Details**|**Notes**|
 |------------|-----------|-----------|
 |Code|HeaderTitle||
 |Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
