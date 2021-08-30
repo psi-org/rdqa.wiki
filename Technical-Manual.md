@@ -292,7 +292,7 @@ The next tables show the configuration required to set up the base program withi
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
-|PR30- Display Reporting Period|d2:hasValue('periodEnd')<br>||<br>d2:hasValue('periodStart')|Assign value:d2:concatenate( A{periodStart}, ' - ',A{periodEnd}) to field RDQA - Reporting Period (Concatenate)|
+|PR30- Display Reporting Period|`d2:hasValue('periodEnd')`<br>`||`<br>d2:hasValue('periodStart')`|`Assign value:d2:concatenate( A{periodStart}, ' - ',A{periodEnd}) to field RDQA - Reporting Period (Concatenate)`|
 
 >Not sure how to workaround this
 
