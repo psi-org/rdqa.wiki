@@ -284,7 +284,11 @@ The next tables show the configuration required to set up the base program withi
 
 ## Translations
 
+>Working on it
+
 ## Program Rules
+
+> Before moving forward, I strongly suggest creating an additional section for the program rules, over 30 pages of the document are only for Program Rules and Analytics (Program indicators)
 
 ## Analytics 
 ### Program Indicators
