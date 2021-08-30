@@ -110,7 +110,7 @@ The next tables show the configuration required to set up the base program withi
 
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
-|RDQA - Indicator - Indicator 2|||||||
+|RDQA - Indicator - Indicator 2|Select Indicator|Text|No|RDQA - Indicators|No|Indicator|
 |RDQA - Indicator - Other FP|If other, specify:|Text|No|-|No|Indicator|
 |RDQA - Indicator - Other HIV|If other, specify:|Text|No|-|No|Indicator|
 |RDQA - Indicator - Other Hypertension|If other, specify:|Text|No|-|No|Indicator|
@@ -124,6 +124,19 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Project|Select Project|Text|No|RDQA - Project List|No|Indicator|
 |RDQA - Project - Other|Select project:|Text|No|-|No|Indicator|
 |RDQA - Previous Information|Do you want to copy previous 'Data Verification' information?|Yes/No|No|-|No|Indicator|
+|RDQA - Availability - % of available docs|% of available source documents|NUMBER|No|-|No|Availability and Completeness|
+|RDQA - Availability - Docs available|Enter number of source documents available:|INTEGER|No|-|No|Availability and Completeness|
+|RDQA - Availability - Docs expected|Enter number of expected source documents:|INTEGER|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 2|Attach an image of source documents: Image 1|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 21|Attach an image of source documents: Image 2|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 23|Attach an image of source documents: Image 3|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 24|Attach an image of source documents: Image 4|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 25|Attach an image of source documents: Image 5|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Picture|Attach an image of source documents: Image 6|TEXT|Yes|RDQA - Images|No|Availability and Completeness|
+|RDQA - Completeness - % of completed docse|Attach an image of source documents: Image 6|IMAGE|No|-|No|Availability and Completeness|
+
+
+
 
 
 ### Stage Attributes
