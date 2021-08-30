@@ -290,6 +290,13 @@ The next tables show the configuration required to set up the base program withi
 
 > Before moving forward, I strongly suggest creating an additional section for the program rules, over 30 pages of the document are only for Program Rules and Analytics (Program indicators)
 
+|**Name**|**Condition**|**Action**|
+|------------|-----------|-----------|
+|PR30- Display Reporting Period|d2:hasValue('periodEnd')<br>||<br>d2:hasValue('periodStart')|Assign value:d2:concatenate( A{periodStart}, ' - ',A{periodEnd}) to field RDQA - Reporting Period (Concatenate)|
+
+
+
+
 ## Analytics 
 ### Program Indicators
 ### Dashboards
