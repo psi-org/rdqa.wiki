@@ -132,8 +132,21 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Summary Report Pict 23|Attach an image of source documents: Image 3|IMAGE|No|-|No|Availability and Completeness|
 |RDQA - Summary Report Pict 24|Attach an image of source documents: Image 4|IMAGE|No|-|No|Availability and Completeness|
 |RDQA - Summary Report Pict 25|Attach an image of source documents: Image 5|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Picture|Attach an image of source documents: Image 6|TEXT|Yes|RDQA - Images|No|Availability and Completeness|
-|RDQA - Completeness - % of completed docse|Attach an image of source documents: Image 6|IMAGE|No|-|No|Availability and Completeness|
+|RDQA - Summary Report Picture|How many images would you like to attach?|TEXT|Yes|RDQA - Images|No|Availability and Completeness|
+|RDQA - Completeness - % of completed docs|Attach an image of source documents:|NUMBER|No|-|No|Availability and Completeness|
+|RDQA - Completeness - Records complete|Enter number of source documents that have the relevant sections completely filled in:|INTEGER|No|-|No|Availability and Completeness|
+|RDQA - Accuracy - Add period 1|Would like to add another period?|BOOLEAN|Yes|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - End of Reporting Period1|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - Start of Reporting Period1|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Docs 2|Period 1- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Platform 2|Period 1- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Reports 2|Period 1- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - Add period 2|Would like to add another period?|BOOLEAN|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - End of Reporting Period2|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - Start of Reporting Period2|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Docs 2|Period 2- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Platform 2|Period 2- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Reports 2|Period 2- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
 
 
 
