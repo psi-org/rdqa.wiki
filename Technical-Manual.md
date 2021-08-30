@@ -147,6 +147,26 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Accuracy - period2Docs 2|Period 2- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
 |RDQA - Accuracy - period2Platform 2|Period 2- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
 |RDQA - Accuracy - period2Reports 2|Period 2- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - End of Reporting Period3|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - Start of Reporting Period3|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Docs 2|Period 3- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Platform 2|Period 3- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Reports 2|Period 3- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - Accuracy|Accuracy|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsMISPlatform - Variation 2|Source vs. Donor or MIS (%variation)|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsMISPlatform 2|Source vs. Donor or MIS|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsSummaryReport - variation 2|Source vs. Summary (%variation)|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsSummaryReport 2|Source vs. Summary|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountMISPlatform 2|Numbers reported to Donor or MIS|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountSourceDocs 2|Numbers reported in source document|NUMBER|No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountSummaryReport 2|Numbers reported in summary report|NUMBER|No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation 2|Summary Report vs. Donor or MIS (%variation)|NUMBER|No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Accuracy - SummaryReportsvsMISPlatform 2|Summary Report vs. Donor or MIS|NUMBER|No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Timeliness - ExpectedSummaryReports 2|Number of expected summary reports|NUMBER|No|-|No|Timeliness|
+|RDQA - Timeliness - ReceivedSummaryReports 2|Number reports on time|NUMBER|No|-|No|Timeliness|
+|RDQA - Timeliness - ReportsOnTime 2|% of reports received on time. |NUMBER|No|-|No|Timeliness|
+|RDQA - Integrity - Data 2|Integrity: Are there unauthorised changes?|NUMBER|No|RDQA - Integrity Checks|No|Integrity, Confidentiality and Precision|
+|RDQA - Confidentiality - Data 2|Confidentiality: Client data is protected|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
 
 
