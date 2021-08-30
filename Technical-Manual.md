@@ -84,30 +84,48 @@ The next tables show the configuration required to set up the base program withi
 ### Stage Details
 |**Program stage settings**|**Value**|
 |------------|-----------|
-|Name||
-|Color||
-|Icon||
-|Description||
-|Scheduled days from start||
-|Repeatable||
-|Period Type||
-|Display Generate event box when completed?||
-|Standard intervals days||
-|Auto-generated event||
-|Block data entry form after completed||
-|Ask user to complete program when stage is complete||
-|Ask user to create new event when stage is complete||
-|Generate events based on enrolment date||
-|Hide due date||
-|Feature Type||
-|Description of report date||
-|Description of due date||
+|Name|Data Verification|
+|Color|#CFD8DC|
+|Icon|Default|
+|Description|-|
+|Scheduled days from start|0|
+|Repeatable|Yes|
+|Period Type|-|
+|Display Generate event box when completed?|No|
+|Standard intervals days|-|
+|Auto-generated event|No|
+|Block data entry form after completed|No|
+|Ask user to complete program when stage is complete|No|
+|Ask user to create new event when stage is complete|No|
+|Generate events based on enrolment date|No|
+|Hide due date|No|
+|Feature Type|None|
+|Description of report date|-|
+|Description of due date|-|
+
+> **I think it is a good idea to delete rows such as "Description" since changing them do not affect the program at all**
+
 ### Stage Data Elements
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
 
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
-||||||||
+|RDQA - Indicator - Indicator 2|||||||
+|RDQA - Indicator - Other FP|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Donor List 2 |Select Donor|Text|No|RDQA - Donor List|No|Indicator|
+|RDQA - Donor List - Other|Specify Donor:|Text|No|-|No|Indicator|
+|RDQA - Project|Select Project|Text|No|RDQA - Project List|No|Indicator|
+|RDQA - Project - Other|Select project:|Text|No|-|No|Indicator|
+|RDQA - Previous Information|Do you want to copy previous 'Data Verification' information?|Yes/No|No|-|No|Indicator|
+
 
 ### Stage Attributes
 
