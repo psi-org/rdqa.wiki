@@ -170,16 +170,17 @@ The next tables show the configuration required to set up the base program withi
 
 > I may suggest removing the entire Option Set column, there are only 7 data elements that have an option set. This should save some space and to cover it up, advice from the beginning of the section that bold data elements have an option set and to look for the option set section. Either way, they must create the option set first before creating a data element. 
 
-
-
-
 ### Stage Attributes
 
 #### HeaderTitle
 |**Attribute Details**||**Notes**|
 |------------|-----------|-----------|
-|Code|||
-|Expected Value|||
+|Code|HeaderTitle||
+|Expected Value|Possible values:
+{{DEid.displayName}
+{{DEid.name}}
+{{DEid.code}}
+Example: {{o2rsyUSwyCX.displayName}}||
 |Value in program stage|||
 ## Stage: M&E System Assessment
 ### Stage Details
