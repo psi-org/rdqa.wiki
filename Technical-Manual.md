@@ -168,6 +168,7 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Integrity - Data 2|Integrity: Are there unauthorised changes?|NUMBER|No|RDQA - Integrity Checks|No|Integrity, Confidentiality and Precision|
 |RDQA - Confidentiality - Data 2|Confidentiality: Client data is protected|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
+> I may suggest removing the entire Option Set column, there are only 7 data elements that have an option set. This should save some space and to cover it up, advice from the beginning of the section that bold data elements have an option set and to look for the option set section. Either way, they must create the option set first before creating a data element. 
 
 
 
