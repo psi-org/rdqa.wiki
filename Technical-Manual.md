@@ -20,7 +20,7 @@ RDQA is a tracker program with three stages as shown in the next table.
 |M&E Assessment|Description I have not written yet|
 |Action Plan|Description I have not written yet|
 
-This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual).
+This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
 
 ## Program
 
@@ -112,14 +112,13 @@ The next tables show the configuration required to set up the base program withi
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Indicator - Indicator 2|||||||
 |RDQA - Indicator - Other FP|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - |If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other HIV|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other Hypertension|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other IMCI|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other Malaria|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other Safe Motherhood|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other Sanitation|If other, specify:|Text|No|-|No|Indicator|
+|RDQA - Indicator - Other TB|If other, specify:|Text|No|-|No|Indicator|
 |RDQA - Donor List 2 |Select Donor|Text|No|RDQA - Donor List|No|Indicator|
 |RDQA - Donor List - Other|Specify Donor:|Text|No|-|No|Indicator|
 |RDQA - Project|Select Project|Text|No|RDQA - Project List|No|Indicator|
