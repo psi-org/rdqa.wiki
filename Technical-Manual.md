@@ -292,9 +292,13 @@ The next tables show the configuration required to set up the base program withi
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
-|PR30- Display Reporting Period|`d2:hasValue('periodEnd')||d2:hasValue('periodStart')`|`Assign value:d2:concatenate( A{periodStart}, ' - ',A{periodEnd}) to field RDQA - Reporting Period (Concatenate)`|
+|PR30- Display Reporting Period|`d2:hasValue('periodEnd')`<br>`d2:hasValue('periodStart')`|`Assign value: d2:concatenate( A{periodStart}, ' - ',A{periodEnd})<br>to field RDQA - Reporting Period (Concatenate)`|
+|PR27 - Recount Doc Source|`d2:hasValue('P1 Docs')`<br>`d2:hasValue('P2 Docs')`<br>`d2:hasValue('P3 Docs')`|`Assign value: #{P1 Docs} + #{P2 Docs} + #{P3 Docs}`<br>`to field RDQA - Accuracy - RecountSourceDocs 2`|
+|PR04 - case1 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports]|`d2:hasValue('RecountSourceDocs')`<br>` && d2:hasValue('RecountMISPlatform')`<br>` && #{RecountSourceDocs} == 0 && #{RecountMISPlatform} > 0`|`Assign value: #{RecountMISPlatform} * 100`<br>` to field RDQA - Accuracy - DocsvsMISPlatform 2`|
+|PR18 - case3 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSourceDocs')`<br>`&& d2:hasValue('RecountMISPlatform')`<br>`&& #{RecountSourceDocs} > 0 `<br>`&& (#{RecountSourceDocs} < #{RecountMISPlatform})`<br>`&& ((#{RecountMISPlatform} /#{RecountSourceDocs}) < 2)`|`Assign value: 200-((#{RecountMISPlatform}*100) /#{RecountSourceDocs})`<br>`to field RDQA - Accuracy - DocsvsMISPlatform - Variation 2`|
 
->Not sure how to workaround this
+
+>Will remove the || sign from the condition on PR30 and PR27 but will ask later for it.
 
 
 ## Analytics 
