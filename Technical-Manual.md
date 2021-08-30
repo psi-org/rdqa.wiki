@@ -308,9 +308,13 @@ The next tables show the configuration required to set up the base program withi
 
 >Will remove the || sign from the condition on PR30 and PR27 but will ask later for it.
 
-
 ## Analytics 
 ### Program Indicators
+|**Name**|**Aggregation Type**|**Expression**|**Filter**|
+|------------|-----------|-----------|-----------|
+
+> Suggestion: Create tables equal to the amount of analytic types, instead of adding the column. This should lead us to the creation of table 1 for EVENT and table 2 for ENROLLMENT 
+
 ### Dashboards
 #### RDQA Dashboard
 #### RDQA Data Quality Score
