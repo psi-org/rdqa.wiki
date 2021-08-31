@@ -60,7 +60,7 @@ The next tables show the configuration required to set up the base program withi
 |Related Program|-|
 ### Option set
 
-|**Name**|**Value type**|**Options**|**Code**|
+|**Name**|**Value type**|**Options**|**Code per option**|
 |------------|-----------|-----------|-----------|
 |RDQA - Health Areas|Text|FP<br>HIV<br>Hypertension<br>IMCI<br>Malaria<br>Sanitation<br>Safe Motherhood<br>TB|FP<br>HIV<br>HT<br>IMCI<br>MAL<br>S<br>SM<br>TB|
 
@@ -108,6 +108,12 @@ The next tables show the configuration required to set up the base program withi
 
 > **I think it is a good idea to delete rows such as "Description" since changing them do not affect the program at all**
 > Before moving forward to the Stage Data Elements we should include the Option Set, since you must create them first before assigning them to a data element. 
+
+### Option set
+
+|**Name**|**Value type**|**Options**|**Code per option**|
+|------------|-----------|-----------|-----------|
+|RDQA - Indicators|Text|FP Services - # receiving oral contraceptive pills - POP<br>FP Services - # receiving oral contraceptive pills - COC<br>FP Services - # receiving emergency contraceptive pills - ECP<br>|FP43<br>FP44<br>FP45|
 
 ### Stage Data Elements
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
@@ -340,6 +346,17 @@ In the following section, you will find the
 #### Analytic type: Event
 |**Name**|**Aggregation Type**|**Expression**|**Filter**|
 |------------|-----------|-----------|-----------|
+|PI4.8 Malaria Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'MAL'`|
+|PI4.7 Hypertension Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'HT'`|
+|PI4.6 Sanitation Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'S'`|
+
+> Expression for Data Verification Score
+
+|**Name**|**Filter**|**Expression**|**Aggregation Type**|
+|------------|-----------|-----------|-----------|
+|PI4.8 Malaria Overall Data Verification Score<br>PI4.7 Hypertension Overall Data Verification Score<br>PI4.6 Sanitation Overall Data Verification Score|`A{FHZRRuX1lyN} == 'MAL'`<br>`A{FHZRRuX1lyN} == 'HT'`<br>`A{FHZRRuX1lyN} == 'S'`|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|AVERAGE|
+
+
 
 
 #### Analytic type: Enrollment
