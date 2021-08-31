@@ -294,11 +294,18 @@ The next tables show the configuration required to set up the base program withi
 
 |**Name**|**Use code for option set**|**Source type**|**Data element**|
 |------------|-----------|-----------|-----------|
-|periodEnd|False|Tracked entity attribute|RDQA Program RDQA - Reporting Period End|
-|periodStart|False|Tracked entity attribute|Assessment RDQA - Reporting Period Start|
+|periodEnd|False|Tracked entity attribute|RDQA - Reporting Period End|
+|periodStart|False|Tracked entity attribute|RDQA - Reporting Period Start|
 |P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
 |P2 Docs|False|Data element in current event|RDQA - Accuracy - period2Docs|
-|P3 Docs|False|
+|P3 Docs|False|Data element in current event|RDQA - Accuracy - period3Docs|
+|RecountSourceDocs|False|Data element in current event|RDQA - Accuracy - RecountSourceDocs|
+|RecountMISPlatform|False|Data element in current event|RDQA - Accuracy - RecountMISPlatform|
+|healthArea|True|Tracked entity type|RDQA - Health Area|
+|indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
+|RecountSummaryReport|False|Data element in current event|RDQA - Accuracy - RecountSummaryReport|
+|images|True|Data element in current event|RDQA - Summary Report Picture|
+
 
 ### Program Rules
 
