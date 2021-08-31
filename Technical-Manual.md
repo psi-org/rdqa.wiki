@@ -58,12 +58,17 @@ The next tables show the configuration required to set up the base program withi
 |Ignore overdue events|No|
 |Feature type|NA|
 |Related Program|-|
+### Option set
+
+|**Name**|**Value type**|**Options**|**Code**|
+|------------|-----------|-----------|-----------|
+|RDQA - Health Areas|Text|FP<br>HIV<br>Hypertension<br>IMCI<br>Malaria<br>Sanitation<br>Safe Motherhood<br>TB|FP<br>HIV<br>HT<br>IMCI<br>MAL<br>S<br>SM<br>TB|
 
 ### Tracked Entity Attributes
 
 |**Name**|**Value**|**Display in list**|**Mandatory**|**Option set**|**Searchable**|
 |------------|-----------|-----------|-----------|-----------|-----------|
-|RDQA - Health Area|Text|Yes|Yes|RDQA-Health Areas|Yes|
+|RDQA - Health Area|Text|Yes|Yes|RDQA - Health Areas|Yes|
 |RDQA - OrgUnit|Text|Yes|No|-|No|
 |RDQA - Reporting Period Start|Date|No|Yes|-|No|
 |RDQA - Reporting Period End|Date|No|Yes|-|No|
