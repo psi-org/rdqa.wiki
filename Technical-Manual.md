@@ -124,9 +124,69 @@ The next tables show the configuration required to set up the base program withi
 Value type: Text
 
 |**Option**|**Code**|
-|||
+|------------|-----------|
+|FP Services - # receiving oral contraceptive pills - POP|FP43|
+|FP Services - # receiving oral contraceptive pills - COC|FP44|
+|FP Services - # receiving emergency contraceptive pills - ECP|FP45|
+|FP Services - # receiving injectable (IM)|FP46|
+|FP Services - # receiving injectable (SC)|FP47|
+|FP Services - # receiving male condoms|FP48|
+|FP Services - # receiving female condoms|FP49|
+|FP Services - # receiving Natural FP|FP50|
+|FP Services - # receiving implants|FP51|
+|FP Services - # receiving IUCD|FP52|
+|FP Services - # receiving BTL|FP53|
+|FP Services - # receiving Vasectomy|FP54|
+|FP Services - # adolescents receiving services|FP55|
+|FP Services - # 15-19 married adolescents counseled|FP56|
+|FP Services - # of FP adopters|FP57|
+|FP - Demand Creation - # CHWs/ IPC Agents creating demand for FP|FP58|
+|FP - Demand Creation - # referrals issued|FP59|
+|FP - Demand Creation - # effective referrals|FP60|
+|FP - Outreach - # visits to mobile outreach teams by clients <15 years|FP61|
+|FP - Outreach - # visits to mobile outreach teams by clients 15 - 19 years|FP62|
+|FP - Outreach - # visits to mobile outreach teams by clients > 19 years|FP63|
+|FP - # of integrated outreach clinics conducted|FP80|
+|FP - Other|FPOth|
+|HIV - HTS - # tested (HTS TST)|HIV1|
+|HIV - PMTCT - # with known HIV status (PMTCT STAT)|HIV10|
+|HIV - PMTCT - # with known HIV+ status (PMTCT STAT POS)|HIV11|
+|HIV - PMTCT - # HIV+ pregnant women receiving ART (PMTCT ART)|HIV12|
+|HIV - PMTCT - # infants receiving a virologic test (EID)|HIV13|
+|HIV - ART - # newly enrolled on ART (TX NEW)|HIV14|
+|HIV - ART - # currently receiving ART (TX CURR)|HIV15|
+|HIV - ART - # restarted on ART (TX RTT)|HIV16|
+|HIV - ART - # ART clients lost to follow up (TX ML)|HIV17|
+|HIV - ART - # ART clients with a suppressed viral load result (TX PVLS)|HIV18|
+|HIV - ART - # starting TB Treatment (TX TB)|HIV19|
+|HIV - HTS - # tested positive|HIV2|
+|HIV - ART - # with a Viral Load Result within the past 12 months (TX VL)|HIV20|
+|HIV - VMMC - # males circumcised (VMMC CIRC)|HIV21|
+|HIV - PrEP - # recieving oral PrEP (PrEP_CURR)|HIV22|
+|HIV - PrEP - # newly enrolled on oral PrEP (PrEP NEW)|HIV23|
+|HIV - PREV - # Priority populations reached (PP PREV)|HIV24|
+|HIV - PREV - # Key Populations Reached (KP PREV)|HIV25|
+|HIV - PREV - # recieving Gender Based Violence care (GEND GBV)|HIV26|
+|HIV - OVC - # OVC Served (OVC SERV)|HIV27|
+|HIV - TB - # TB patients newly initiated on ART (TB ART)|HIV28|
+|HIV - TB - # completing TB Preventative Treatment (TB PREV)|HIV29|
+|HIV - HTS - # newly diagnosed HIV positive (HTS RECENT)|HIV3|
+|HIV - TB - # TB cases with documented HIV test results (TB STAT)|HIV30|
+|HIV - PREV - # AGYW who have started the primary DREAMS package (AGWY PREV)|HIV31|
+|HIV - PREV - # AGYW completing the primary DREAMS package (AGWY PREV)|HIV32|
+|HIV - CXCA - # HIV+ women on ART screened for cervical cancer (CXCA SCRN)|HIV33|
+|HIV - CXCA - # HIV+ women (15+) on ART (CXCA SCRN)|HIV34|
+|HIV - CXCA - # cervical cancer screen positive women receiving cervical cancer treatment (CXCA TX)|HIV35|
+|HIV - CXCA - # cervical cancer screen positive women eligible for cervical cancer treatment (CXCA TX)|HIV36|
+|HIV - HTS - # clients with confirmed ART initiation (LINK)|HIV4|
+|HIV - HTS - # index testing contacts elicited|HIV5|
+|HIV - HTS - # offered Index Testing Services|HIV6|
+|HIV - HTS - # tested using Index testing services|HIV7|
+
+Left on IkWO3lAgLbA
 
 ### Stage Data Elements
+
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
 
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
