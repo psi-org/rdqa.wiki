@@ -12,13 +12,13 @@ The RDQA configuration excel file is available in 4 languages:
 
 # Metadata Management 
 
-RDQA is a tracker program with three stages as shown in the next table.
+RDQA is a tracker program with three stages:
 
-|Stage|Description|
-|------------|-----------|
-|Data Verification|Description I have not written yet|
-|M&E Assessment|Description I have not written yet|
-|Action Plan|Description I have not written yet|
+1. [Data Verification] 
+2. [M&E Assessment] 
+3. [Action Plan]
+
+> As soon as the User Guide is done I will add links to each phase to redirect the person to the chosen link. 
 
 This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
 
@@ -104,6 +104,7 @@ The next tables show the configuration required to set up the base program withi
 |Description of due date|-|
 
 > **I think it is a good idea to delete rows such as "Description" since changing them do not affect the program at all**
+> Before moving forward to the Stage Data Elements we should include the Option Set, since you must create them first before assigning them to a data element. 
 
 ### Stage Data Elements
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
@@ -168,7 +169,7 @@ The next tables show the configuration required to set up the base program withi
 |RDQA - Integrity - Data 2|Integrity: Are there unauthorised changes?|NUMBER|No|RDQA - Integrity Checks|No|Integrity, Confidentiality and Precision|
 |RDQA - Confidentiality - Data 2|Confidentiality: Client data is protected|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
-> I may suggest removing the entire Option Set column, there are only 7 data elements that have an option set. This should save some space and to cover it up, advice from the beginning of the section that bold data elements have an option set and to look for the option set section. Either way, they must create the option set first before creating a data element. 
+> I may suggest removing the entire Option Set column, there are only 7 data elements that have an option set. This should save some space and to cover it up, advice from the beginning of the section that bold data elements have an option set and to look for the option set section. 
 
 ### Stage Attributes
 
@@ -310,6 +311,15 @@ The next tables show the configuration required to set up the base program withi
 
 ## Analytics 
 ### Program Indicators
+
+In the following section, you will find the 
+
+#### Analytic type: Event
+|**Name**|**Aggregation Type**|**Expression**|**Filter**|
+|------------|-----------|-----------|-----------|
+
+#### Analytic type: Enrollment
+
 |**Name**|**Aggregation Type**|**Expression**|**Filter**|
 |------------|-----------|-----------|-----------|
 
