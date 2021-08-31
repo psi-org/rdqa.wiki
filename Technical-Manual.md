@@ -14,11 +14,9 @@ The RDQA configuration excel file is available in 4 languages:
 
 RDQA is a tracker program with three stages:
 
-1. [Data Verification] 
-2. [M&E Assessment] 
-3. [Action Plan]
-
-> As soon as the User Guide is done I will add links to each phase to redirect the person to the chosen link. 
+1. Data Verification
+2. M&E Assessment 
+3. Action Plan
 
 This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
 
@@ -289,11 +287,24 @@ The next tables show the configuration required to set up the base program withi
 
 ## Program Rules
 
-> Before moving forward, I strongly suggest creating an additional section for the program rules, over 30 pages of the document are only for Program Rules and Analytics (Program indicators)
+### Program Rule Variables
+
+> Before moving forward, please consider that "True" indicates that you must check the "Use code for option set" checkbox, while "False" indicates otherwise
+> As a friendly reminder, depending on your Source type you will be asked for either a Tracked Entity Attribute or a Data element.
+
+|**Name**|**Use code for option set**|**Source type**|**Data element**|
+|------------|-----------|-----------|-----------|
+|periodEnd|False|Tracked entity attribute|RDQA Program RDQA - Reporting Period End|
+|periodStart|False|Tracked entity attribute|Assessment RDQA - Reporting Period Start|
+|P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
+|P2 Docs|False|Data element in current event|RDQA - Accuracy - period2Docs|
+|P3 Docs|False|
+
+### Program Rules
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
-|PR30- Display Reporting Period|`d2:hasValue('periodEnd')`<br>`d2:hasValue('periodStart')`|`Assign value: d2:concatenate( A{periodStart}, ' - ',A{periodEnd})<br>to field RDQA - Reporting Period (Concatenate)`|
+|PR30- Display Reporting Period|`d2:hasValue('periodEnd')`<br>`d2:hasValue('periodStart')`|`Assign value: d2:concatenate( A{periodStart}, ' - ',A{periodEnd})`<br>`to field RDQA - Reporting Period (Concatenate)`|
 |PR27 - Recount Doc Source|`d2:hasValue('P1 Docs')`<br>`d2:hasValue('P2 Docs')`<br>`d2:hasValue('P3 Docs')`|`Assign value: #{P1 Docs} + #{P2 Docs} + #{P3 Docs}`<br>`to field RDQA - Accuracy - RecountSourceDocs 2`|
 |PR04 - case1 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports]|`d2:hasValue('RecountSourceDocs')`<br>` && d2:hasValue('RecountMISPlatform')`<br>` && #{RecountSourceDocs} == 0 && #{RecountMISPlatform} > 0`|`Assign value: #{RecountMISPlatform} * 100`<br>` to field RDQA - Accuracy - DocsvsMISPlatform 2`|
 |PR18 - case3 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSourceDocs')`<br>`&& d2:hasValue('RecountMISPlatform')`<br>`&& #{RecountSourceDocs} > 0 `<br>`&& (#{RecountSourceDocs} < #{RecountMISPlatform})`<br>`&& ((#{RecountMISPlatform} /#{RecountSourceDocs}) < 2)`|`Assign value: 200-((#{RecountMISPlatform}*100) /#{RecountSourceDocs})`<br>`to field RDQA - Accuracy - DocsvsMISPlatform - Variation 2`|
@@ -317,6 +328,7 @@ In the following section, you will find the
 #### Analytic type: Event
 |**Name**|**Aggregation Type**|**Expression**|**Filter**|
 |------------|-----------|-----------|-----------|
+
 
 #### Analytic type: Enrollment
 
