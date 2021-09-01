@@ -574,6 +574,8 @@ Value type: Text
 
 ### Program Rule Variables
 
+Version 1.0
+
 > Before moving forward, please consider that "True" indicates that you must check the "Use code for option set" checkbox, while "False" indicates otherwise
 > As a friendly reminder, depending on your Source type you will be asked for either a Tracked Entity Attribute or a Data element.
 
@@ -591,8 +593,39 @@ Value type: Text
 |RecountSummaryReport|False|Data element in current event|RDQA - Accuracy - RecountSummaryReport|
 |images|True|Data element in current event|RDQA - Summary Report Picture|
 
+Version 2.0
+
+<details>
+<summary>Tracked Entity Attribute</summary>
+
+|**Name**|**Use code for option set**|**Tracked entity attribute**|
+|------------|-----------|-----------|
+|periodEnd|False|RDQA - Reporting Period End|
+|periodStart|False|RDQA - Reporting Period Start|
+|healthArea|False|RDQA - Health Area|
+
+</details>
+
+<details>
+<summary>Data Elements</summary>
+
+|**Name**|**Use code for option set**|**Source type**|**Data element**|
+|------------|-----------|-----------|-----------|
+|assessmentQ1|False|Data element from the newest event in the current program|RDQA - Assessment - Explain indicators|
+|indicator|False|Data element from the newest event in the current program|RDQA - Indicator - Indicator|
+|DisplayInfo|False|Data element in current event|RDQA - Previous Information|
+|DocvsPlatformVAR|False|Data element in current event|RDQA - Accuracy - DocsvsMISPlatform - Variation|
+|DocvsSumVAR|False|Data element in current event|RDQA - Accuracy - DocsvsSummaryReport - variation|
+|ExpectedReports|False|Data element in current event|RDQA - Timeliness -  ExpectedSummaryReports|
+|P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
+|P1 Platform|False|Data element in current event|RDQA - Accuracy - period1Platform|
+|P1 Reports|False|Data element in current event|RDQA - Accuracy - period1Reports|
+
+</details>
 
 ### Program Rules
+
+> To check with Rodolfo and Nancy on tomorrow meeting to determine if any of the following formats is okay to present the information before moving forward. 
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
