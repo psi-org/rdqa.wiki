@@ -135,117 +135,118 @@ Value type: Text
 
 |**Option**|**Code**|
 |------------|-----------|
-|FP Services - # receiving oral contraceptive pills - POP|FP43|
-|FP Services - # receiving oral contraceptive pills - COC|FP44|
-|FP Services - # receiving emergency contraceptive pills - ECP|FP45|
-|FP Services - # receiving injectable (IM)|FP46|
-|FP Services - # receiving injectable (SC)|FP47|
-|FP Services - # receiving male condoms|FP48|
-|FP Services - # receiving female condoms|FP49|
-|FP Services - # receiving Natural FP|FP50|
-|FP Services - # receiving implants|FP51|
-|FP Services - # receiving IUCD|FP52|
-|FP Services - # receiving BTL|FP53|
-|FP Services - # receiving Vasectomy|FP54|
-|FP Services - # adolescents receiving services|FP55|
-|FP Services - # 15-19 married adolescents counseled|FP56|
-|FP Services - # of FP adopters|FP57|
-|FP - Demand Creation - # CHWs/ IPC Agents creating demand for FP|FP58|
-|FP - Demand Creation - # referrals issued|FP59|
-|FP - Demand Creation - # effective referrals|FP60|
-|FP - Outreach - # visits to mobile outreach teams by clients <15 years|FP61|
-|FP - Outreach - # visits to mobile outreach teams by clients 15 - 19 years|FP62|
-|FP - Outreach - # visits to mobile outreach teams by clients > 19 years|FP63|
-|FP - # of integrated outreach clinics conducted|FP80|
-|FP - Other|FPOth|
-|HIV - HTS - # tested (HTS TST)|HIV1|
-|HIV - PMTCT - # with known HIV status (PMTCT STAT)|HIV10|
-|HIV - PMTCT - # with known HIV+ status (PMTCT STAT POS)|HIV11|
-|HIV - PMTCT - # HIV+ pregnant women receiving ART (PMTCT ART)|HIV12|
-|HIV - PMTCT - # infants receiving a virologic test (EID)|HIV13|
-|HIV - ART - # newly enrolled on ART (TX NEW)|HIV14|
-|HIV - ART - # currently receiving ART (TX CURR)|HIV15|
-|HIV - ART - # restarted on ART (TX RTT)|HIV16|
-|HIV - ART - # ART clients lost to follow up (TX ML)|HIV17|
-|HIV - ART - # ART clients with a suppressed viral load result (TX PVLS)|HIV18|
-|HIV - ART - # starting TB Treatment (TX TB)|HIV19|
-|HIV - HTS - # tested positive|HIV2|
-|HIV - ART - # with a Viral Load Result within the past 12 months (TX VL)|HIV20|
-|HIV - VMMC - # males circumcised (VMMC CIRC)|HIV21|
-|HIV - PrEP - # recieving oral PrEP (PrEP_CURR)|HIV22|
-|HIV - PrEP - # newly enrolled on oral PrEP (PrEP NEW)|HIV23|
-|HIV - PREV - # Priority populations reached (PP PREV)|HIV24|
-|HIV - PREV - # Key Populations Reached (KP PREV)|HIV25|
-|HIV - PREV - # recieving Gender Based Violence care (GEND GBV)|HIV26|
-|HIV - OVC - # OVC Served (OVC SERV)|HIV27|
-|HIV - TB - # TB patients newly initiated on ART (TB ART)|HIV28|
-|HIV - TB - # completing TB Preventative Treatment (TB PREV)|HIV29|
-|HIV - HTS - # newly diagnosed HIV positive (HTS RECENT)|HIV3|
-|HIV - TB - # TB cases with documented HIV test results (TB STAT)|HIV30|
-|HIV - PREV - # AGYW who have started the primary DREAMS package (AGWY PREV)|HIV31|
-|HIV - PREV - # AGYW completing the primary DREAMS package (AGWY PREV)|HIV32|
-|HIV - CXCA - # HIV+ women on ART screened for cervical cancer (CXCA SCRN)|HIV33|
-|HIV - CXCA - # HIV+ women (15+) on ART (CXCA SCRN)|HIV34|
-|HIV - CXCA - # cervical cancer screen positive women <br>receiving cervical cancer treatment (CXCA TX)|HIV35|
-|HIV - CXCA - # cervical cancer screen positive women <br>eligible for cervical cancer treatment (CXCA TX)|HIV36|
-|HIV - HTS - # clients with confirmed ART initiation (LINK)|HIV4|
-|HIV - HTS - # index testing contacts elicited|HIV5|
-|HIV - HTS - # offered Index Testing Services|HIV6|
-|HIV - HTS - # tested using Index testing services|HIV7|
-|HIV - HTS - # tested positive using Index testing services|HIV8|
-|HIV - HTS - # Self-Test kits distributed (HTS SELF)|HIV9|
-|HIV - Other|HIVOth|
-|Hypertension - # new individuals screened for hypertension|HTS76|
-|Hypertension - # with raised blood pressure|HTS77|
-|Hypertension - # diagnosed and enrolled to hypertension care|HTS78|
-|Hypertension - # with controlled blood pressure at 6 months|HTS79|
-|Hypertension - Other|HTSOth|
-|IMCI - # treated for Malaria|IMCI64|
-|IMCI - # treated for Pneumonia|IMCI65|
-|IMCI - # treated for Diarrhoea|IMCI66|
-|IMCI - # treated for Diarrhoea with ORS/Zinc|IMCI67|
-|IMCI - # treated for Diarrhoea with ORS only|IMCI68|
-|IMCI - Other|IMCIOth|
-|Malaria - Case Management - # confirmed malaria cases that received first-line <br>antimalarial treatment at a private health facility (CM2c)|MAL100|
-|Malaria - Case Management - # confirmed malaria cases at a public health facility (CM2c)|MAL101|
-|Malaria - LLIN - # distributed to Pregnant Women|MAL102|
-|Malaria - LLIN - # distributed to Under 1's|MAL103|
-|Malaria - RDT - # testing negative|MAL81|
-|Malaria - RDT - # testing positive for Pf|MAL82|
-|Malaria - RDT - # testing positive for Pv|MAL83|
-|Malaria - RDT - # mixed positive test (Pf/Pv)|MAL84|
-|Malaria - RDT - # testing positive|MAL85|
-|Malaria - RDT - # suspected cases tested with RDT|MAL86|
-|Malaria - RDT - # positive cases treated with ACTs|MAL87|
-|Malaria - Case Management - # confirmed cases received <br>treatment according to national treatment guidelines|MAL88|
-|Malaria - Case Management - # Plasmodium <br>falciparum cases received DOT|MAL89|
-|Malaria - Case Management - # suspected malaria cases that <br>receive a parasitological test at a public health facility (CM1a)|MAL90|
-|Malaria - Case Management - # suspected malaria cases <br>at a public health facility (CM1a)|MAL91|
-|Malaria - Case Management - # suspected malaria cases <br>that receive a parasitological test in the community (CM1b)|MAL92|
-|Malaria - Case Management - # suspected malaria cases <br>in the community (CM1b)|MAL93|
-|Malaria - Case Management - # suspected malaria cases <br>that receive a parasitological test at a private health facility (CM1c)|MAL94|
-|Malaria - Case Management - # suspected malaria cases <br>at a private health facility (CM1c)|MAL95|
-|Malaria - Case Management - # confirmed malaria cases <br>that received first-line antimalarial treatment at a public health facility (CM2a)|MAL96|
-|Malaria - Case Management - # confirmed malaria cases <br>at a public health facility (CM2a)|MAL97|
-|Malaria - Case Management - # confirmed malaria cases <br>that received first-line antimalaria treatment in the community (CM2b)|MAL98|
-|Malaria - Case Management - # confirmed malaria cases in the community (CM2b)|MAL99|
-|Malaria - Other|MALOth|
-|Sanitation - # sanitation products sold|S73|
-|Sanitation - # reached with basic latrine demonstration|S74|
-|Sanitation - # households reached with demand creation by IPC agents|S75|
-|Safe Motherhood - # ANC 4th Visit|SM69|
-|Safe Motherhood - # receiving Iron Folate supplementation|SM70|
-|Safe Motherhood - # attended deliveries|SM71|
-|Safe Motherhood - # receiving Post Natal Care|SM72|
-|Safe Motherhood - Other|SMOth|
-|Sanitation - Other|SOth|
-|TB - # screened|TB37|
-|TB - # presumptive TB cases|TB38|
-|TB - # referred for TB diagnosis|TB39|
-|TB - # samples analysed at facility|TB40|
-|TB - # confirmed TB cases|TB41|
-|TB - # initiated on treatment|TB42|
-|TB - Other|TBOth|
+|Health Area 1 - Indicator 1|HA143|
+|Health Area 1 - Indicator 2|HA144|
+|Health Area 1 - Indicator 3|HA145|
+|Health Area 1 - Indicator 4|HA146|
+|Health Area 1 - Indicator 5|HA147|
+|Health Area 1 - Indicator 6|HA148|
+|Health Area 1 - Indicator 7|HA149|
+|Health Area 1 - Indicator 8|HA150|
+|Health Area 1 - Indicator 9|HA151|
+|Health Area 1 - Indicator 10|HA152|
+|Health Area 1 - Indicator 11|HA153|
+|Health Area 1 - Indicator 12|HA154|
+|Health Area 1 - Indicator 13|HA155|
+|Health Area 1 - Indicator 14|HA156|
+|Health Area 1 - Indicator 15|HA157|
+|Health Area 1 - Indicator 16|HA158|
+|Health Area 1 - Indicator 17|HA159|
+|Health Area 1 - Indicator 18|HA160|
+|Health Area 1 - Indicator 19|HA161|
+|Health Area 1 - Indicator 20|HA162|
+|Health Area 1 - Indicator 21|HA163|
+|Health Area 1 - Indicator 22|HA180|
+|Health Area 1 - Other|HA1Oth|
+|Health Area 2 - Indicator 1|HA21|
+|Health Area 2 - Indicator 2|HA210|
+|Health Area 2 - Indicator 3|HA211|
+|Health Area 2 - Indicator 4|HA212|
+|Health Area 2 - Indicator 5|HA213|
+|Health Area 2 - Indicator 6|HA214|
+|Health Area 2 - Indicator 7|HA215|
+|Health Area 2 - Indicator 8|HA216|
+|Health Area 2 - Indicator 9|HA217|
+|Health Area 2 - Indicator 10|HA218|
+|Health Area 2 - Indicator 11|HA219|
+|Health Area 2 - Indicator 12|HA22|
+|Health Area 2 - Indicator 13|HA220|
+|Health Area 2 - Indicator 14|HA221|
+|Health Area 2 - Indicator 15|HA222|
+|Health Area 2 - Indicator 16|HA223|
+|Health Area 2 - Indicator 17|HA224|
+|Health Area 2 - Indicator 18|HA225|
+|Health Area 2 - Indicator 19|HA226|
+|Health Area 2 - Indicator 20|HA227|
+|Health Area 2 - Indicator 21|HA228|
+|Health Area 2 - Indicator 22|HA229|
+|Health Area 2 - Indicator 23|HA23|
+|Health Area 2 - Indicator 24|HA230|
+|Health Area 2 - Indicator 25|HA231|
+|Health Area 2 - Indicator 26|HA232|
+|Health Area 2 - Indicator 27|HA233|
+|Health Area 2 - Indicator 28|HA234|
+|Health Area 2 - Indicator 29|HA235|
+|Health Area 2 - Indicator 30|HA236|
+|Health Area 2 - Indicator 31|HA24|
+|Health Area 2 - Indicator 32|HA25|
+|Health Area 2 - Indicator 33|HA26|
+|Health Area 2 - Indicator 34|HA27|
+|Health Area 2 - Indicator 35|HA28|
+|Health Area 2 - Indicator 36|HA29|
+|Health Area 2 - Other|HA2Oth|
+|Health Area 3 - Indicator 1|HA376|
+|Health Area 3 - Indicator 2|HA377|
+|Health Area 3 - Indicator 3|HA378|
+|Health Area 3 - Indicator 4|HA379|
+|Health Area 3 - Other|HA3Oth|
+|Health Area 4 - Indicator 1|HA464|
+|Health Area 4 - Indicator 2|HA465|
+|Health Area 4 - Indicator 3|HA466|
+|Health Area 4 - Indicator 4|HA467|
+|Health Area 4 - Indicator 5|HA468|
+|Health Area 4 - Other|HA4Oth|
+|Health Area 5 - Indicator 1|HA5100|
+|Health Area 5 - Indicator 2|HA5101|
+|Health Area 5 - Indicator 3|HA5102|
+|Health Area 5 - Indicator 4|HA5103|
+|Health Area 5 - Indicator 5|HA581|
+|Health Area 5 - Indicator 6|HA582|
+|Health Area 5 - Indicator 7|HA583|
+|Health Area 5 - Indicator 8|HA584|
+|Health Area 5 - Indicator 9|HA585|
+|Health Area 5 - Indicator 10|HA586|
+|Health Area 5 - Indicator 11|HA587|
+|Health Area 5 - Indicator 12|HA588|
+|Health Area 5 - Indicator 13|HA589|
+|Health Area 5 - Indicator 14|HA590|
+|Health Area 5 - Indicator 15|HA591|
+|Health Area 5 - Indicator 16|HA592|
+|Health Area 5 - Indicator 17|HA593|
+|Health Area 5 - Indicator 18|HA594|
+|Health Area 5 - Indicator 19|HA595|
+|Health Area 5 - Indicator 20|HA596|
+|Health Area 5 - Indicator 21|HA597|
+|Health Area 5 - Indicator 22|HA598|
+|Health Area 5 - Indicator 23|HA599|
+|Health Area 5 - Other|HA5Oth|
+|Health Area 6 - Indicator 1|HA669|
+|Health Area 6 - Indicator 2|HA670|
+|Health Area 6 - Indicator 3|HA671|
+|Health Area 6 - Indicator 4|HA672|
+|Health Area 6 - Other|HA6Oth|
+|Health Area 7 - Indicator 1|HA773|
+|Health Area 7 - Indicator 2|HA774|
+|Health Area 7 - Indicator 3|HA775|
+|Health Area 7 - Other|HA7Oth|
+|Health Area 8 - Indicator 1|HA837|
+|Health Area 8 - Indicator 2|HA838|
+|Health Area 8 - Indicator 3|HA839|
+|Health Area 8 - Indicator 4|HA840|
+|Health Area 8 - Indicator 5|HA841|
+|Health Area 8 - Indicator 6|HA842|
+|Health Area 8 - Other|HA8Oth|
+
 </details>
 
 <details>
@@ -254,7 +255,7 @@ Value type: Text
 Value type: Text
 |**Option**|**Code**|
 |------------|-----------|
-|World Bank|World Bank|
+|Donor 1|Donor 1|
 
 </details>
 
