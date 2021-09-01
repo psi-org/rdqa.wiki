@@ -256,6 +256,88 @@ Value type: Text
 |**Option**|**Code**|
 |------------|-----------|
 |Donor 1|Donor 1|
+|Donor 2|Donor 2|
+|Donor 3|Donor 3|
+|Donor 4|Donor 4|
+|Donor 5|Donor 5|
+|Donor 6|Donor 6|
+|Donor 7|Donor 7|
+|Donor 8|Donor 8|
+|Donor 9|Donor 9|
+|Donor 10|Donor 10|
+|Donor 11|Donor 11|
+|Donor 12|Donor 12|
+|Donor 13|Donor 13|
+|Donor 14|Donor 14|
+|Donor 15|Donor 15|
+|Donor 16|Donor 16|
+|Donor 17|Donor 17|
+|Donor 18|Donor 18|
+|Donor 19|Donor 19|
+|No Specific Donor |no|
+|Other|other|
+
+</details>
+
+<details>
+<summary>RDQA - Project List</summary>
+
+Value type: Text
+
+|**Option**|**Code**|
+|------------|-----------|
+|Project 1|Project 1|
+|Project 2|Project 2|
+|Project 3|Project 3|
+|Project 4|Project 4|
+|Project 5|Project 5|
+|Project 6|Project 6|
+|Project 7|Project 7|
+|Project 8|Project 8|
+|Other|other|
+
+</details>
+
+<details>
+<summary>RDQA - Images</summary>
+
+Value type: Text
+
+|**Option**|**Code**|
+|------------|-----------|
+|None|none|
+|1|one |
+|2|two|
+|3|three|
+|4|four|
+|5|five|
+|6|six|
+
+</details>
+
+<details>
+<summary>RDQA - Integrity Checks</summary>
+
+Value type: Number
+
+|**Option**|**Code**|
+|------------|-----------|
+|No indication|1|
+|Possible indication|0.5|
+|Strong indication|0|
+
+</details>
+
+<details>
+<summary>RDQA - Confidentiality/Precision Checks</summary>
+
+Value type: Number
+
+|**Option**|**Code**|
+|------------|-----------|
+|Yes - completely|1|
+|Partly|0.5|
+|No - not at all|0|
 
 </details>
 
