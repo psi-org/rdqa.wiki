@@ -111,15 +111,6 @@ The next tables show the configuration required to set up the base program withi
 
 ### Option set
 
-|**Name**|**Options**|**Code per option**|**Type**|
-|------------|-----------|-----------|-----------|
-|RDQA - Indicators|FP Services - # receiving oral contraceptive pills - POP<br>FP Services - # receiving oral contraceptive pills - COC<br>FP Services - # receiving emergency contraceptive pills - ECP<br>FP Services - # receiving injectable (IM)<br>FP Services - # receiving injectable (SC)<br>FP Services - # receiving male condoms<br>FP Services - # receiving female condoms<br>FP Services - # receiving Natural FP<br>FP Services - # receiving implants<br>FP Services - # receiving IUCD<br>FP Services - # receiving BTL<br>FP Services - # receiving Vasectomy<br>FP Services - # adolescents receiving services<br>FP Services - # 15-19 married adolescents counseled<br>FP Services - # of FP adopters<br>FP - Demand Creation - # CHWs/ IPC Agents creating demand for FP<br>FP - Demand Creation - #  referrals issued<br>FP - Demand Creation - # effective referrals<br>FP - Outreach - # visits to mobile outreach teams by clients <15 years<br>FP - Outreach - # visits to mobile outreach teams by clients  15 - 19 years<br>FP - Outreach - # visits to mobile outreach teams by clients > 19 years<br>FP - # of integrated outreach clinics conducted<br>FP - Other<br>HIV - HTS - # tested  (HTS TST)<br>HIV - PMTCT - # with known HIV status (PMTCT STAT)<br>HIV - PMTCT - # with known HIV+ status (PMTCT STAT POS)<br>HIV - PMTCT - # HIV+ pregnant women receiving ART (PMTCT ART)<br>HIV - PMTCT - # infants receiving a virologic test (EID)<br>HIV - ART - # newly enrolled on ART (TX NEW)<br>HIV - ART - # currently receiving ART (TX CURR)<br>HIV - ART - # restarted on ART (TX RTT)<br>HIV - ART - # ART clients lost to follow up (TX ML)<br>HIV - ART - # ART clients with a suppressed viral load result (TX PVLS)<br>HIV - ART - # starting TB Treatment (TX TB)<br>HIV - HTS  - # tested positive<br>HIV - ART - # with a Viral Load Result within the past 12 months (TX VL)<br>HIV - VMMC - # males circumcised (VMMC CIRC)<br>HIV - PrEP - # recieving oral PrEP (PrEP_CURR)<br>HIV - PrEP - # newly enrolled on oral PrEP (PrEP NEW)<br>HIV - PREV - # Priority populations reached (PP PREV)<br>HIV - PREV - # Key Populations Reached (KP PREV)<br>HIV - PREV - # recieving Gender Based Violence care (GEND GBV)<br>HIV - OVC - # OVC Served (OVC SERV)<br>HIV - TB - # TB patients newly initiated on ART (TB ART)<br>HIV - TB - # completing TB Preventative Treatment (TB PREV)<br>HIV - HTS  - # newly diagnosed HIV positive (HTS RECENT)<br>HIV - TB  - # TB cases with documented HIV test results (TB STAT)<br>HIV - PREV - # AGYW who have started the primary DREAMS package (AGWY PREV)<br>HIV - PREV - # AGYW completing the primary DREAMS package (AGWY PREV)<br>HIV - CXCA - # HIV+ women on ART screened for cervical cancer (CXCA SCRN)<br>HIV - CXCA - # HIV+ women (15+) on ART (CXCA SCRN)<br>HIV - CXCA - # cervical cancer screen positive women receiving cervical cancer treatment (CXCA TX)<br>HIV - CXCA - # cervical cancer screen positive women eligible for cervical cancer treatment (CXCA TX)<br>HIV - HTS  -  # clients with confirmed ART initiation (LINK)<br>HIV - HTS  - # index testing contacts elicited<br>HIV - HTS  - # offered Index Testing Services<br>HIV - HTS  - # tested using Index testing services<br>HIV - HTS - # tested positive using Index testing services<br>HIV - HTS - # Self-Test kits distributed (HTS SELF)<br>HIV - Other<br>Hypertension - # new individuals screened for hypertension<br>Hypertension - # with raised blood pressure<br>Hypertension - # diagnosed and enrolled to hypertension care<br>Hypertension - # with controlled blood pressure at 6 months<br>Hypertension - Other<br>IMCI - # treated for Malaria<br>IMCI - # treated for Pneumonia<br>IMCI - # treated for Diarrhoea<br>IMCI - # treated for Diarrhoea with ORS/Zinc<br>IMCI - # treated for Diarrhoea with ORS only<br>IMCI - Other<br>Malaria - Case Management - # confirmed malaria cases that received first-line antimalarial treatment at a private health facility (CM2c)<br>Malaria - Case Management - # confirmed malaria cases at a public health facility (CM2c)<br>Malaria - LLIN - # distributed to Pregnant Women<br>Malaria - LLIN - # distributed to Under 1's<br>Malaria - RDT - # testing negative<br>|FP43<br>FP44<br>FP45<br>FP46<br>FP47<br>FP48<br>FP49<br>FP50<br>FP51<br>FP52<br>FP53<br>FP54<br>FP55<br>FP56<br>FP57<br>FP58<br>FP59<br>FP60<br>FP61<br>FP62<br>FP63<br>FP80<br>FPOth<br>HIV1<br>HIV10<br>HIV11<br>HIV12<br>HIV13<br>HIV14<br>HIV15<br>HIV16<br>HIV17<br>HIV18<br>HIV19<br>HIV2<br>HIV20<br>HIV21<br>HIV22<br>HIV23<br>HIV24<br>HIV25<br>HIV26<br>HIV27<br>HIV28<br>HIV29<br>HIV3<br>HIV30<br>HIV31<br>HIV32<br>HIV33<br>HIV34<br>HIV35<br>HIV36<br>HIV4<br>HIV5<br>HIV6<br>HIV7<br>HIV8<br>HIV9<br>HIVOth<br>HTS76<br>HTS77<br>HTS78<br>HTS79<br>HTSOth<br>IMCI64<br>IMCI65<br>IMCI66<br>IMCI67<br>IMCI68<br>IMCIOth<br>MAL100<br>MAL101<br>MAL102<br>MAL103<br>MAL81<br>|Text|
-
-
-### Option set v 2.0
-
-> The following table has the same information but it is much easier to determine what code goes with each name. 
-
 #### RDQA - Indicators
 
 Value type: Text
@@ -177,14 +168,66 @@ Value type: Text
 |HIV - PREV - # AGYW completing the primary DREAMS package (AGWY PREV)|HIV32|
 |HIV - CXCA - # HIV+ women on ART screened for cervical cancer (CXCA SCRN)|HIV33|
 |HIV - CXCA - # HIV+ women (15+) on ART (CXCA SCRN)|HIV34|
-|HIV - CXCA - # cervical cancer screen positive women receiving cervical cancer treatment (CXCA TX)|HIV35|
-|HIV - CXCA - # cervical cancer screen positive women eligible for cervical cancer treatment (CXCA TX)|HIV36|
+|HIV - CXCA - # cervical cancer screen positive women <br>receiving cervical cancer treatment (CXCA TX)|HIV35|
+|HIV - CXCA - # cervical cancer screen positive women <br>eligible for cervical cancer treatment (CXCA TX)|HIV36|
 |HIV - HTS - # clients with confirmed ART initiation (LINK)|HIV4|
 |HIV - HTS - # index testing contacts elicited|HIV5|
 |HIV - HTS - # offered Index Testing Services|HIV6|
 |HIV - HTS - # tested using Index testing services|HIV7|
-
-Left on IkWO3lAgLbA
+|HIV - HTS - # tested positive using Index testing services|HIV8|
+|HIV - HTS - # Self-Test kits distributed (HTS SELF)|HIV9|
+|HIV - Other|HIVOth|
+|Hypertension - # new individuals screened for hypertension|HTS76|
+|Hypertension - # with raised blood pressure|HTS77|
+|Hypertension - # diagnosed and enrolled to hypertension care|HTS78|
+|Hypertension - # with controlled blood pressure at 6 months|HTS79|
+|Hypertension - Other|HTSOth|
+|IMCI - # treated for Malaria|IMCI64|
+|IMCI - # treated for Pneumonia|IMCI65|
+|IMCI - # treated for Diarrhoea|IMCI66|
+|IMCI - # treated for Diarrhoea with ORS/Zinc|IMCI67|
+|IMCI - # treated for Diarrhoea with ORS only|IMCI68|
+|IMCI - Other|IMCIOth|
+|Malaria - Case Management - # confirmed malaria cases that received first-line <br>antimalarial treatment at a private health facility (CM2c)|MAL100|
+|Malaria - Case Management - # confirmed malaria cases at a public health facility (CM2c)|MAL101|
+|Malaria - LLIN - # distributed to Pregnant Women|MAL102|
+|Malaria - LLIN - # distributed to Under 1's|MAL103|
+|Malaria - RDT - # testing negative|MAL81|
+|Malaria - RDT - # testing positive for Pf|MAL82|
+|Malaria - RDT - # testing positive for Pv|MAL83|
+|Malaria - RDT - # mixed positive test (Pf/Pv)|MAL84|
+|Malaria - RDT - # testing positive|MAL85|
+|Malaria - RDT - # suspected cases tested with RDT|MAL86|
+|Malaria - RDT - # positive cases treated with ACTs|MAL87|
+|Malaria - Case Management - # confirmed cases received <br>treatment according to national treatment guidelines|MAL88|
+|Malaria - Case Management - # Plasmodium <br>falciparum cases received DOT|MAL89|
+|Malaria - Case Management - # suspected malaria cases that <br>receive a parasitological test at a public health facility (CM1a)|MAL90|
+|Malaria - Case Management - # suspected malaria cases <br>at a public health facility (CM1a)|MAL91|
+|Malaria - Case Management - # suspected malaria cases <br>that receive a parasitological test in the community (CM1b)|MAL92|
+|Malaria - Case Management - # suspected malaria cases <br>in the community (CM1b)|MAL93|
+|Malaria - Case Management - # suspected malaria cases <br>that receive a parasitological test at a private health facility (CM1c)|MAL94|
+|Malaria - Case Management - # suspected malaria cases <br>at a private health facility (CM1c)|MAL95|
+|Malaria - Case Management - # confirmed malaria cases <br>that received first-line antimalarial treatment at a public health facility (CM2a)|MAL96|
+|Malaria - Case Management - # confirmed malaria cases <br>at a public health facility (CM2a)|MAL97|
+|Malaria - Case Management - # confirmed malaria cases <br>that received first-line antimalaria treatment in the community (CM2b)|MAL98|
+|Malaria - Case Management - # confirmed malaria cases in the community (CM2b)|MAL99|
+|Malaria - Other|MALOth|
+|Sanitation - # sanitation products sold|S73|
+|Sanitation - # reached with basic latrine demonstration|S74|
+|Sanitation - # households reached with demand creation by IPC agents|S75|
+|Safe Motherhood - # ANC 4th Visit|SM69|
+|Safe Motherhood - # receiving Iron Folate supplementation|SM70|
+|Safe Motherhood - # attended deliveries|SM71|
+|Safe Motherhood - # receiving Post Natal Care|SM72|
+|Safe Motherhood - Other|SMOth|
+|Sanitation - Other|SOth|
+|TB - # screened|TB37|
+|TB - # presumptive TB cases|TB38|
+|TB - # referred for TB diagnosis|TB39|
+|TB - # samples analysed at facility|TB40|
+|TB - # confirmed TB cases|TB41|
+|TB - # initiated on treatment|TB42|
+|TB - Other|TBOth|
 
 ### Stage Data Elements
 
