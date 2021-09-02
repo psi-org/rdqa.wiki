@@ -13,3 +13,23 @@
 * How to complete a form
 * How to edit the Assessment properties
 * Indicators section
+
+# Data Capture
+
+## Module 1 - M&E system assessment
+* Type of fields (text fields with an option set)
+* Option set (options, codes are used as the score and possibilty of customizing the scores)
+* Legends
+> End user manual (PSI)
+
+## Module 2 –Data Verification (by indicator)
+* Indicators (The list displays the values according to the health area selected in the enrollment form)
+* legends
+> End user manual (PSI)
+
+## Module 3 – Action Plan
+* fields can be removed or change according to the user's needs.
+> End user manual (PSI)
+
+
+
