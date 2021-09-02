@@ -7,7 +7,7 @@
 * How to create a Data Verification form
 * How to create an Action plan form
 * How to complete a form
-* How to edit the profile
+* How to edit the Assessment properties
 * Indicators section
 
 # Using Android
@@ -19,7 +19,7 @@
 * How to create a Data Verification form
 * How to create an Action plan form
 * How to complete a form
-* How to edit the profile
+* How to edit the Assessment properties
 * Indicators section
 
 # Differences between DHIS Android App and DHIS/PSI Android App
