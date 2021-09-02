@@ -22,8 +22,8 @@
 * How to edit the Assessment properties
 * Indicators section
 
-# Differences between DHIS Android App and DHIS/PSI Android App
-* Legends (Data value color)
+# PSI Android App unique features
+* Legends (Data value color) - (new versions already have the features - to confirm which ones)
 * Feedback Module
   - By indicator
      Show only fail
