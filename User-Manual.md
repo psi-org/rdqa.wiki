@@ -1,4 +1,5 @@
 # Using DHIS2 Tracker web
+* Login
 * How to access RDQA Program (Tracker capture app)
 * Filters
 * How to make a search (previous assessment)
@@ -31,7 +32,9 @@
      Show only fail
 
 # Data Capture
-## Web and Android Login 
+`Web and Android comparison`
+
+## Login 
 
 ## Module 1 - M&E system assessment
 * Type of fields (text fields with an option set)
