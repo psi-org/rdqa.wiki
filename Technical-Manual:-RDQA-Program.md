@@ -1,14 +1,4 @@
-[technical doc](https://docs.google.com/document/d/1y4CQukf1wknLOFw4uxELIvqnms9nMHq7yKUczzfp_dQ/edit#heading=h.tu5dttrwibh5)
-
 # Technical documentation
-
-## RDQA Excel Templates (NOT NEEDED)
-The RDQA configuration excel file is available in 4 languages: 
-
-* [English](https://teams.microsoft.com/l/file/1A0B4D31-EEAF-471F-BF5D-AA329A4C2208?tenantId=cd9cb8ec-e621-472a-979a-549ab5ba2470&fileType=xlsx&objectUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp%2FShared%20Documents%2FRDQA%20feedback%2FRDQA%20Tool_template_v1.xlsx&baseUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp&serviceName=teams&threadId=19:e382845f2f9f46d6a397b90701cede90@thread.skype&groupId=919ab59d-4aec-426a-8b9d-9a1c6925429b)
-* [Spanish](https://teams.microsoft.com/l/file/C1D8EB2F-0505-4FD1-A11D-306A350D9BFD?tenantId=cd9cb8ec-e621-472a-979a-549ab5ba2470&fileType=xlsx&objectUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp%2FShared%20Documents%2FRDQA%20prototype%2FTranslations%2FHerramienta%20RDQA%20Formato%20en%20espa%C3%B1ol.xlsx&baseUrl=https%3A%2F%2Fpsiorg.sharepoint.com%2Fsites%2FRDQAApp&serviceName=teams&threadId=19:23723806ac994a1884b42a0b86f060e3@thread.skype&groupId=919ab59d-4aec-426a-8b9d-9a1c6925429b)
-* [French]
-* [Portuguese]
 
 # Metadata Management 
 
@@ -24,7 +14,8 @@ This technical guide provides the configuration required to re-create the defaul
 
 The next tables show the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
 
-### Program details
+<details>
+<summary>RDQA Program - Program details</summary>
 
 |**Program details**|**Value**|
 |------------|-----------|
@@ -45,7 +36,10 @@ The next tables show the configuration required to set up the base program withi
 |Minimum number of attributes required to search|1|
 |Maximum number of tracked entity instances to return in search|0|
 
-### Enrollment Details
+</details>
+
+<details>
+<summary>RDQA Program - Enrollment Details</summary>
 
 |**Enrollment Details**|**Value**|
 |------------|-----------|
@@ -58,6 +52,8 @@ The next tables show the configuration required to set up the base program withi
 |Ignore overdue events|No|
 |Feature type|NA|
 |Related Program|-|
+
+</details>
 
 ### Option set
 
@@ -89,14 +85,6 @@ Value type: Text
 |RDQA - Reporting Period End|Date|No|Yes|-|No|
 |RDQA - Reporting Period (Concatenate)|Date|Yes|No|-|No|
 
-### Program Attributes
-#### PRG Program Type
-
-|**Attribute Details**|**Value**|**Notes**|
-|------------|-----------|-----------|
-|Code|PROGRAM_TYPE|This code syntax is for backwards compatibility with HNQIS 1.X|
-|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. <br> RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.| 
-
 ## Stage: Data Verification
 > I do not have access to the indicators, donors, projects xlsx file
 ### Stage Details
@@ -124,14 +112,12 @@ Value type: Text
 > **I think it is a good idea to delete rows such as "Description" since changing them do not affect the program at all**
 > Before moving forward to the Stage Data Elements we should include the Option Set, since you must create them first before assigning them to a data element. 
 
-### Option set
+### Stage: Data Verification - Option set
 
 <details>
 <summary>RDQA - Indicators</summary>
 
 Value type: Text
-
-> This has been changed as per the new JSON filed provided by Mario, will leave this for now just as an example, but will modify to the updated names soon after 
 
 |**Option**|**Code**|
 |------------|-----------|
@@ -341,10 +327,12 @@ Value type: Number
 
 </details>
 
-### Stage Data Elements
+### Stage: Data Verification - Data Elements
 
 >Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
 
+<details>
+</summary>Data Elements</summary>
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Indicator - Indicator|Select Indicator|Text|No|RDQA - Indicators|No|Indicator|
@@ -409,16 +397,7 @@ Value type: Number
 |RDQA - Confidentiality - Data|Confidentiality: Client data is protected|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 |RDQA - Precision - Data|Precision: Data has sufficient detail.|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
-> I may suggest removing the entire Option Set column, there are only 7 data elements that have an option set. This should save some space and to cover it up, advice from the beginning of the section that bold data elements have an option set and to look for the option set section. 
-
-### Stage Attributes
-
-#### HeaderTitle
-|**Attribute Details**||**Notes**|
-|------------|-----------|-----------|
-|Code|HeaderTitle||
-|Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
-|Value in program stage|{{o2rsyUSwyCX.displayName}}||
+</details>
 
 ## Stage: M&E System Assessment
 ### Stage Details
@@ -549,26 +528,7 @@ Value type: Text
 |RDQA - ActionPlan - keyIssue|Action Item|LONG_TEXT|No||No|-|
 |RDQA - ActionPlan - responsible|Person(s) responsible|TEXT|No||No|-|
 
-### Stage Attributes
-
-#### HeaderTitle
-|**Attribute Details**||**Notes**|
-|------------|-----------|-----------|
-|Code|HeaderTitle||
-|Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
-|Value in program stage|{{VPtL2UuAxwm}}||
-
-## Attributes
-|**Object**|**Attribute name**|**Attribute code**|**Description**|**Value**|
-|------------|-----------|-----------|-----------|-----------|
-|Program|PRG Program Type|PROGRAM_TYPE|For TEI landing page, it shows Feedback tab, and feedback handles multi events|RDQA|
-|Program Stage|HeaderTitle|HeaderTitle|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|
-|Data Element|FeedbackText|FeedbackText|Controls the text displayed in the feedback tab|Markdown text<br>Accepts bolds, italics and hyperlinks|
-|Data Element|FeedbackOrder|FeedbackOrder|Controls the order and indenting, as well as hide/ show (hides if null/ blank)|1<br>1.1<br>1.2..|
-
 ## Translations
-
->Working on it
 
 ## Program Rules
 
