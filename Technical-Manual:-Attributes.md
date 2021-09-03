@@ -1,0 +1,52 @@
+# Technical Manual Attributes
+
+This is the continuation of the Technical Manual: RDQA Program. In this manual, we guide you through the attributes required to set up the RDQA Program. This guide does not include any steps to modify the existing data, therefore, we strongly suggest looking at out [Configuration Manual] for more information. 
+
+## RDQA Program Attributes
+
+<details>
+<summary>PRG Program Type</summary>
+
+|**Attribute Details**|**Value**|**Notes**|
+|------------|-----------|-----------|
+|Code|PROGRAM_TYPE|This code syntax is for backwards compatibility with HNQIS 1.X|
+|Options|HNQIS/RDQA|HNQIS: For TEI landing page, it shows Feedback tab, feedback is based on the key event. <br> RDQA:  For TEI landing page, it shows Feedback tab, and feedback handles multi events.| 
+
+</details>
+
+## Stage Attributes
+
+For this section, we include the attributes required within the Data Verification and Action Plan stages. 
+
+<details>
+<summary>Attributes</summary>
+
+|**Attribute Details**||**Notes**|
+|------------|-----------|-----------|
+|Code|HeaderTitle||
+|Expected Value|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|
+|Value in program stage|{{VPtL2UuAxwm}}||
+
+</details>
+
+## Attributes
+
+We also include a more in detailed table of the attributes included within the RDQA Program. 
+
+<details>
+<summary>Attributes overview</summary>
+
+|**Object**|**Attribute name**|**Attribute code**|**Description**|**Value**|
+|------------|-----------|-----------|-----------|-----------|
+|Program|PRG Program Type|PROGRAM_TYPE|For TEI landing page, it shows Feedback tab, and feedback handles multi events|RDQA|
+|Program Stage|HeaderTitle|HeaderTitle|Controls the text to render in the program stage name.<br>1. DisplayName = option name (according to language)<br>2. name = option name (ignore translations)<br>3. code = option code|Possible values:<br>1. {{DEid.displayName}<br>2. {{DEid.name}}<br>3. {{DEid.code}}<br>Example: {{o2rsyUSwyCX.displayName}}|
+|Data Element|FeedbackText|FeedbackText|Controls the text displayed in the feedback tab|Markdown text<br>Accepts bolds, italics and hyperlinks|
+|Data Element|FeedbackOrder|FeedbackOrder|Controls the order and indenting, as well as hide/ show (hides if null/ blank)|1<br>1.1<br>1.2..|
+
+</details>
+
+## What comes next?
+
+Now that you are ready with the basic RDQA Program and the Program Attributes, only the Program rule variables and Program rules are left. 
+
+[Program manual: Analytics]
