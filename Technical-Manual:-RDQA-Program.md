@@ -15,7 +15,7 @@ This technical guide provides the configuration required to re-create the defaul
 The next tables show the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
 
 <details>
-<summary>RDQA Program: Program details</summary>
+<summary> RDQA Program: Program details </summary>
 
 |**Program details**|**Value**|
 |------------|-----------|
@@ -90,7 +90,9 @@ Value type: Text
 
 </details>
 
-## Stage: Data Verification
+## Stage: Data Verification 
+
+Data verification is the stage where the quantitative comparison of reported data is performed. This includes the review of the timeliness, completeness and availability. To do so, the following program settings has to be set. To know more about how to configure this part please visit. 
 
 <details>
 <summary>Stage settings</summary>
@@ -617,3 +619,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |------------|-----------|-----------|
 
 </details>
+
+## What comes next?
+
+This technical manual is currently partitioned in three parts, RDQA Program, 
