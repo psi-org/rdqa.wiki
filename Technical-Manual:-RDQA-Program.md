@@ -15,7 +15,7 @@ This technical guide provides the configuration required to re-create the defaul
 The next tables show the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
 
 <details>
-<summary>RDQA Program - Program details</summary>
+<summary>RDQA Program: Program details</summary>
 
 |**Program details**|**Value**|
 |------------|-----------|
@@ -39,7 +39,7 @@ The next tables show the configuration required to set up the base program withi
 </details>
 
 <details>
-<summary>RDQA Program - Enrollment Details</summary>
+<summary>RDQA Program: Enrollment Details</summary>
 
 |**Enrollment Details**|**Value**|
 |------------|-----------|
@@ -55,7 +55,7 @@ The next tables show the configuration required to set up the base program withi
 
 </details>
 
-### Option set
+### RDQA Program: Option set
 
 <details>
 <summary>RDQA - Health Areas</summary>
@@ -75,7 +75,10 @@ Value type: Text
 
 </details>
 
-### Tracked Entity Attributes
+### RDQA Program: Tracked Entity Attributes
+
+<details>
+<summary>Tracked Entity Attributes</summary>
 
 |**Name**|**Value**|**Display in list**|**Mandatory**|**Option set**|**Searchable**|
 |------------|-----------|-----------|-----------|-----------|-----------|
@@ -85,9 +88,13 @@ Value type: Text
 |RDQA - Reporting Period End|Date|No|Yes|-|No|
 |RDQA - Reporting Period (Concatenate)|Date|Yes|No|-|No|
 
+</details>
+
 ## Stage: Data Verification
-> I do not have access to the indicators, donors, projects xlsx file
-### Stage Details
+
+<details>
+<summary>Stage settings</summary>
+
 |**Program stage settings**|**Value**|
 |------------|-----------|
 |Name|Data Verification|
@@ -109,10 +116,9 @@ Value type: Text
 |Description of report date|-|
 |Description of due date|-|
 
-> **I think it is a good idea to delete rows such as "Description" since changing them do not affect the program at all**
-> Before moving forward to the Stage Data Elements we should include the Option Set, since you must create them first before assigning them to a data element. 
+</details>
 
-### Stage: Data Verification - Option set
+### Data Verification: Option set
 
 <details>
 <summary>RDQA - Indicators</summary>
@@ -327,12 +333,14 @@ Value type: Number
 
 </details>
 
-### Stage: Data Verification - Data Elements
+### Data Verification: Data Elements
 
->Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
+Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
 
 <details>
-</summary>Data Elements</summary>
+
+<summary>Data Elements</summary>
+
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Indicator - Indicator|Select Indicator|Text|No|RDQA - Indicators|No|Indicator|
@@ -400,7 +408,11 @@ Value type: Number
 </details>
 
 ## Stage: M&E System Assessment
-### Stage Details
+### M&E System Assessment: Stage Details
+
+<details>
+<Summary>M&E System Assessment - Program Stage Settings</summary>
+
 |**Program stage settings**|**Value**|
 |------------|-----------|
 |Name|M&E System Assessment|
@@ -424,10 +436,12 @@ Value type: Number
 |Description of report date|-|
 |Description of due date|-|
 
-### Option set
+</details>
+
+### M&E System Assessment: Option set
 
 <details>
-<summary>RDQA- Assessment</summary>
+<summary>RDQA - Assessment</summary>
 
 Value type: Number
 
@@ -440,33 +454,43 @@ Value type: Number
 
 </details>
 
-### Stage Data Elements
+### M&E System Assessment: Stage Data Elements
+
+<details>
+<summary>Data Elements</summary>
+
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Assessment - Assessed Staff|Assessed Staff|LONG_TEXT|No|-|No|Assessment (1/2)|
 |RDQA - Assessment - Assessment Team|Assessment Team|LONG_TEXT|No|-|No|Assessment (1/2)|
 |RDQA - Assessment - instructions1|INSTRUCTIONS TO THE QUALITY OFFICER|LONG_TEXT|No|-|No|Assessment (1/2)|
-|RDQA - Assessment - Explain data usage|1.9 Staff explain data use correctly|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - Explain indicators|1.1 Staff explained indicator correctly|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - Standard tools for services|1.2 Standard reporting tools for services|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - Standard tools for stock|1.3 Standard reporting tools for stock|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - adequate storage|1.12 Adequate and sufficient filing system|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - routine data checks|1.6 Staff explains data checks correctly|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - clear instructions|1.4 Tool guidance available|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - data handling guide|1.10 Documented data handling guidance|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - feedback|1.8 Documented feedback to site of reports|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - written guidlines|1.7 Documented reporting guidelines|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - periodic reports|1.5 Documented review of site level reports|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - quality controls|1.11 Documented quality controls in place|NUMBER|No|RDQA- Assessment|No|Assessment (1/2)|
-|RDQA - Assessment - quality controls database|2.3 Passwords in place|NUMBER|No|RDQA- Assessment|No|Assessment (2/2)|
-|RDQA - Assessment - instructions2|INSTRUCTIONS TO THE QUALITY OFFICER|LONG_TEXT|No|RDQA- Assessment|No|Assessment (2/2)|
-|RDQA - Assessment - quality controls electronic|2.2 Digital 1st data entry quality control|NUMBER|No|RDQA- Assessment|No|Assessment (2/2)|
-|RDQA - Assessment - quality controls paper|2.1 Paper to digital entry quality control|NUMBER|No|RDQA- Assessment|No|Assessment (2/2)|
-|RDQA - Assessment - back-up files|2.4 Systems back ups in place|NUMBER|No|RDQA- Assessment|No|Assessment (2/2)|
-|RDQA - Assessment - written guidance copy|2.5 Documented stock management guidance|NUMBER|No|RDQA- Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - Explain data usage|1.9 Staff explain data use correctly|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - Explain indicators|1.1 Staff explained indicator correctly|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - Standard tools for services|1.2 Standard reporting tools for services|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - Standard tools for stock|1.3 Standard reporting tools for stock|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - adequate storage|1.12 Adequate and sufficient filing system|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - routine data checks|1.6 Staff explains data checks correctly|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - clear instructions|1.4 Tool guidance available|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - data handling guide|1.10 Documented data handling guidance|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - feedback|1.8 Documented feedback to site of reports|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - written guidlines|1.7 Documented reporting guidelines|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - periodic reports|1.5 Documented review of site level reports|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - quality controls|1.11 Documented quality controls in place|NUMBER|No|RDQA - Assessment|No|Assessment (1/2)|
+|RDQA - Assessment - quality controls database|2.3 Passwords in place|NUMBER|No|RDQA - Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - instructions2|INSTRUCTIONS TO THE QUALITY OFFICER|LONG_TEXT|No|RDQA - Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - quality controls electronic|2.2 Digital 1st data entry quality control|NUMBER|No|RDQA - Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - quality controls paper|2.1 Paper to digital entry quality control|NUMBER|No|RDQA - Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - back-up files|2.4 Systems back ups in place|NUMBER|No|RDQA - Assessment|No|Assessment (2/2)|
+|RDQA - Assessment - written guidance copy|2.5 Documented stock management guidance|NUMBER|No|RDQA - Assessment|No|Assessment (2/2)|
+
+</details>
 
 ## Stage: Action Plan
-### Stage Details
+### Action Plan: Stage Details
+
+<details>
+<summary>Stage Details</summary>
+
 |**Program stage settings**|**Value**|
 |------------|-----------|
 |Name|Action Plan|
@@ -489,6 +513,8 @@ Value type: Number
 |Feature Type|None|
 |Description of report date|-|
 |Description of due date|-|
+
+</details>
 
 ### Option set
 
@@ -518,7 +544,11 @@ Value type: Text
 
 </details>
 
-### Stage Data Elements
+### Action Plan: Data Elements
+
+<details>
+<summary>Data Elements</summary>
+
 |**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
 |------------|-----------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - ActionPlan - ActionPoint|Action Point|LONG_TEXT|No||No|-|
@@ -528,16 +558,16 @@ Value type: Text
 |RDQA - ActionPlan - keyIssue|Action Item|LONG_TEXT|No||No|-|
 |RDQA - ActionPlan - responsible|Person(s) responsible|TEXT|No||No|-|
 
-## Translations
+</details>
 
 ## Program Rules
 
 ### Program Rule Variables
 
-Version 1.0
+In this section you will find the Program rule variables required to set up your program rules and indicators. It is important to mention that the column "Use code for option set" option "True" in indicates that you must check the "Use code for option set" checkbox, while "False" indicates otherwise.
 
-> Before moving forward, please consider that "True" indicates that you must check the "Use code for option set" checkbox, while "False" indicates otherwise
-> As a friendly reminder, depending on your Source type you will be asked for either a Tracked Entity Attribute or a Data element.
+<details>
+<summary>Program rule variables</summary>
 
 |**Name**|**Use code for option set**|**Source type**|**Data element**|
 |------------|-----------|-----------|-----------|
@@ -553,39 +583,11 @@ Version 1.0
 |RecountSummaryReport|False|Data element in current event|RDQA - Accuracy - RecountSummaryReport|
 |images|True|Data element in current event|RDQA - Summary Report Picture|
 
-Version 2.0
-
-<details>
-<summary>Tracked Entity Attribute</summary>
-
-|**Name**|**Use code for option set**|**Tracked entity attribute**|
-|------------|-----------|-----------|
-|periodEnd|False|RDQA - Reporting Period End|
-|periodStart|False|RDQA - Reporting Period Start|
-|healthArea|False|RDQA - Health Area|
-
-</details>
-
-<details>
-<summary>Data Elements</summary>
-
-|**Name**|**Use code for option set**|**Source type**|**Data element**|
-|------------|-----------|-----------|-----------|
-|assessmentQ1|False|Data element from the newest event in the current program|RDQA - Assessment - Explain indicators|
-|indicator|False|Data element from the newest event in the current program|RDQA - Indicator - Indicator|
-|DisplayInfo|False|Data element in current event|RDQA - Previous Information|
-|DocvsPlatformVAR|False|Data element in current event|RDQA - Accuracy - DocsvsMISPlatform - Variation|
-|DocvsSumVAR|False|Data element in current event|RDQA - Accuracy - DocsvsSummaryReport - variation|
-|ExpectedReports|False|Data element in current event|RDQA - Timeliness -  ExpectedSummaryReports|
-|P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
-|P1 Platform|False|Data element in current event|RDQA - Accuracy - period1Platform|
-|P1 Reports|False|Data element in current event|RDQA - Accuracy - period1Reports|
-
 </details>
 
 ### Program Rules
 
-> To check with Rodolfo and Nancy on tomorrow meeting to determine if any of the following formats is okay to present the information before moving forward. 
+Program rules are of uttermost importance when setting up the logic behind the many stages that compose the RDQA Program. In the next section you will find two tables. Program Rules that you can modify depending on your needs. 
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
