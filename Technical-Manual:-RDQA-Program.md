@@ -630,4 +630,5 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 Once you have set up the base of the RDQA Program, you may continue with the attributes and the analytics. We strongly recommend following the order described at the beginning of this technical manual. 
 
 [Technical Manual Attributes](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Attributes)
+
 [Technical Manual Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Analytics)
