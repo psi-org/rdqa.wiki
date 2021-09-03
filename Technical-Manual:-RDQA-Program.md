@@ -587,7 +587,10 @@ In this section you will find the Program rule variables required to set up your
 
 ### Program Rules
 
-Program rules are of uttermost importance when setting up the logic behind the many stages that compose the RDQA Program. In the next section you will find two tables. Program Rules that you can modify depending on your needs. 
+Program rules define the logic behind the stages of the RDQA Program. You will find two set of program rules, one that includes the program rules that you can modify depending on your needs and, one that includes program rules that cannot be modify to ensure the RDQA Program will work as intended. 
+
+<details>
+<summary>Modifiable program rules</summary>
 
 |**Name**|**Condition**|**Action**|
 |------------|-----------|-----------|
@@ -605,40 +608,12 @@ Program rules are of uttermost importance when setting up the logic behind the m
 |PR58 - Hide images if 'one'|`#{images} == 'one'`|`Hide field: RDQA - Summary Report Pict 21`<br>`Hide field: RDQA - Summary Report Pict 23`<br>`Hide field: RDQA - Summary Report Pict 25`<br>`Hide field: RDQA - Summary Report Pict 24`<br>`Hide field: RDQA - Summary Report Pict 22`|
 |PR20 - case5 - Source document vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSourceDocs')`<br>`&& d2:hasValue('RecountMISPlatform')`<br>`&& #{RecountSourceDocs} > 0`<br>`&& (#{RecountSourceDocs} < #{RecountMISPlatform})`<br>`&& ((#{RecountMISPlatform} /#{RecountSourceDocs}) >= 2)`|`Assign value: 0 to field`<br>`RDQA - Accuracy - DocsvsMISPlatform - Variation 2`|
 
->Will remove the || sign from the condition on PR30 and PR27 but will ask later for it.
+</details>
 
-## Analytics 
-### Program Indicators
+<details>
+<summary>Non-modifiable Program rules</summary>
 
-In the following section, you will find the 
+|**Name**|**Condition**|**Action**|
+|------------|-----------|-----------|
 
-#### Analytic type: Event
-|**Name**|**Aggregation Type**|**Expression**|**Filter**|
-|------------|-----------|-----------|-----------|
-|PI4.8 Malaria Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'MAL'`|
-|PI4.7 Hypertension Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'HT'`|
-|PI4.6 Sanitation Overall Data Verification Score|AVERAGE|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|`A{FHZRRuX1lyN} == 'S'`|
-
-> Expression for Data Verification Score
-
-|**Name**|**Filter**|**Expression**|**Aggregation Type**|
-|------------|-----------|-----------|-----------|
-|PI4.8 Malaria Overall Data Verification Score<br>PI4.7 Hypertension Overall Data Verification Score<br>PI4.6 Sanitation Overall Data Verification Score|`A{FHZRRuX1lyN} == 'MAL'`<br>`A{FHZRRuX1lyN} == 'HT'`<br>`A{FHZRRuX1lyN} == 'S'`|`( ( (#{vKV40XCuno0.SZ2OrnqWHRl} + `<br>`#{vKV40XCuno0.RLZAabjkJuH} + `<br>`#{vKV40XCuno0.LMeJ75Bjffa}) /3)+ `<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + `<br>`(#{vKV40XCuno0.sOi40s2JqKB}) + `<br>`(#{vKV40XCuno0.Sg6B9cSGTfO}*100) + `<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + `<br>`(#{vKV40XCuno0.CzfIL9uW9EH}*100) + `<br>`#{vKV40XCuno0.jWWgAo2rkHo} )/7`|AVERAGE|
-
-
-
-
-#### Analytic type: Enrollment
-
-|**Name**|**Aggregation Type**|**Expression**|**Filter**|
-|------------|-----------|-----------|-----------|
-
-
-> Suggestion: Create tables equal to the amount of analytic types, instead of adding the column. This should lead us to the creation of table 1 for EVENT and table 2 for ENROLLMENT 
-
-> Suggestion two: Expressions are the same every now and then depending on the criteria getting qualified. 
-
-### Dashboards
-#### RDQA Dashboard
-#### RDQA Data Quality Score
-
+</details>
