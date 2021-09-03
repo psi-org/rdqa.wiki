@@ -1,5 +1,7 @@
 # Technical documentation
 
+This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. 
+
 # Metadata Management 
 
 RDQA is a tracker program with three stages:
@@ -410,6 +412,9 @@ Before moving forward, we recommend reviewing the [Configuration Manual](https:/
 </details>
 
 ## Stage: M&E System Assessment
+
+
+
 ### M&E System Assessment: Stage Details
 
 <details>
@@ -622,4 +627,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 ## What comes next?
 
-This technical manual is currently partitioned in three parts, RDQA Program, 
+Once you have set up the base of the RDQA Program, you may continue with the attributes and the analytics. We strongly recommend following the order described at the beginning of this technical manual. 
+
+[Technical Manual Attributes](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Attributes)
+[Technical Manual Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Analytics)
