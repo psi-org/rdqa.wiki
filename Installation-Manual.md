@@ -11,7 +11,7 @@ It is possible to find differences in behaviors of the legends and program rules
 
 # Metadata Packages
 ## Packages content
-Metadata is divided in three main json files:
+Metadata is divided in three json files:
 
 ### 1. **RDQA Server Attributes**
 
