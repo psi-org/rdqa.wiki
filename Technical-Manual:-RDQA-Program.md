@@ -134,102 +134,26 @@ Value type: Text
 |Health Area 1 - Indicator 1|HA143|
 |Health Area 1 - Indicator 2|HA144|
 |Health Area 1 - Indicator 3|HA145|
-|Health Area 1 - Indicator 4|HA146|
-|Health Area 1 - Indicator 5|HA147|
-|Health Area 1 - Indicator 6|HA148|
-|Health Area 1 - Indicator 7|HA149|
-|Health Area 1 - Indicator 8|HA150|
-|Health Area 1 - Indicator 9|HA151|
-|Health Area 1 - Indicator 10|HA152|
-|Health Area 1 - Indicator 11|HA153|
-|Health Area 1 - Indicator 12|HA154|
-|Health Area 1 - Indicator 13|HA155|
-|Health Area 1 - Indicator 14|HA156|
-|Health Area 1 - Indicator 15|HA157|
-|Health Area 1 - Indicator 16|HA158|
-|Health Area 1 - Indicator 17|HA159|
-|Health Area 1 - Indicator 18|HA160|
-|Health Area 1 - Indicator 19|HA161|
-|Health Area 1 - Indicator 20|HA162|
-|Health Area 1 - Indicator 21|HA163|
-|Health Area 1 - Indicator 22|HA180|
 |Health Area 1 - Other|HA1Oth|
 |Health Area 2 - Indicator 1|HA21|
 |Health Area 2 - Indicator 2|HA210|
 |Health Area 2 - Indicator 3|HA211|
-|Health Area 2 - Indicator 4|HA212|
-|Health Area 2 - Indicator 5|HA213|
-|Health Area 2 - Indicator 6|HA214|
-|Health Area 2 - Indicator 7|HA215|
-|Health Area 2 - Indicator 8|HA216|
-|Health Area 2 - Indicator 9|HA217|
-|Health Area 2 - Indicator 10|HA218|
-|Health Area 2 - Indicator 11|HA219|
-|Health Area 2 - Indicator 12|HA22|
-|Health Area 2 - Indicator 13|HA220|
-|Health Area 2 - Indicator 14|HA221|
-|Health Area 2 - Indicator 15|HA222|
-|Health Area 2 - Indicator 16|HA223|
-|Health Area 2 - Indicator 17|HA224|
-|Health Area 2 - Indicator 18|HA225|
-|Health Area 2 - Indicator 19|HA226|
-|Health Area 2 - Indicator 20|HA227|
-|Health Area 2 - Indicator 21|HA228|
-|Health Area 2 - Indicator 22|HA229|
-|Health Area 2 - Indicator 23|HA23|
-|Health Area 2 - Indicator 24|HA230|
-|Health Area 2 - Indicator 25|HA231|
-|Health Area 2 - Indicator 26|HA232|
-|Health Area 2 - Indicator 27|HA233|
-|Health Area 2 - Indicator 28|HA234|
-|Health Area 2 - Indicator 29|HA235|
-|Health Area 2 - Indicator 30|HA236|
-|Health Area 2 - Indicator 31|HA24|
-|Health Area 2 - Indicator 32|HA25|
-|Health Area 2 - Indicator 33|HA26|
-|Health Area 2 - Indicator 34|HA27|
-|Health Area 2 - Indicator 35|HA28|
-|Health Area 2 - Indicator 36|HA29|
 |Health Area 2 - Other|HA2Oth|
 |Health Area 3 - Indicator 1|HA376|
 |Health Area 3 - Indicator 2|HA377|
 |Health Area 3 - Indicator 3|HA378|
-|Health Area 3 - Indicator 4|HA379|
 |Health Area 3 - Other|HA3Oth|
 |Health Area 4 - Indicator 1|HA464|
 |Health Area 4 - Indicator 2|HA465|
 |Health Area 4 - Indicator 3|HA466|
-|Health Area 4 - Indicator 4|HA467|
-|Health Area 4 - Indicator 5|HA468|
 |Health Area 4 - Other|HA4Oth|
 |Health Area 5 - Indicator 1|HA5100|
 |Health Area 5 - Indicator 2|HA5101|
 |Health Area 5 - Indicator 3|HA5102|
-|Health Area 5 - Indicator 4|HA5103|
-|Health Area 5 - Indicator 5|HA581|
-|Health Area 5 - Indicator 6|HA582|
-|Health Area 5 - Indicator 7|HA583|
-|Health Area 5 - Indicator 8|HA584|
-|Health Area 5 - Indicator 9|HA585|
-|Health Area 5 - Indicator 10|HA586|
-|Health Area 5 - Indicator 11|HA587|
-|Health Area 5 - Indicator 12|HA588|
-|Health Area 5 - Indicator 13|HA589|
-|Health Area 5 - Indicator 14|HA590|
-|Health Area 5 - Indicator 15|HA591|
-|Health Area 5 - Indicator 16|HA592|
-|Health Area 5 - Indicator 17|HA593|
-|Health Area 5 - Indicator 18|HA594|
-|Health Area 5 - Indicator 19|HA595|
-|Health Area 5 - Indicator 20|HA596|
-|Health Area 5 - Indicator 21|HA597|
-|Health Area 5 - Indicator 22|HA598|
-|Health Area 5 - Indicator 23|HA599|
 |Health Area 5 - Other|HA5Oth|
 |Health Area 6 - Indicator 1|HA669|
 |Health Area 6 - Indicator 2|HA670|
 |Health Area 6 - Indicator 3|HA671|
-|Health Area 6 - Indicator 4|HA672|
 |Health Area 6 - Other|HA6Oth|
 |Health Area 7 - Indicator 1|HA773|
 |Health Area 7 - Indicator 2|HA774|
@@ -238,9 +162,6 @@ Value type: Text
 |Health Area 8 - Indicator 1|HA837|
 |Health Area 8 - Indicator 2|HA838|
 |Health Area 8 - Indicator 3|HA839|
-|Health Area 8 - Indicator 4|HA840|
-|Health Area 8 - Indicator 5|HA841|
-|Health Area 8 - Indicator 6|HA842|
 |Health Area 8 - Other|HA8Oth|
 
 </details>
