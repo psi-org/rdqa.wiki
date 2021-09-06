@@ -11,7 +11,7 @@
 # Data Capture 
 * User roles to capture data in android App
 ## Recommended devices
-In the next link XXXXXX could be found extensive details about the minimum adn recommended specifications of different devices: mobile phones, tablets and Chromebooks. The main points are the following:
+In the next link XXXXXX could be found extensive details about the minimum and recommended specifications of different devices: mobile phones, tablets and Chromebooks. The main points are the following:
 * The device must last more than 2 years.
 * For the devices working with Android, the minimum version supported is Android 4.4 (wich will be discontinued on Apr/2022); while the minimum recommended version is Android 7.X. For the devices with Chrome OS, the operating system can be updated for at least 5 years after release.
 * The minimum RAM capacity for mobile devices should be 1.0-1.5Gb while the recommended capacity should be +2.0Gb. In the case of Chromebooks the minimum is 4Gb and the recommended is 8Gb.
