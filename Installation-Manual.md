@@ -44,11 +44,23 @@ Learn more about RDQA Analytics in the [technical manual](https://github.com/psi
 
 ## Metadata packages location
 
-The three packages are located in the Metadata folder in this repository. Click [here](https://github.com) to see the folder.
+The three packages are located in the Metadata folder in this repository. Click [here](https://github.com/psi-mis/rdqa/tree/main/Metadata) to see the folder.
 
 ## Requirements for installation
-### Server
 ### User
+The minimun roles for a user to import the metadata packages are summarized in the tables below:
+
+1. For RDQA Server Attributes json file:
+
+|Metadata|Apps|Tracker|Import-Export|System|
+|--------|----|-------|-------------|------|
+|Add/Update Private <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Program Rules <br> Program Stage <br> Tracked Entity Attribute|||||
+
+2. For RDQA Program json file:
+
+|Metadata|Apps|Tracker|Import-Export|System|
+|--------|----|-------|-------------|------|
+|Add/Update Private <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Tracked Entity Attribute <br>Add/Update Public  <br> Program Rules <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 ## Installation
 * Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
