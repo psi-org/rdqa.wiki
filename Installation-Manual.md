@@ -1,9 +1,47 @@
-# Server Properties (To confirm with Rodolfo)
-* Versions recommended
+# Server Information (To confirm)
+
+## DHIS2 Installation
+DHIS2 is an open source software and is free for any user to install. The deployment of the instance requires a web server. Visit [DHIS2 Website](https://dhis2.org/downloads/) to learn more about the different versions and how to install or upgrade your server.
+
+## Recommended versions
+The RDQA Metadata packages have been tested in versions 2.33 to 2.36. Any version outside this list, should be tested before any implementation.
+It is possible to find differences in behaviors of the legends and program rules.
 
 # Metadata Packages
-* Packages context
+## Packages content
+Metadata is divided in three main json files:
+
+1. **RDQA Server Attributes**
+
+This is the first file to import into the server. This package contais attributes objects, which works as additional fields of information to most of the metadata objects. These attributes are fully compatible with any of the server versions mentioned above. 
+
+It is necessary to import this package since some of the objects in `RDQA Program package` refer to the attributes.
+
+Learn more about RDQA Server Attributes in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Attributes).
+2. **RDQA Program**
+
+This file contains all the objects related to the program: Data elements, Tracked Entity Attributes, Option sets, Option Groups, Program, Program stages, Program rules, Program indicators and legends. 
+
+Learn more about RDQA Program in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-RDQA-Program).
+
+3. **RDQA Analytics**
+
+The Analytics file contains four dashboards:
+
+* _Basic Dashboard:_ Displays 4 event reports and one pivot table indicating information such as number of assessments in a period of time, main scores per health area and per donor and indicator. 
+
+* _RDQA Data Quality Score, Data Verification & M&E Systems Assessment:_ Displays a pivot table per health with the 3 scores (Overall Data Quality score, Assessment Score and Data verification Score). It also displays an event report with the data verification score per dimension per indicator.
+
+* _RDQA Global:_ Contains one pivot table with the amount of assessments, expected assessments and the percentage of assessments undertaken against target.
+`ASK RODOLFO ABOUT THE DATA SET`
+
+* _RDQA Progress:_ Presents a pivot table per health area indicating the number of assessments and the percentage of achievement against the target.
+
+Learn more about RDQA Analytics in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics).
+
 * Where are located (to download)
+
+
 * User roles to import packages
 * How to import the packages
 * Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
