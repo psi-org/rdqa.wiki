@@ -45,8 +45,8 @@ We also include a more in detailed table of the attributes included within the R
 
 </details>
 
-## What's next?
+# What's next?
 
 Now that you are ready with the RDQA Program and its attributes, you are ready to go to the analytics. Please click in the link below to quickly go to this section of the technical manual. 
 
-[Program manual: Analytics]
+[Program manual: Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics)
