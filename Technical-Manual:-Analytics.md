@@ -42,5 +42,15 @@ Program indicators allow to generate calculated fields which can then be used to
 
 ## Dashboards
 
-This section includes pivot tablets and graphs that you need to create your own dashboard. We suggest following the format that we include in this technical manual. 
+This section includes pivot tablets and graphs that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as an example, for real projects, please use your own organisational units.
+
+### RDQA Dashboard
+
+### RDQA Data Quality Score, Data Verification & M&E Systems Assessment
+
+### RDQA Global
+
+### RDQA Progress
+
+
 
