@@ -617,6 +617,8 @@ In this section you will find the Program rule variables required to set up your
 |PrecisionData|True|Data element from previous event|RDQA - Precision - Data|
 |TimelinesExpectedSummaryReports|False|Data element from previous event|RDQA - Timeliness - ExpectedSummaryReports|
 |TimelinesReceivedSummaryReports|False|Data element from previous event|RDQA - Timeliness -  ReceivedSummaryReports|
+|TimelinesReportOnTime|False|Data element from previous event|RDQA - Timeliness -  ReportsOnTime|
+|indicatorPrev|False|Data element from previous event|RDQA - Indicator - Indicator|
 
 </details>
 
@@ -653,7 +655,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 </details>
 
-## What comes next?
+## What's next?
 
 Once you have set up the base of the RDQA Program, you may continue with the attributes and the analytics. We strongly recommend following the order described at the beginning of this technical manual. 
 
