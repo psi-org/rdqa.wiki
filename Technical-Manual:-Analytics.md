@@ -26,6 +26,9 @@ Program indicators allow to generate calculated fields which can then be used to
 |3.7.1 Source vs. Summary|Average/Event|`#{vKV40XCuno0.RLZAabjkJuH}`||
 |3.7.2 Source vs. MIS or donor|Average/Event|`#{vKV40XCuno0.SZ2OrnqWHRl}`||
 |3.7.3 Summary vs. MIS or donor|Average/Event|`#{vKV40XCuno0.LMeJ75Bjffa}`||
+|PI 1- Number of Assessments conducted|Count/Enrollment|`V{enrollment_count}`|
+|PI1.1- Number of Assessments conducted HA2|Count/Enrollment|`V{enrollment_count}`|
+
 
 
 </details>
