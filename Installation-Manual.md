@@ -1,3 +1,5 @@
+# Content
+
 # Server Information (To confirm)
 
 ## DHIS2 Installation
@@ -11,7 +13,7 @@ It is possible to find differences in behaviors of the legends and program rules
 ## Packages content
 Metadata is divided in three main json files:
 
-1. **RDQA Server Attributes**
+### 1. **RDQA Server Attributes**
 
 This is the first file to import into the server. This package contais attributes objects, which works as additional fields of information to most of the metadata objects. These attributes are fully compatible with any of the server versions mentioned above. 
 
@@ -19,13 +21,13 @@ It is necessary to import this package since some of the objects in `RDQA Progra
 
 Learn more about RDQA Server Attributes in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Attributes).
 
-2. **RDQA Program**
+### 2. **RDQA Program**
 
 This file contains all the objects related to the program: Data elements, Tracked Entity Attributes, Option sets, Option Groups, Program, Program stages, Program rules, Program indicators and legends. 
 
 Learn more about RDQA Program in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-RDQA-Program).
 
-3. **RDQA Analytics**
+### 3. **RDQA Analytics**
 
 The Analytics file contains four dashboards:
 
