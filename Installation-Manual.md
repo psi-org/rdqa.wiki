@@ -18,6 +18,7 @@ This is the first file to import into the server. This package contais attribute
 It is necessary to import this package since some of the objects in `RDQA Program package` refer to the attributes.
 
 Learn more about RDQA Server Attributes in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Attributes).
+
 2. **RDQA Program**
 
 This file contains all the objects related to the program: Data elements, Tracked Entity Attributes, Option sets, Option Groups, Program, Program stages, Program rules, Program indicators and legends. 
