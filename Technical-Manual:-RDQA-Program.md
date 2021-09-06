@@ -609,7 +609,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 # Can I modify something?
 
-> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality.
+> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. 
 
 We provide the basic on how to set up the RDQA Program, for changes we suggest you to check the following insights:
 
