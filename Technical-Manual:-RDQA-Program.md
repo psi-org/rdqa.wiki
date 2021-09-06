@@ -629,6 +629,24 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 <details>
 <summary>Modifiable program rules</summary>
 
+|**Name**|**Condition**|**Action**|
+|------------|-----------|-----------|
+|PR34 - Health Area 'HA2'|`A{healthArea} == 'HA2'`|`Show option group: "RDQA - Health Area 2" on "RDQA - Indicator - Indicator"`|
+|PR35 - Health Area 'HA8'|`A{healthArea} == 'HA8'`|`Show option group: "RDQA - Health Area 8" on "RDQA - Indicator - Indicator"`|
+|PR36 - Health Area 'HA1'|`A{healthArea} == 'HA1'`|`Show option group: "RDQA - Health Area 1" on "RDQA - Indicator - Indicator"`|
+|PR37 - Health Area 'HA4'|`A{healthArea} == 'HA4'`|`Show option group: "RDQA - Health Area 4" on "RDQA - Indicator - Indicator"`|
+|PR38 - Health Area 'HA6'|`A{healthArea} == 'HA6'`|`Show option group: "RDQA - Health Area 6" on "RDQA - Indicator - Indicator"`|
+|PR39 - Health Area 'HA7'|`A{healthArea} == 'HA7'`|`Show option group: "RDQA - Health Area 7" on "RDQA - Indicator - Indicator"`|
+|PR40 - Health Area 'HA3'|`A{healthArea} == 'HA3'`|`Show option group: "RDQA - Health Area 3" on "RDQA - Indicator - Indicator"`|
+|PR41 - Health Area 'HA5'|`A{healthArea} == 'HA5'`|`Show option group: "RDQA - Health Area 5" on "RDQA - Indicator - Indicator"`|
+|PR44 - Hide DE Other HA2|`#{indicatorOPT}  != 'HA2Oth'`|`Hide field: "RDQA - Indicator - Other HA2"`|
+|PR45 - Hide DE Other HA8|`#{indicatorOPT}  != 'HA8Oth'`|`Hide field: "RDQA - Indicator - Other HA8"`|
+|PR46 - Hide DE Other HA|`#{indicatorOPT}  != 'HA1Oth'`|`Hide field: "RDQA - Indicator - Other HA1"`|
+|PR47 - Hide DE Other HA4|`#{indicatorOPT}  != 'HA4Oth'`|`Hide field: "RDQA - Indicator - Other HA4"`|
+|PR48 - Hide DE Other HA6|`#{indicatorOPT}  != 'HA6Oth'`|`Hide field: "RDQA - Indicator - Other HA6"`|
+|PR49 - Hide DE Other HA7|`#{indicatorOPT}  != 'HA7Oth'`|`Hide field: "RDQA - Indicator - Other HA7"`|
+|PR50 - Hide DE Other HA3|`#{indicatorOPT}  != 'HA3Oth'`|`Hide field: "RDQA - Indicator - Other HA3"`|
+|PR52 - Hide DE Other HA5|`#{indicatorOPT}  != 'HA5Oth'`|`Hide field: "RDQA - Indicator - Other HA5"`|
 |
 
 </details>
@@ -663,10 +681,17 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR23 - case3 - Summary sheet vs. [PSI DHIS2 or in-platform MIS or donor reports]  (%variation)|`d2:hasValue('RecountSummaryReport') &&`<br> `d2:hasValue('RecountMISPlatform') &&`<br> `#{RecountSummaryReport} > 0 &&`<br> `(#{RecountSummaryReport} < #{RecountMISPlatform}) &&`<br> `((#{RecountMISPlatform} /#{RecountSummaryReport}) < 2)`|`Assign value: "200-((#{RecountMISPlatform}*100) /#{RecountSummaryReport})" to field`<br> `"RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation"`|
 |PR24 - case4 - Summary sheet vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSummaryReport') &&`<br> `d2:hasValue('RecountMISPlatform') &&`<br> `#{RecountSummaryReport} == 0 &&`<br> `#{RecountMISPlatform} > 0`|`Assign value: "0" to field "RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation"`|
 |PR25 - case5 - Summary sheet vs. [PSI DHIS2 or in-platform MIS or donor reports] (%variation)|`d2:hasValue('RecountSummaryReport') &&`<br> `d2:hasValue('RecountMISPlatform') &&`<br> `#{RecountSummaryReport} > 0 &&`<br> `(#{RecountSummaryReport} < #{RecountMISPlatform}) && ((#{RecountMISPlatform} /#{RecountSummaryReport}) >= 2)`|`Assign value: "0" to field "RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation"`|
-|PR26 - Assign instructions|true|`Assign value: "'Indicate <Yes -completely> if there is documented evidence or examples where relevant, `<br>`and <Partly> if site state they meet the requirement but has no evidence or examples.`<br>` Indicate <No - not at all> if requirement is not met.`<br> `Indicate <N/A - not applicable> where the requirement does not apply.'"`<br> `to field "RDQA - Assessment - instructions1"`<br>`Assign value: "'Assess the following if applicable to the site. If not, enter "N/A - not applicable"'"`<br> `to field "RDQA - Assessment - instructions2"`|
-|PR27 - Recount Doc Source|`d2:hasValue('P1 Docs')`<br> `d2:hasValue('P2 Docs')`<br> `d2:hasValue('P3 Docs')`|`Assign value: "#{P1 Docs} + #{P2 Docs} + #{P3 Docs}"`<br> `to field "RDQA - Accuracy - RecountSourceDocs"`|
-|PR28 - Recount Report Source|`d2:hasValue('P1 Reports')`<br> `d2:hasValue('P2 Reports')`<br> `d2:hasValue('P3 Reports')`|`Assign value: "#{P1 Reports} + #{P2 Reports} + #{P3 Reports}"`<br> `to field "RDQA - Accuracy - RecountSummaryReport"`|
-|PR29 - Recount Platform Source|`d2:hasValue('P1 Platform')`<br> `d2:hasValue('P2 Platform')`<br> `d2:hasValue('P3 Platform')`|`Assign value: "#{P1 Platform} + #{P2 Platform} + #{P3 Platform}"` <br>`to field "RDQA - Accuracy - RecountMISPlatform"`|
+|PR26 - Assign instructions|`true`|`Assign value: "'Indicate <Yes -completely> if there is documented evidence or examples where relevant, `<br>`and <Partly> if site state they meet the requirement but has no evidence or examples.`<br>` Indicate <No - not at all> if requirement is not met.`<br> `Indicate <N/A - not applicable> where the requirement does not apply.'"`<br> `to field "RDQA - Assessment - instructions1"`<br>`Assign value: "'Assess the following if applicable to the site. If not, enter "N/A - not applicable"'"`<br> `to field "RDQA - Assessment - instructions2"`|
+|PR27 - Recount Doc Source|`d2:hasValue('P1 Docs') OR`<br> `d2:hasValue('P2 Docs') OR`<br> `d2:hasValue('P3 Docs')`|`Assign value: "#{P1 Docs} + #{P2 Docs} + #{P3 Docs}"`<br> `to field "RDQA - Accuracy - RecountSourceDocs"`|
+|PR28 - Recount Report Source|`d2:hasValue('P1 Reports') OR`<br> `d2:hasValue('P2 Reports') OR`<br> `d2:hasValue('P3 Reports')`|`Assign value: "#{P1 Reports} + #{P2 Reports} + #{P3 Reports}"`<br> `to field "RDQA - Accuracy - RecountSummaryReport"`|
+|PR29 - Recount Platform Source|`d2:hasValue('P1 Platform') OR`<br> `d2:hasValue('P2 Platform') OR`<br> `d2:hasValue('P3 Platform')`|`Assign value: "#{P1 Platform} + #{P2 Platform} + #{P3 Platform}"` <br>`to field "RDQA - Accuracy - RecountMISPlatform"`|
+|PR30- Display Reporting Period|`d2:hasValue('periodEnd') OR`<BR> `d2:hasValue('periodStart')`|`Assign value: "d2:concatenate( A{periodStart}, ' - ',A{periodEnd})" to field`|
+|PR31- Display OU|`true`|`Assign value: "V{orgunit_code}" to field`|
+|PR32 - % of available source documents|`d2:hasValue('docsAvailable') &&`<br>  `(d2:hasValue('docsExpected') &&` <br>`#{docsExpected} > 0)`|`Assign value: "(#{docsAvailable} *100) /#{docsExpected}"`<br> `to field "RDQA - Availability - % of available docs"`|
+|PR33 - % of available source documents|`d2:hasValue('docsCompleted')  &&`<br>  `(d2:hasValue('docsAvailable') &&`<br> `#{docsAvailable} > 0)`|`Assign value: "(#{docsCompleted} *100) /#{docsAvailable}"`<br> `to field "RDQA - Completeness - % of completed docs"`|
+|PR43 - Show previous assesment Info|`d2:hasValue('DisplayInfo') &&`<br> `#{DisplayInfo} == true`|`Assign value: "#{ExpectedDocs}" to field "RDQA - Availability - Docs expected"`<br>`Assign value: "#{PrecisionData}" to field "RDQA - Precision - Data"`<br>`Assign value: "#{ConfidentialityData}" to field "RDQA - Confidentiality - Data", "#{Confidentiality - Data}"`<br>`Assign value: "#{CompletenessRecords}" to field "RDQA - Completeness - Records complete", "#{Completeness - Records}"`<br>`Assign value: "#{AvailabilityDocs}" to field "RDQA - Availability - Docs available", "#{Availability Docs}"`<br>`Assign value: "#{TimelinesExpectedSummaryReports}" to field "RDQA - Timeliness - ExpectedSummaryReports"`<br>`Assign value: "#{TimelinesReceivedSummaryReports}" to field "RDQA - Timeliness - ReceivedSummaryReports"`<br>`Assign value: "#{IntegrityData}" to field "RDQA - Integrity - Data", "#{Integrity Data}"`|
+|PR53 - Hide 'copy' values in first event|`!d2:hasValue('indicatorPrev')`|`Hide field: "RDQA - Previous Information"`|
+|PR54 - Assign Accuracy|`d2:hasValue('DocvsPlatformVAR') OR`<br>`d2:hasValue('DocvsSumVAR') OR`<br>`d2:hasValue('SumvsPlatformVAR')`|`Assign value: "(#{DocvsPlatformVAR} +#{DocvsSumVAR} +#{SumvsPlatformVAR}) / (d2:countIfZeroPos('DocvsPlatformVAR') +d2:countIfZeroPos('DocvsSumVAR')+d2:countIfZeroPos('SumvsPlatformVAR'))"`<br> `to field "RDQA - Accuracy - Accuracy"`|
 
 </details>
 
