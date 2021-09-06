@@ -1,1 +1,31 @@
 This is the documentation of "Analytics.json"...
+
+# Analytics
+
+This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the graphic and tables you can create using this program. 
+
+## Program indicator
+
+Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2 using pivot tablets or graphs. We do not suggest you to modify program indicators to ensure the program operability. 
+
+<details>
+<summary>Program indicators</summary>
+
+|**Name**|**Aggregation Type/**<br>**Analytic Type**|**Expression**|**Filter**|
+|-----------|-----------|-----------|-----------|
+|1. Overall Data Quality Score|Average/Event|`(((((#{vKV40XCuno0.SZ2OrnqWHRl} + #{vKV40XCuno0.RLZAabjkJuH} + #{vKV40XCuno0.LMeJ75Bjffa})/3)+`<br>`(#{vKV40XCuno0.QHms8PT9aH6}) + (#{vKV40XCuno0.sOi40s2JqKB}) + (#{vKV40XCuno0.Sg6B9cSGTfO}*100) +`<br>`(#{vKV40XCuno0.jJcDCaPqZwH}*100) + (#{vKV40XCuno0.CzfIL9uW9EH}*100) +`<br>`#{vKV40XCuno0.jWWgAo2rkHo})/7)`<br>` +((((d2:zing(#{NzAJsKJKDhU.oBxLFCHv7lZ}))`<br>`+(d2:zing(#{NzAJsKJKDhU.vb1ihS1Gqki}))+(d2:zing(#{NzAJsKJKDhU.a2gNg7bAdHP}))`<br>`+(d2:zing(#{NzAJsKJKDhU.kVsZd50zVxT}))+(d2:zing(#{NzAJsKJKDhU.RHueZwfjJcq}))`<br>`+(d2:zing(#{NzAJsKJKDhU.RdgEJJ99xlV}))`<br>`+(d2:zing(#{NzAJsKJKDhU.tpVfAOmf1fw}))+(d2:zing(#{NzAJsKJKDhU.jVMJnEvKBed}))`<br>`+(d2:zing(#{NzAJsKJKDhU.H6AQcCopXSx}))+(d2:zing(#{NzAJsKJKDhU.ChO5Q7SxRV9}))`<br>`+(d2:zing(#{NzAJsKJKDhU.zumApDhgflJ}))`<br>`+(d2:zing(#{NzAJsKJKDhU.IaMtr6EhTt5}))+(d2:zing(#{NzAJsKJKDhU.AGG1bjLUfaF}))`<br>`+(d2:zing(#{NzAJsKJKDhU.yPrkCOwPN34}))+(d2:zing(#{NzAJsKJKDhU.mfdzfMjp5qK}))`<br>`+(d2:zing(#{NzAJsKJKDhU.T5nBUYHFjdK}))`<br>`+(d2:zing(#{NzAJsKJKDhU.aTc2qJNg9Ln})))`<br>`/(d2:zpvc(#{NzAJsKJKDhU.oBxLFCHv7lZ},#{NzAJsKJKDhU.vb1ihS1Gqki},`<br>`#{NzAJsKJKDhU.a2gNg7bAdHP},#{NzAJsKJKDhU.kVsZd50zVxT},#{NzAJsKJKDhU.RHueZwfjJcq},#{NzAJsKJKDhU.RdgEJJ99xlV},`<br>`#{NzAJsKJKDhU.tpVfAOmf1fw},#{NzAJsKJKDhU.jVMJnEvKBed},#{NzAJsKJKDhU.H6AQcCopXSx},#{NzAJsKJKDhU.ChO5Q7SxRV9},`<br>`#{NzAJsKJKDhU.zumApDhgflJ},#{NzAJsKJKDhU.IaMtr6EhTt5},#{NzAJsKJKDhU.AGG1bjLUfaF},#{NzAJsKJKDhU.yPrkCOwPN34},`<br>`#{NzAJsKJKDhU.mfdzfMjp5qK},#{NzAJsKJKDhU.T5nBUYHFjdK},#{NzAJsKJKDhU.aTc2qJNg9Ln})))*100))/2`||
+|2. System Assessment Score|Average/Event|`(((d2:zing(#{NzAJsKJKDhU.oBxLFCHv7lZ}))+(d2:zing(#{NzAJsKJKDhU.vb1ihS1Gqki}))+(d2:zing(#{NzAJsKJKDhU.a2gNg7bAdHP}))+(d2:zing(#{NzAJsKJKDhU.kVsZd50zVxT}))+(d2:zing(#{NzAJsKJKDhU.RHueZwfjJcq}))+(d2:zing(#{NzAJsKJKDhU.RdgEJJ99xlV}))+(d2:zing(#{NzAJsKJKDhU.tpVfAOmf1fw}))+(d2:zing(#{NzAJsKJKDhU.jVMJnEvKBed}))+(d2:zing(#{NzAJsKJKDhU.H6AQcCopXSx}))+(d2:zing(#{NzAJsKJKDhU.ChO5Q7SxRV9}))+(d2:zing(#{NzAJsKJKDhU.zumApDhgflJ}))+(d2:zing(#{NzAJsKJKDhU.IaMtr6EhTt5}))+(d2:zing(#{NzAJsKJKDhU.AGG1bjLUfaF}))+(d2:zing(#{NzAJsKJKDhU.yPrkCOwPN34}))+(d2:zing(#{NzAJsKJKDhU.mfdzfMjp5qK}))+(d2:zing(#{NzAJsKJKDhU.T5nBUYHFjdK}))+(d2:zing(#{NzAJsKJKDhU.aTc2qJNg9Ln})))`<br>`/(d2:zpvc(#{NzAJsKJKDhU.oBxLFCHv7lZ},#{NzAJsKJKDhU.vb1ihS1Gqki},#{NzAJsKJKDhU.a2gNg7bAdHP},#{NzAJsKJKDhU.kVsZd50zVxT},#{NzAJsKJKDhU.RHueZwfjJcq},#{NzAJsKJKDhU.RdgEJJ99xlV},#{NzAJsKJKDhU.tpVfAOmf1fw},#{NzAJsKJKDhU.jVMJnEvKBed},#{NzAJsKJKDhU.H6AQcCopXSx},#{NzAJsKJKDhU.ChO5Q7SxRV9},#{NzAJsKJKDhU.zumApDhgflJ},#{NzAJsKJKDhU.IaMtr6EhTt5},#{NzAJsKJKDhU.AGG1bjLUfaF},#{NzAJsKJKDhU.yPrkCOwPN34},#{NzAJsKJKDhU.mfdzfMjp5qK},#{NzAJsKJKDhU.T5nBUYHFjdK},#{NzAJsKJKDhU.aTc2qJNg9Ln})))*100`||
+|3. Overall Data Verification Score|Average/Event|`(((#{vKV40XCuno0.SZ2OrnqWHRl} + #{vKV40XCuno0.RLZAabjkJuH} + #{vKV40XCuno0.LMeJ75Bjffa})/3)+(#{vKV40XCuno0.QHms8PT9aH6}) +(#{vKV40XCuno0.sOi40s2JqKB}) +(#{vKV40XCuno0.Sg6B9cSGTfO}*100) +(#{vKV40XCuno0.jJcDCaPqZwH}*100) +(#{vKV40XCuno0.CzfIL9uW9EH}*100) +#{vKV40XCuno0.jWWgAo2rkHo})/7`||
+|3.1 Availability|Average/Event|`#{vKV40XCuno0.QHms8PT9aH6}`||
+|3.2 Completeness|Average/Event|`#{vKV40XCuno0.sOi40s2JqKB}`||
+|3.3 Timeliness|Average/Event|`#{vKV40XCuno0.jWWgAo2rkHo}`||
+|3.4 Integrity|Average/Event|`#{vKV40XCuno0.jJcDCaPqZwH} * 100`||
+|3.5 Confidentiality|Average/Event|`#{vKV40XCuno0.Sg6B9cSGTfO}*100`||
+|3.6 Precision|Average/Event|`#{vKV40XCuno0.CzfIL9uW9EH} * 100`||
+|3.7 Accuracy|Average/Event|`(#{vKV40XCuno0.RLZAabjkJuH}+#{vKV40XCuno0.SZ2OrnqWHRl}+#{vKV40XCuno0.LMeJ75Bjffa}) / V{value_count}`||
+|3.7.1 Source vs. Summary|Average/Event|`#{vKV40XCuno0.RLZAabjkJuH}`||
+|3.7.2 Source vs. MIS or donor|Average/Event|`#{vKV40XCuno0.SZ2OrnqWHRl}`||
+|3.7.3 Summary vs. MIS or donor|Average/Event|`#{vKV40XCuno0.LMeJ75Bjffa}`||
+
+
+</details>
