@@ -4,7 +4,7 @@ This is the documentation of "Analytics.json"...
 
 This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the graphic and tables you can create using this program. 
 
-## Program indicator
+## Program indicators
 
 Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2 using pivot tablets or graphs. We do not suggest you to modify program indicators to ensure the program operability. 
 
@@ -26,9 +26,21 @@ Program indicators allow to generate calculated fields which can then be used to
 |3.7.1 Source vs. Summary|Average/Event|`#{vKV40XCuno0.RLZAabjkJuH}`||
 |3.7.2 Source vs. MIS or donor|Average/Event|`#{vKV40XCuno0.SZ2OrnqWHRl}`||
 |3.7.3 Summary vs. MIS or donor|Average/Event|`#{vKV40XCuno0.LMeJ75Bjffa}`||
-|PI 1- Number of Assessments conducted|Count/Enrollment|`V{enrollment_count}`|
-|PI1.1- Number of Assessments conducted HA2|Count/Enrollment|`V{enrollment_count}`|
+|PI 1- Number of Assessments conducted|Count/Enrollment|`V{enrollment_count}`||
+|PI1.1- Number of Assessments conducted HA2|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA2'`|
+|PI1.2- Number of Assessments conducted HA8|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA8'`|
+|PI1.3- Number of Assessments conducted HA1|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA1'`|
+|PI1.4- Number of Assessments conducted HA4|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA4'`|
+|PI1.5- Number of Assessments conducted HA6|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA6'`|
+|PI1.6- Number of Assessments conducted HA7|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA7'`|
+|PI1.7- Number of Assessments conducted HA3|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA3'`|
+|PI1.8- Number of Assessments conducted HA5|V{enrollment_count}|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA8'`|
 
-
+> Not completed yet, I wanted to get something done within the dashboard section in order to receive feedback
 
 </details>
+
+## Dashboards
+
+This section includes pivot tablets and graphs that you need to create your own dashboard. We suggest following the format that we include in this technical manual. 
+
