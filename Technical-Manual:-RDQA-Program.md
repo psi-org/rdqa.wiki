@@ -581,13 +581,30 @@ In this section you will find the Program rule variables required to set up your
 |healthArea|True|Tracked entity type|RDQA - Health Area|
 |periodEnd|False|Tracked entity attribute|RDQA - Reporting Period End|
 |periodStart|False|Tracked entity attribute|RDQA - Reporting Period Start|
+|assessmentQ1|False|Data element from the newest event in the current program|RDQA - Assessment - Explain indicators|
+|indicator|False|Data element from the newest event in the current program|RDQA - Indicator - Indicator|
+|DisplayInfo|False|Data element from the newest event in the current program|RDQA - Previous Information|
+|DocvsPlatformVAR|False|Data element in current event|RDQA - Accuracy - DocsvsMISPlatform - Variation|
+|DocvsSumVAR|False|Data element in current event|RDQA - Accuracy - DocsvsSummaryReport - variation|
+|ExpectedReports|False|Data element in current event|RDQA - Timeliness - ExpectedSummaryReports|
 |P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
+|P1 Platform|False|Data element in current event|RDQA - Accuracy - period1Platform|
+|P1 Reports|False|Data element in current event|RDQA - Accuracy - period1Reports|
 |P2 Docs|False|Data element in current event|RDQA - Accuracy - period2Docs|
+|P2 Platform|False|Data element in current event|RDQA - Accuracy - period2Platform|
+|P2 Reports|False|Data element in current event|RDQA - Accuracy - period2Reports|
 |P3 Docs|False|Data element in current event|RDQA - Accuracy - period3Docs|
-|RecountSourceDocs|False|Data element in current event|RDQA - Accuracy - RecountSourceDocs|
+|P3 Platform|False|Data element in current event|RDQA - Accuracy - period3Platform|
+|ReceivedReports|False|Data element in current event|RDQA - Timeliness - ReceivedSummaryReports|
 |RecountMISPlatform|False|Data element in current event|RDQA - Accuracy - RecountMISPlatform|
-|indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
+|RecountSourceDocs|False|Data element in current event|RDQA - Accuracy - RecountSourceDocs|
 |RecountSummaryReport|False|Data element in current event|RDQA - Accuracy - RecountSummaryReport|
+|SumvsPlatformVAR|False|Data element in current event|RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation|
+|addPeriod1|False|Data element in current event|RDQA - Accuracy - Add period 1|
+|addPeriod2|False|Data element in current event|RDQA - Accuracy - Add period 2|
+
+
+|indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
 |images|True|Data element in current event|RDQA - Summary Report Picture|
 
 </details>
