@@ -527,39 +527,6 @@ In this section you will find the Program rule variables required to set up your
 Program rules define the logic behind the stages of the RDQA Program. You will find two set of program rules, one that includes the program rules that you can modify depending on your needs and, one that includes program rules that cannot be modify to ensure the RDQA Program will work as intended. 
 
 <details>
-<summary>Modifiable program rules</summary>
-
-|**Name**|**Condition**|**Action**|
-|------------|-----------|-----------|
-|PR34 - Health Area 'HA2'|`A{healthArea} == 'HA2'`|`Show option group: "RDQA - Health Area 2" on "RDQA - Indicator - Indicator"`|
-|PR35 - Health Area 'HA8'|`A{healthArea} == 'HA8'`|`Show option group: "RDQA - Health Area 8" on "RDQA - Indicator - Indicator"`|
-|PR36 - Health Area 'HA1'|`A{healthArea} == 'HA1'`|`Show option group: "RDQA - Health Area 1" on "RDQA - Indicator - Indicator"`|
-|PR37 - Health Area 'HA4'|`A{healthArea} == 'HA4'`|`Show option group: "RDQA - Health Area 4" on "RDQA - Indicator - Indicator"`|
-|PR38 - Health Area 'HA6'|`A{healthArea} == 'HA6'`|`Show option group: "RDQA - Health Area 6" on "RDQA - Indicator - Indicator"`|
-|PR39 - Health Area 'HA7'|`A{healthArea} == 'HA7'`|`Show option group: "RDQA - Health Area 7" on "RDQA - Indicator - Indicator"`|
-|PR40 - Health Area 'HA3'|`A{healthArea} == 'HA3'`|`Show option group: "RDQA - Health Area 3" on "RDQA - Indicator - Indicator"`|
-|PR41 - Health Area 'HA5'|`A{healthArea} == 'HA5'`|`Show option group: "RDQA - Health Area 5" on "RDQA - Indicator - Indicator"`|
-|PR44 - Hide DE Other HA2|`#{indicatorOPT}  != 'HA2Oth'`|`Hide field: "RDQA - Indicator - Other HA2"`|
-|PR45 - Hide DE Other HA8|`#{indicatorOPT}  != 'HA8Oth'`|`Hide field: "RDQA - Indicator - Other HA8"`|
-|PR46 - Hide DE Other HA|`#{indicatorOPT}  != 'HA1Oth'`|`Hide field: "RDQA - Indicator - Other HA1"`|
-|PR47 - Hide DE Other HA4|`#{indicatorOPT}  != 'HA4Oth'`|`Hide field: "RDQA - Indicator - Other HA4"`|
-|PR48 - Hide DE Other HA6|`#{indicatorOPT}  != 'HA6Oth'`|`Hide field: "RDQA - Indicator - Other HA6"`|
-|PR49 - Hide DE Other HA7|`#{indicatorOPT}  != 'HA7Oth'`|`Hide field: "RDQA - Indicator - Other HA7"`|
-|PR50 - Hide DE Other HA3|`#{indicatorOPT}  != 'HA3Oth'`|`Hide field: "RDQA - Indicator - Other HA3"`|
-|PR52 - Hide DE Other HA5|`#{indicatorOPT}  != 'HA5Oth'`|`Hide field: "RDQA - Indicator - Other HA5"`|
-|PR55 - Hide 'other' donor|`#{donor} != 'other'`|`Hide field: "RDQA - Donor List - Other"`|
-|PR56 - Hide 'other' project|`#{project} != 'other'`|`Hide field: "RDQA - Project - Other"`|
-|PR57 - Hide images if 'none'|`#{images}  == 'none' OR !d2:hasValue('images')`|`Hide field: "RDQA - Summary Report Pict 1"`<br>`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
-|PR58 - Hide images if 'one'|`#{images}  == 'one'`|`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
-|PR59 - Hide images if 'two'|`#{images}  == 'two'`|`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
-|PR60 - Hide images if 'three'|`#{images}  == 'three'`|`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
-|PR61 - Hide images if 'four'|`#{images}  == 'four'`|`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
-|PR62 - Hide images if 'five'|`#{images}  == 'five'`|`Hide field: "RDQA - Summary Report Pict 6"`|
-
-
-</details>
-
-<details>
 <summary>Non-modifiable Program rules</summary>
 
 |**Name**|**Condition**|**Action**|
@@ -602,6 +569,42 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR54 - Assign Accuracy|`d2:hasValue('DocvsPlatformVAR') OR`<br>`d2:hasValue('DocvsSumVAR') OR`<br>`d2:hasValue('SumvsPlatformVAR')`|`Assign value: "(#{DocvsPlatformVAR}` <br>`+#{DocvsSumVAR}`<br> `+#{SumvsPlatformVAR}) / (d2:countIfZeroPos('DocvsPlatformVAR')`<br> `+d2:countIfZeroPos('DocvsSumVAR')`<br>+`d2:countIfZeroPos('SumvsPlatformVAR'))"`<br> `to field "RDQA - Accuracy - Accuracy"`|
 |PR63 - Hide 'DATA ENTRY 3'|`(d2:hasValue('addPeriod2') &&`<br> `#{addPeriod2}  == false) OR !d2:hasValue('addPeriod2')`|`Hide section: "DATA ENTRY - Accuracy - Period 3"`|
 |PR64 - Hide 'DATA ENTRY 2'|`(d2:hasValue('addPeriod1') &&`<br> `#{addPeriod1}  == false) OR !d2:hasValue('addPeriod1')`|`Hide section: "DATA ENTRY - Accuracy - Period 2"`|
+
+> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" 
+
+</details>
+
+<details>
+<summary>Modifiable program rules</summary>
+
+|**Name**|**Condition**|**Action**|
+|------------|-----------|-----------|
+|PR34 - Health Area 'HA2'|`A{healthArea} == 'HA2'`|`Show option group: "RDQA - Health Area 2" on "RDQA - Indicator - Indicator"`|
+|PR35 - Health Area 'HA8'|`A{healthArea} == 'HA8'`|`Show option group: "RDQA - Health Area 8" on "RDQA - Indicator - Indicator"`|
+|PR36 - Health Area 'HA1'|`A{healthArea} == 'HA1'`|`Show option group: "RDQA - Health Area 1" on "RDQA - Indicator - Indicator"`|
+|PR37 - Health Area 'HA4'|`A{healthArea} == 'HA4'`|`Show option group: "RDQA - Health Area 4" on "RDQA - Indicator - Indicator"`|
+|PR38 - Health Area 'HA6'|`A{healthArea} == 'HA6'`|`Show option group: "RDQA - Health Area 6" on "RDQA - Indicator - Indicator"`|
+|PR39 - Health Area 'HA7'|`A{healthArea} == 'HA7'`|`Show option group: "RDQA - Health Area 7" on "RDQA - Indicator - Indicator"`|
+|PR40 - Health Area 'HA3'|`A{healthArea} == 'HA3'`|`Show option group: "RDQA - Health Area 3" on "RDQA - Indicator - Indicator"`|
+|PR41 - Health Area 'HA5'|`A{healthArea} == 'HA5'`|`Show option group: "RDQA - Health Area 5" on "RDQA - Indicator - Indicator"`|
+|PR44 - Hide DE Other HA2|`#{indicatorOPT}  != 'HA2Oth'`|`Hide field: "RDQA - Indicator - Other HA2"`|
+|PR45 - Hide DE Other HA8|`#{indicatorOPT}  != 'HA8Oth'`|`Hide field: "RDQA - Indicator - Other HA8"`|
+|PR46 - Hide DE Other HA|`#{indicatorOPT}  != 'HA1Oth'`|`Hide field: "RDQA - Indicator - Other HA1"`|
+|PR47 - Hide DE Other HA4|`#{indicatorOPT}  != 'HA4Oth'`|`Hide field: "RDQA - Indicator - Other HA4"`|
+|PR48 - Hide DE Other HA6|`#{indicatorOPT}  != 'HA6Oth'`|`Hide field: "RDQA - Indicator - Other HA6"`|
+|PR49 - Hide DE Other HA7|`#{indicatorOPT}  != 'HA7Oth'`|`Hide field: "RDQA - Indicator - Other HA7"`|
+|PR50 - Hide DE Other HA3|`#{indicatorOPT}  != 'HA3Oth'`|`Hide field: "RDQA - Indicator - Other HA3"`|
+|PR52 - Hide DE Other HA5|`#{indicatorOPT}  != 'HA5Oth'`|`Hide field: "RDQA - Indicator - Other HA5"`|
+|PR55 - Hide 'other' donor|`#{donor} != 'other'`|`Hide field: "RDQA - Donor List - Other"`|
+|PR56 - Hide 'other' project|`#{project} != 'other'`|`Hide field: "RDQA - Project - Other"`|
+|PR57 - Hide images if 'none'|`#{images}  == 'none' OR !d2:hasValue('images')`|`Hide field: "RDQA - Summary Report Pict 1"`<br>`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR58 - Hide images if 'one'|`#{images}  == 'one'`|`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR59 - Hide images if 'two'|`#{images}  == 'two'`|`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR60 - Hide images if 'three'|`#{images}  == 'three'`|`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR61 - Hide images if 'four'|`#{images}  == 'four'`|`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR62 - Hide images if 'five'|`#{images}  == 'five'`|`Hide field: "RDQA - Summary Report Pict 6"`|
+
+> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" 
 
 </details>
 
