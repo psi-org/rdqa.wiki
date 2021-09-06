@@ -313,7 +313,7 @@ Before moving forward, we recommend reviewing the [Configuration Manual](https:/
 
 ## Stage: M&E System Assessment
 
-
+This is the second part of the program. This section of the program is in charge of the qualitative assessment of the relative strengths and weaknesses of functional areas. The purpose of this is to identify potential threats to data quality posed by the design and implementation of data management and reporting systems. 
 
 ### M&E System Assessment: Stage Details
 
@@ -393,6 +393,9 @@ Value type: Number
 </details>
 
 ## Stage: Action Plan
+
+The final part of the RDQA Program. This part of the Program provides recommendations for sites included in the assessment. 
+
 ### Action Plan: Stage Details
 
 <details>
