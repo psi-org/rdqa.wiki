@@ -69,6 +69,15 @@ The minimun roles for a user to import the metadata packages are summarized in t
 |<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 ## Installation
+`TO DEVELOP`
+1. Download Packages (step)
+2. Install Attributes
+3. Install Program
+4. Install Analytics (optional)
+5. Create user groups for sharing
+6. Sharing objects (data elements, programs, etc.)
+7. OU Access
+
 * Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
 
 # Data Capture 
