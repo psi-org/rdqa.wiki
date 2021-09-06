@@ -42,15 +42,20 @@ The Analytics file contains four dashboards:
 
 Learn more about RDQA Analytics in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics).
 
-* Where are located (to download)
+## Metadata packages location
 
+The three packages are located in the Metadata folder in this repository. Click [here](https://github.com) to see the folder.
 
-* User roles to import packages
-* How to import the packages
+## Requirements for installation
+### Server
+### User
+
+## Installation
 * Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
 
 # Data Capture 
 * User roles to capture data in android App
+
 ## Recommended devices
 In the next link XXXXXX could be found extensive details about the minimum and recommended specifications for different devices: mobile phones, tablets and Chromebooks. The main points are the following:
 * The device must last more than 2 years.
