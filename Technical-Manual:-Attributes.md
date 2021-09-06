@@ -45,8 +45,8 @@ We also include a more in detailed table of the attributes included within the R
 
 </details>
 
-## What comes next?
+## What's next?
 
-Now that you are ready with the basic RDQA Program and the Program Attributes, only the Program rule variables and Program rules are left. 
+Now that you are ready with the RDQA Program and its attributes, you are ready to go to the analytics. Please click in the link below to quickly go to this section of the technical manual. 
 
 [Program manual: Analytics]
