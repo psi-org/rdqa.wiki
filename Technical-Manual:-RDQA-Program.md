@@ -647,7 +647,15 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR49 - Hide DE Other HA7|`#{indicatorOPT}  != 'HA7Oth'`|`Hide field: "RDQA - Indicator - Other HA7"`|
 |PR50 - Hide DE Other HA3|`#{indicatorOPT}  != 'HA3Oth'`|`Hide field: "RDQA - Indicator - Other HA3"`|
 |PR52 - Hide DE Other HA5|`#{indicatorOPT}  != 'HA5Oth'`|`Hide field: "RDQA - Indicator - Other HA5"`|
-|
+|PR55 - Hide 'other' donor|`#{donor} != 'other'`|`Hide field: "RDQA - Donor List - Other"`|
+|PR56 - Hide 'other' project|`#{project} != 'other'`|`Hide field: "RDQA - Project - Other"`|
+|PR57 - Hide images if 'none'|`#{images}  == 'none' OR !d2:hasValue('images')`|`Hide field: "RDQA - Summary Report Pict 1"`<br>`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR58 - Hide images if 'one'|`#{images}  == 'one'`|`Hide field: "RDQA - Summary Report Pict 2"`<br>`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR59 - Hide images if 'two'|`#{images}  == 'two'`|`Hide field: "RDQA - Summary Report Pict 3"`<br>`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR60 - Hide images if 'three'|`#{images}  == 'three'`|`Hide field: "RDQA - Summary Report Pict 4"`<br>`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR61 - Hide images if 'four'|`#{images}  == 'four'`|`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
+|PR62 - Hide images if 'five'|`#{images}  == 'five'`|`Hide field: "RDQA - Summary Report Pict 6"`|
+
 
 </details>
 
@@ -692,6 +700,8 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR43 - Show previous assesment Info|`d2:hasValue('DisplayInfo') &&`<br> `#{DisplayInfo} == true`|`Assign value: "#{ExpectedDocs}" to field "RDQA - Availability - Docs expected"`<br>`Assign value: "#{PrecisionData}" to field "RDQA - Precision - Data"`<br>`Assign value: "#{ConfidentialityData}" to field "RDQA - Confidentiality - Data", "#{Confidentiality - Data}"`<br>`Assign value: "#{CompletenessRecords}" to field "RDQA - Completeness - Records complete", "#{Completeness - Records}"`<br>`Assign value: "#{AvailabilityDocs}" to field "RDQA - Availability - Docs available", "#{Availability Docs}"`<br>`Assign value: "#{TimelinesExpectedSummaryReports}" to field "RDQA - Timeliness - ExpectedSummaryReports"`<br>`Assign value: "#{TimelinesReceivedSummaryReports}" to field "RDQA - Timeliness - ReceivedSummaryReports"`<br>`Assign value: "#{IntegrityData}" to field "RDQA - Integrity - Data", "#{Integrity Data}"`|
 |PR53 - Hide 'copy' values in first event|`!d2:hasValue('indicatorPrev')`|`Hide field: "RDQA - Previous Information"`|
 |PR54 - Assign Accuracy|`d2:hasValue('DocvsPlatformVAR') OR`<br>`d2:hasValue('DocvsSumVAR') OR`<br>`d2:hasValue('SumvsPlatformVAR')`|`Assign value: "(#{DocvsPlatformVAR} +#{DocvsSumVAR} +#{SumvsPlatformVAR}) / (d2:countIfZeroPos('DocvsPlatformVAR') +d2:countIfZeroPos('DocvsSumVAR')+d2:countIfZeroPos('SumvsPlatformVAR'))"`<br> `to field "RDQA - Accuracy - Accuracy"`|
+|PR63 - Hide 'DATA ENTRY 3'|`(d2:hasValue('addPeriod2') &&`<br> `#{addPeriod2}  == false) OR !d2:hasValue('addPeriod2')`|`Hide section: "DATA ENTRY - Accuracy - Period 3"`|
+|PR64 - Hide 'DATA ENTRY 2'|`(d2:hasValue('addPeriod1') &&`<br> `#{addPeriod1}  == false) OR !d2:hasValue('addPeriod1')`|`Hide section: "DATA ENTRY - Accuracy - Period 2"`|
 
 </details>
 
