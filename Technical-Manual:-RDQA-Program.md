@@ -570,7 +570,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR63 - Hide 'DATA ENTRY 3'|`(d2:hasValue('addPeriod2') &&`<br> `#{addPeriod2}  == false) OR !d2:hasValue('addPeriod2')`|`Hide section: "DATA ENTRY - Accuracy - Period 3"`|
 |PR64 - Hide 'DATA ENTRY 2'|`(d2:hasValue('addPeriod1') &&`<br> `#{addPeriod1}  == false) OR !d2:hasValue('addPeriod1')`|`Hide section: "DATA ENTRY - Accuracy - Period 2"`|
 
-> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" 
+> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" rather than "OR". 
 
 </details>
 
@@ -604,7 +604,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR61 - Hide images if 'four'|`#{images}  == 'four'`|`Hide field: "RDQA - Summary Report Pict 5"`<br>`Hide field: "RDQA - Summary Report Pict 6"`|
 |PR62 - Hide images if 'five'|`#{images}  == 'five'`|`Hide field: "RDQA - Summary Report Pict 6"`|
 
-> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" 
+> It is worth to mention that program rules that include an "OR" as part of the expression need to be written as "||" rather than "OR". 
 
 </details>
 
