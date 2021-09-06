@@ -1,15 +1,111 @@
 # Using DHIS2 Tracker web
-* Login
-* How to access RDQA Program (Tracker capture app)
-* Filters
-* How to make a search (previous assessment)
-* How to create a new Assessment (Enrollment)
-* How to create the M&E Assessment
-* How to create a Data Verification form
-* How to create an Action plan form
-* How to complete a form
-* How to edit the Assessment properties
-* Indicators section
+## Login
+
+## How to access RDQA Program
+Select the Tracker Capture app from the button at the top right or type Tracker Capture in the search box.
+
+`Image`
+
+The box on the left shows the two options included in Tracker Capture app: “Registration and Data Entry” and “Reports”. When the first option is selected the Organization Units are unfolded below.
+
+`Image`
+
+In order to show the past entries in the program, type in the green magnifying glass icon the name of an organization unit or select it from the list displayed below.
+
+`Image`
+
+## Header Section, Options and Filters
+
+`Image`
+
+1. Here can be found the box to filter the different programs associated to the previous organization unit selected. It can be typed the name for selecting a specific program.
+
+`Image`
+
+2. Next to the program filter are located 3 buttons to change the view of the main box of the page.
+
+`Image`
+
+The first button shows the past entries listed for the current organization unit selected. 
+The second button let search for a specific past entry.
+The third button is for capturing the data of a new entry.
+
+3. The “lists” button is activated by default and let show additional filters:
+The first button shows any previous enrollment status
+The second button shows only the entries with active enrollment
+The third button shows only the entries with completed enrollment
+The second button shows only the entries with cancelled enrollment
+The last button let customize the working list; the user can add, modify, and eliminate different fields to segment the past entries.
+
+`Image`
+
+
+## How to make a search (previous assessment)
+
+To display the Search for assessment section, first it is needed to select the search button mentioned in the last section.
+
+`Image`
+
+In this section can be possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown below.
+
+`Image`
+
+A pop-up windows will show all the past entries resulted from the selected filters.
+
+`Image`
+
+
+## How to make a new Registration
+
+To display the Enrollment and Profile sections, first it is needed to select the register button mentioned in a previous section.
+
+`Image`
+
+After completing all the fields, four buttons are shown to end the registration steps: save and continue with the next stages, save and add a new entry, print the current form and cancel the registration steps.
+
+
+## How to complete the M&E Assessment stage
+
+When an entry has been enrolled, select the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it
+
+`Image`
+
+A pop-up window will be displayed to select the required stage, it is needed to specify the report date.
+
+`Image`
+
+The past step will create a yellow box with the name of the stage (M&E System Assessment) and the status of it. Under this, two sections with twelve and five questions respectively will be displayed and all of them have four possible answers:
+* Yes – completely
+* Partly
+* No – not at all
+* N/A – not applicable
+
+`GIF`
+
+At the end of the form are located three buttons with different call to action: “Complete” will allow saving the current stage, “Delete” will eliminate the responses given in the form, and “Print form” will connect to the default printer to get the form in a physical copy.
+
+Under the buttons is a space for leaving notes about the current stage. It is possible to leave several notes if necessary.
+
+`Image`
+
+When selecting the “Complete” button a pop-up window will be displayed asking a verification to complete the stage. There are three possible options: “Complete” will allow saving the current stage and return to the form window, “Complete and exit” will allow saving the current stage and return to the list of past entries view in the Tracker Capture app, and “Cancel” will return to the form window.
+
+After selecting any of the complete buttons, the yellow box with the name and the status of the stage will change to a gray color and will show the status “Completed”
+
+`Image`
+
+
+## How to complete the Data Verification stage
+
+## How to complete the Action Plan stage
+
+## How to complete a form
+
+## How to edit the Assessment properties
+
+## Indicators section
+
+
 
 # Data Capture
 
