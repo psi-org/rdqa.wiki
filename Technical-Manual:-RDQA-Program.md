@@ -602,10 +602,21 @@ In this section you will find the Program rule variables required to set up your
 |SumvsPlatformVAR|False|Data element in current event|RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation|
 |addPeriod1|False|Data element in current event|RDQA - Accuracy - Add period 1|
 |addPeriod2|False|Data element in current event|RDQA - Accuracy - Add period 2|
-
-
-|indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
+|docsAvailable|False|Data element in current event|RDQA - Availability - Docs available|
+|docsCompleted|False|Data element in current event|RDQA - Completeness - Records complete|
+|docsExpected|False|Data element in current event|RDQA - Availability - Docs expected|
+|donor|False|Data element in current event|RDQA - Donor List|
 |images|True|Data element in current event|RDQA - Summary Report Picture|
+|indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
+|project|True|Data element in current event|RDQA - Project|
+|AvailabilityDocs|False|Data element from previous event|RDQA - Availability - Docs available|
+|CompletenessRecords|False|Data element from previous event|RDQA - Completeness - Records complete|
+|ConfidentialityData|True|Data element from previous event|RDQA - Confidentiality - Data|
+|ExpectedDocs|False|Data element from previous event|RDQA - Availability - Docs expected|
+|IntegrityData|True|Data element from previous event|RDQA - Integrity - Data|
+|PrecisionData|True|Data element from previous event|RDQA - Precision - Data|
+|TimelinesExpectedSummaryReports|False|Data element from previous event|RDQA - Timeliness - ExpectedSummaryReports|
+|TimelinesReceivedSummaryReports|False|Data element from previous event|RDQA - Timeliness -  ReceivedSummaryReports|
 
 </details>
 
