@@ -576,8 +576,9 @@ In this section you will find the Program rule variables required to set up your
 <details>
 <summary>Program rule variables</summary>
 
-|**Name**|**Use code for option set**|**Source type**|**Data element**|
+|**Name**|**Use code for option set**|**Source type**|**Data element/<br>Tracked entity attribute**|
 |------------|-----------|-----------|-----------|
+|healthArea|True|Tracked entity type|RDQA - Health Area|
 |periodEnd|False|Tracked entity attribute|RDQA - Reporting Period End|
 |periodStart|False|Tracked entity attribute|RDQA - Reporting Period Start|
 |P1 Docs|False|Data element in current event|RDQA - Accuracy - period1Docs|
@@ -585,7 +586,6 @@ In this section you will find the Program rule variables required to set up your
 |P3 Docs|False|Data element in current event|RDQA - Accuracy - period3Docs|
 |RecountSourceDocs|False|Data element in current event|RDQA - Accuracy - RecountSourceDocs|
 |RecountMISPlatform|False|Data element in current event|RDQA - Accuracy - RecountMISPlatform|
-|healthArea|True|Tracked entity type|RDQA - Health Area|
 |indicatorOPT|True|Data element in current event|RDQA - Indicator - Indicator|
 |RecountSummaryReport|False|Data element in current event|RDQA - Accuracy - RecountSummaryReport|
 |images|True|Data element in current event|RDQA - Summary Report Picture|
