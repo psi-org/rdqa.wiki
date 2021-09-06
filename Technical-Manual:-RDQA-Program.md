@@ -175,22 +175,6 @@ Value type: Text
 |Donor 1|Donor 1|
 |Donor 2|Donor 2|
 |Donor 3|Donor 3|
-|Donor 4|Donor 4|
-|Donor 5|Donor 5|
-|Donor 6|Donor 6|
-|Donor 7|Donor 7|
-|Donor 8|Donor 8|
-|Donor 9|Donor 9|
-|Donor 10|Donor 10|
-|Donor 11|Donor 11|
-|Donor 12|Donor 12|
-|Donor 13|Donor 13|
-|Donor 14|Donor 14|
-|Donor 15|Donor 15|
-|Donor 16|Donor 16|
-|Donor 17|Donor 17|
-|Donor 18|Donor 18|
-|Donor 19|Donor 19|
 |No Specific Donor |no|
 |Other|other|
 
@@ -206,11 +190,6 @@ Value type: Text
 |Project 1|Project 1|
 |Project 2|Project 2|
 |Project 3|Project 3|
-|Project 4|Project 4|
-|Project 5|Project 5|
-|Project 6|Project 6|
-|Project 7|Project 7|
-|Project 8|Project 8|
 |Other|other|
 
 </details>
