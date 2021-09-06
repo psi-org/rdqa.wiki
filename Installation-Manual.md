@@ -54,13 +54,19 @@ The minimun roles for a user to import the metadata packages are summarized in t
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|Add/Update Private <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Program Rules <br> Program Stage <br> Tracked Entity Attribute|||||
+|<u>**Add/Update Private**</u> <br> Attribute|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|NA|Export metadata <br> Import metadata|NA|
 
 2. For RDQA Program json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|Add/Update Private <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Tracked Entity Attribute <br>Add/Update Public  <br> Program Rules <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Tracked Entity Attribute <br> Legend Set <br><br> <u>**Add/Update Public**</u><br> Program Rules <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
+
+3. For RDQA Analytics json file:
+
+|Metadata|Apps|Tracker|Import-Export|System|
+|--------|----|-------|-------------|------|
+|<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 ## Installation
 * Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
