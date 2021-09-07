@@ -607,15 +607,6 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 </details>
 
-# Can I modify something?
-
-> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. 
-
-We provide the basic on how to set up the RDQA Program, for changes we suggest you to check the following insights:
-
-1. If you decide to change the name of any Health Area (coded "HA"), as long as you keep the same code, the program will work as intended. 
-2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator. 
-
 # What's next?
 
 Once you have set up the base of the RDQA Program, you may continue with the attributes and the analytics. We strongly recommend following the order described at the beginning of this technical manual. 
