@@ -50,14 +50,6 @@ This section includes pivot tables that you need to create your own dashboard. T
 
 > Working on it
 
-### RDQA Global
-
-> Working on it
-
-### RDQA Progress
-
-> Working on it
-
 # Can I modify something?
 
 > This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. 
