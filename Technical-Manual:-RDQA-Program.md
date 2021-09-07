@@ -245,69 +245,72 @@ Before moving forward, we recommend reviewing the [Configuration Manual](https:/
 
 <summary>Data Elements</summary>
 
-|**Name**|**FormName**|**Value Type**|**Mandatory**|**Option Set**|**Display**|**Section**|
-|------------|-----------|-----------|-----------|-----------|-----------|-----------|
-|RDQA - Indicator - Indicator|Select Indicator|Text|No|RDQA - Indicators|No|Indicator|
-|RDQA - Indicator - Other HA1|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA2|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA3|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA4|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA5|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA6|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA7|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Indicator - Other HA8|If other, specify:|Text|No|-|No|Indicator|
-|RDQA - Donor List|Select Donor|Text|No|RDQA - Donor List|No|Indicator|
-|RDQA - Donor List - Other|Specify Donor:|Text|No|-|No|Indicator|
-|RDQA - Project|Select Project|Text|No|RDQA - Project List|No|Indicator|
-|RDQA - Project - Other|Select project:|Text|No|-|No|Indicator|
-|RDQA - Previous Information|Do you want to copy previous 'Data Verification' information?|Yes/No|No|-|No|Indicator|
-|RDQA - Availability - % of available docs|% of available source documents|NUMBER|No|-|No|Availability and Completeness|
-|RDQA - Availability - Docs available|Enter number of source documents available:|INTEGER|No|-|No|Availability and Completeness|
-|RDQA - Availability - Docs expected|Enter number of expected source documents:|INTEGER|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Pict 1|Attach an image of source documents: Image 1|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Pict 2|Attach an image of source documents: Image 2|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Pict 3|Attach an image of source documents: Image 3|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Pict 4|Attach an image of source documents: Image 4|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Pict 5|Attach an image of source documents: Image 5|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Summary Report Picture|How many images would you like to attach?|TEXT|Yes|RDQA - Images|No|Availability and Completeness|
-|RDQA - Summary Report Pict 6|Attach an image of source documents: Image 6|IMAGE|No|-|No|Availability and Completeness|
-|RDQA - Completeness - % of completed docs|Attach an image of source documents:|NUMBER|No|-|No|Availability and Completeness|
-|RDQA - Completeness - Records complete|Enter number of source documents that have the relevant sections completely filled in:|INTEGER|No|-|No|Availability and Completeness|
-|RDQA - Accuracy - Add period 1|Would like to add another period?|BOOLEAN|Yes|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - End of Reporting Period1|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - Start of Reporting Period1|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - period1Docs|Period 1- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - period1Platform|Period 1- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - period1Reports|Period 1- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 1|
-|RDQA - Accuracy - Add period 2|Would like to add another period?|BOOLEAN|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - End of Reporting Period2|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - Start of Reporting Period2|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - Reporting Period2|Reporting Period|TEXT|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - period2Docs|Period 2- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - period2Platform|Period 2- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - period2Reports|Period 2- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 2|
-|RDQA - Accuracy - End of Reporting Period3|End of Reporting Period|Date|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - Start of Reporting Period3|Start of Reporting Period|DATE|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - Reporting Period3|Reporting Period|TEXT|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - period3Docs|Period 3- Recount from source document|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - period3Platform|Period 3- Reported in platform MIS or DHIS2|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - period3Reports|Period 3- Reported in Summary report|NUMBER|No|-|No|DATA ENTRY - Accuracy - Period 3|
-|RDQA - Accuracy - Accuracy|Accuracy|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - DocsvsMISPlatform - Variation|Source vs. Donor or MIS (%variation)|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - DocsvsMISPlatform|Source vs. Donor or MIS|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - DocsvsSummaryReport - variation|Source vs. Summary (%variation)|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - DocsvsSummaryReport|Source vs. Summary|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - RecountMISPlatform|Numbers reported to Donor or MIS|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - RecountSourceDocs|Numbers reported in source document|NUMBER|No|-|No|CALCULATIONS - Accuracy|
-|RDQA - Accuracy - RecountSummaryReport|Numbers reported in summary report|NUMBER|No|-|No|CALCULATIONS – Accuracy|
-|RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation|Summary Report vs. Donor or MIS (%variation)|NUMBER|No|-|No|CALCULATIONS – Accuracy|
-|RDQA - Accuracy - SummaryReportsvsMISPlatform|Summary Report vs. Donor or MIS|NUMBER|No|-|No|CALCULATIONS – Accuracy|
-|RDQA - Timeliness - ExpectedSummaryReports|Number of expected summary reports|NUMBER|No|-|No|Timeliness|
-|RDQA - Timeliness - ReceivedSummaryReports|Number reports on time|NUMBER|No|-|No|Timeliness|
-|RDQA - Timeliness - ReportsOnTime|% of reports received on time. |NUMBER|No|-|No|Timeliness|
-|RDQA - Integrity - Data|Integrity: Are there unauthorised changes?|NUMBER|No|RDQA - Integrity Checks|No|Integrity, Confidentiality and Precision|
-|RDQA - Confidentiality - Data|Confidentiality: Client data is protected|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
-|RDQA - Precision - Data|Precision: Data has sufficient detail.|NUMBER|No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
+|**Name**|**FormName**|**Value Type/**<br>**Mandatory**|**Option Set**|**Display**|**Section**|
+|------------|-----------|-----------|-----------|-----------|-----------|
+|RDQA - Indicator - Indicator|Select Indicator|Text/<br>No|RDQA - Indicators|No|Indicator|
+|RDQA - Indicator - Other HA1|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA2|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA3|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA4|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA5|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA6|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA7|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Indicator - Other HA8|If other, specify:|Text/<br>No|-|No|Indicator|
+|RDQA - Donor List|Select Donor|Text/<br>No|RDQA - Donor List|No|Indicator|
+|RDQA - Donor List - Other|Specify Donor:|Text/<br>No|-|No|Indicator|
+|RDQA - Project|Select Project|Text/<br>No|RDQA - Project List|No|Indicator|
+|RDQA - Project - Other|Select project:|Text/<br>No|-|No|Indicator|
+|RDQA - Previous Information|Do you want to copy previous 'Data Verification' information?|Yes/No/<br>No|-|No|Indicator|
+|RDQA - Availability - % of available docs|% of available source documents|NUMBER/<br>No|-|No|Availability and Completeness|
+|RDQA - Availability - Docs available|Enter number of source documents available:|INTEGER/<br>No|-|No|Availability and Completeness|
+|RDQA - Availability - Docs expected|Enter number of expected source documents:|INTEGER/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 1|Attach an image of source documents: Image 1|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 2|Attach an image of source documents: Image 2|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 3|Attach an image of source documents: Image 3|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 4|Attach an image of source documents: Image 4|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Pict 5|Attach an image of source documents: Image 5|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Summary Report Picture|How many images would you like to attach?|TEXT/<br>Yes|RDQA - Images|No|Availability and Completeness|
+|RDQA - Summary Report Pict 6|Attach an image of source documents: Image 6|IMAGE/<br>No|-|No|Availability and Completeness|
+|RDQA - Completeness - % of completed docs|Attach an image of source documents:|NUMBER/<br>No|-|No|Availability and Completeness|
+|RDQA - Completeness - Records complete|Enter number of source documents that have the relevant sections completely filled in:|INTEGER/<br>No|-|No|Availability and Completeness|
+|RDQA - Accuracy - Add period 1|Would like to add another period?|BOOLEAN/<br>Yes|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - End of Reporting Period1|End of Reporting Period|Date/<br>No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - Start of Reporting Period1|Start of Reporting Period|DATE/<br>No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Docs|Period 1- Recount from source document|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Platform|Period 1- Reported in platform MIS or DHIS2|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - period1Reports|Period 1- Reported in Summary report|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 1|
+|RDQA - Accuracy - Add period 2|Would like to add another period?|BOOLEAN/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - End of Reporting Period2|End of Reporting Period|Date/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - Start of Reporting Period2|Start of Reporting Period|DATE/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - Reporting Period2|Reporting Period|TEXT/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Docs|Period 2- Recount from source document|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Platform|Period 2- Reported in platform MIS or DHIS2|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - period2Reports|Period 2- Reported in Summary report|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 2|
+|RDQA - Accuracy - End of Reporting Period3|End of Reporting Period|DATE/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - Start of Reporting Period3|Start of Reporting Period|DATE/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - Reporting Period3|Reporting Period|TEXT/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Docs|Period 3- Recount from source document|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Platform|Period 3- Reported in platform MIS or DHIS2|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - period3Reports|Period 3- Reported in Summary report|NUMBER/<br>No|-|No|DATA ENTRY - Accuracy - Period 3|
+|RDQA - Accuracy - Accuracy|Accuracy|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsMISPlatform - Variation|Source vs. Donor or MIS (%variation)|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsMISPlatform|Source vs. Donor or MIS|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsSummaryReport - variation|Source vs. Summary (%variation)|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - DocsvsSummaryReport|Source vs. Summary|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountMISPlatform|Numbers reported to Donor or MIS|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountSourceDocs|Numbers reported in source document|NUMBER/<br>No|-|No|CALCULATIONS - Accuracy|
+|RDQA - Accuracy - RecountSummaryReport|Numbers reported in summary report|NUMBER/<br>No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Accuracy - SummaryReportsvsMISPlatform - Variation|Summary Report vs. Donor or MIS (%variation)|NUMBER/<br>No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Accuracy - SummaryReportsvsMISPlatform|Summary Report vs. Donor or MIS|NUMBER/<br>No|-|No|CALCULATIONS – Accuracy|
+|RDQA - Timeliness - ExpectedSummaryReports|Number of expected summary reports|NUMBER/<br>No|-|No|Timeliness|
+|RDQA - Timeliness - ReceivedSummaryReports|Number reports on time|NUMBER/<br>No|-|No|Timeliness|
+|RDQA - Timeliness - ReportsOnTime|% of reports received on time. |NUMBER/<br>No|-|No|Timeliness|
+|RDQA - Integrity - Data|Integrity: Are there unauthorised changes?|NUMBER/<br>No|RDQA - Integrity Checks|No|Integrity, Confidentiality and Precision|
+|RDQA - Confidentiality - Data|Confidentiality: Client data is protected|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
+|RDQA - Precision - Data|Precision: Data has sufficient detail.|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
+
+
+> I left Value type and Mandatory together to ensure the entire table can be seen within one single window
 
 </details>
 
