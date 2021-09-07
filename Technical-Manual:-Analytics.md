@@ -42,11 +42,13 @@ Program indicators allow to generate calculated fields which can then be used to
 
 ## Dashboards
 
-This section includes pivot tablets and graphs that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as an example, for real projects, please use your own organisational units.
-
-### RDQA Dashboard
+This section includes pivot tablets and graphs that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
 
 ### RDQA Data Quality Score, Data Verification & M&E Systems Assessment
+
+#### RDQA - Health Area 1 Scores
+
+
 
 ### RDQA Global
 
