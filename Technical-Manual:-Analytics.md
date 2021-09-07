@@ -68,8 +68,6 @@ Data elements/Program indicators
 
 </details>
 
-
-
 #### RDQA - Health Area 2 Scores
 
 <details>
@@ -92,8 +90,9 @@ Data elements/Program indicators
 
 </details>
 
-#### RDQA - Health Area 3 Scores
+#### RDQA - Health Area Scores
 
+All other Health Area Score are built using the same configuration, however, it is important to change the Element based in the Health Area you are going to work with. 
 
 > Working on it
 
