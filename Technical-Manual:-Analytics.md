@@ -34,9 +34,9 @@ Program indicators allow to generate calculated fields which can then be used to
 |PI1.5- Number of Assessments conducted HA6|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA6'`|
 |PI1.6- Number of Assessments conducted HA7|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA7'`|
 |PI1.7- Number of Assessments conducted HA3|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA3'`|
-|PI1.8- Number of Assessments conducted HA5|V{enrollment_count}|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA8'`|
+|PI1.8- Number of Assessments conducted HA5|Count/Enrollment|`V{enrollment_count}`|`A{FHZRRuX1lyN} == 'HA8'`|
 
-> Not completed yet, I wanted to get something done within the dashboard section in order to receive feedback
+> Will leave this right now as it is to determine if this table is good or not. I strongly suggest doing two different tables, as worked in the RDQA Program site, one for indicators that can be changed and the ones that should not. e.g. Indicators with HA can be changed for as long as the code is kept the same. 
 
 </details>
 
@@ -48,11 +48,12 @@ This section includes pivot tablets and graphs that you need to create your own 
 
 #### RDQA - Health Area 1 Scores
 
-
+> Working on it
 
 ### RDQA Global
 
+> Working on it
+
 ### RDQA Progress
 
-
-
+> Working on it
