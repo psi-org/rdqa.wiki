@@ -1,6 +1,6 @@
 # Content
 
-# Server Information (To confirm)
+# Server Information
 
 ## DHIS2 Installation
 DHIS2 is an open source software and is free for any user to install. The deployment of the instance requires a web server. Visit [DHIS2 Website](https://dhis2.org/downloads/) to learn more about the different versions and how to install or upgrade your server.
@@ -29,16 +29,11 @@ Learn more about RDQA Program in the [technical manual](https://github.com/psi-m
 
 ### 3. **RDQA Analytics**
 
-The Analytics file contains four dashboards:
+The Analytics file contains two dashboards:
 
 * _Basic Dashboard:_ Displays 4 event reports and one pivot table indicating information such as number of assessments in a period of time, main scores per health area and per donor and indicator. 
 
 * _RDQA Data Quality Score, Data Verification & M&E Systems Assessment:_ Displays a pivot table per health with the 3 scores (Overall Data Quality score, Assessment Score and Data verification Score). It also displays an event report with the data verification score per dimension per indicator.
-
-* _RDQA Global:_ Contains one pivot table with the amount of assessments, expected assessments and the percentage of assessments undertaken against target.
-`ASK RODOLFO ABOUT THE DATA SET`
-
-* _RDQA Progress:_ Presents a pivot table per health area indicating the number of assessments and the percentage of achievement against the target.
 
 Learn more about RDQA Analytics in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics).
 
@@ -69,8 +64,9 @@ The minimun roles for a user to import the metadata packages are summarized in t
 |<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 ## Installation
-`TO DEVELOP`
-1. Download Packages (step)
+
+### 1. Download Packages
+
 2. Install Attributes
 3. Install Program
 4. Install Analytics (optional)
@@ -78,7 +74,6 @@ The minimun roles for a user to import the metadata packages are summarized in t
 6. Sharing objects (data elements, programs, etc.)
 7. OU Access
 
-* Configuration changes (creation of user groups, OU assignment, Sharings Program and Analytics)
 
 # Data Capture 
 * User roles to capture data in android App
