@@ -2,11 +2,11 @@ This is the documentation of "Analytics.json"...
 
 # Analytics
 
-This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the graphic and tables you can create using this program. 
+This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the tables that you can create using this program. 
 
 ## Program indicators
 
-Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2 using pivot tablets or graphs. We do not suggest you to modify program indicators to ensure the program operability, however, if are in need of adding new health areas, please ensure that you also add its respective program indicator. 
+Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2 using tables. We do not suggest you to modify program indicators to ensure the program operability, however, if are in need of adding new health areas, please ensure that you also add its respective program indicator. 
 
 <details>
 <summary>Program indicators</summary>
@@ -42,7 +42,7 @@ Program indicators allow to generate calculated fields which can then be used to
 
 ## Dashboards
 
-This section includes pivot tablets and graphs that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
+This section includes pivot tables that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
 
 ### RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
