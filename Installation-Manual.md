@@ -39,7 +39,7 @@ Learn more about RDQA Analytics in the [technical manual](https://github.com/psi
 
 ## Metadata packages location
 
-The three packages are located in the Metadata folder in this repository. Click [here](https://github.com/psi-mis/rdqa/tree/main/Metadata) to see the folder.
+The three packages are located in the Metadata folder in this repository. Click [here](https://github.com/psi-mis/rdqa/tree/main/Metadata) to open the folder.
 
 ## Requirements for installation
 ### User
@@ -65,7 +65,20 @@ The minimun roles for a user to import the metadata packages are summarized in t
 
 ## Installation
 
-### 1. Download Packages
+### Download Packages
+1. Open the Metadata folder located in [this repository](https://github.com/psi-mis/rdqa/tree/main/Metadata). 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Folder.png"/>
+</span>
+
+2. Click on the file and then click on the Download button. 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png"/>
+</span>
 
 2. Install Attributes
 3. Install Program
