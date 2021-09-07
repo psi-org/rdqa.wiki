@@ -72,6 +72,26 @@ Data elements/Program indicators
 
 #### RDQA - Health Area 2 Scores
 
+<details>
+
+<summary>Configuration</summary>
+
+Table configuration
+
+|**Columns**|**Rows**|**Filter**|
+|----------|----------|----------|
+|Data|Organisation Unit|Period|
+
+Data elements/Program indicators
+
+|**Element**|**Type**|
+|----------|----------|
+|HA2 Overall Data Quality Score|Indicator|
+|PI3.1 HA2 System Assessment Score|Program indicator|
+|PI4.1 HA2 Overall Data Verification Score|Program indicator|
+
+</details>
+
 #### RDQA - Health Area 3 Scores
 
 
