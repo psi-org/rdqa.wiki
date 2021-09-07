@@ -68,26 +68,38 @@ The minimun roles for a user to import the metadata packages are summarized in t
 ### Download Packages
 1. Open the Metadata folder located in [this repository](https://github.com/psi-mis/rdqa/tree/main/Metadata). 
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Folder.png"/>
-</span>
+`image`
 
 2. Click on the file and then click on the Download button. 
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png"/>
-</span>
+`image`
 
-![](https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png)
+## Importing packages
+The same process applies to the three json files but it is important to upload the files in the following order:
+1. RDQA Server Attributes
+2. RDQA Program
+3. RDQA Analytics - This package is optional. It does not affect the data capture behavior.
 
-2. Install Attributes
-3. Install Program
-4. Install Analytics (optional)
-5. Create user groups for sharing
-6. Sharing objects (data elements, programs, etc.)
-7. OU Access
+To import any file:
+
+1. Open the Import/Export App
+2. Select the `Metadata import` button at the left side menu
+3. Select the correspondent json file
+4. Select `JSON` as the format
+5. Do a dry run before importing the file - This step will provide information if there is any incompatibility between your server and the file
+6. If the dry run is successful, start the import process
+6. Repeat the process for the next file
+
+## Organisation Unit Assignment
+
+Now that you have imported the files, it is necessary to add organisation units to the program to be able to capture data.
+
+1. Open maintenance app
+2. Open Program and select the RDQA Program
+3. In the Access Menu select the capture org units
+
+## Sharings
+
 
 
 # Data Capture 
