@@ -1,5 +1,3 @@
-This is the documentation of "Analytics.json"...
-
 # Analytics
 
 This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the tables that you can create using this program. 
