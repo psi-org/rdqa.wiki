@@ -80,6 +80,8 @@ The minimun roles for a user to import the metadata packages are summarized in t
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png"/>
 </span>
 
+![](https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png)
+
 2. Install Attributes
 3. Install Program
 4. Install Analytics (optional)
