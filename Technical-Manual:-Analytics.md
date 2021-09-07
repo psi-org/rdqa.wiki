@@ -46,7 +46,36 @@ This section includes pivot tables that you need to create your own dashboard. T
 
 ### RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
+The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, the following are potential tables. We strongly suggest to follow the same column and data configuration as long as the same data indicators are utilized.  (This needs reworking, sounds very strange)
+
 #### RDQA - Health Area 1 Scores
+
+<details>
+
+<summary>Configuration</summary>
+
+Table configuration
+
+|**Columns**|**Rows**|**Filter**|
+|----------|----------|----------|
+|Data|Organisation Unit|Period|
+
+Data elements/Program indicators
+
+|**Element**|**Type**|
+|----------|----------|
+|HA1 Overall Data Quality Score|Indicator|
+|PI3.3 HA1 System Assessment Score|Program indicator|
+|PI4.3 HA1 Overall Data Verification Score|Program indicator|
+
+</details>
+
+
+
+#### RDQA - Health Area 2 Scores
+
+#### RDQA - Health Area 3 Scores
+
 
 > Working on it
 
