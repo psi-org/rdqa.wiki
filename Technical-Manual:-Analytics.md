@@ -62,15 +62,17 @@ Program indicators allow to generate calculated fields which can then be used to
 
 </details>
 
-## Dashboards
+# Dashboards
 
 This section includes pivot tables that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
 
-### RDQA Data Quality Score, Data Verification & M&E Systems Assessment
+## RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
 The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, the following are potential tables. We strongly suggest to follow the same column and data configuration as long as the same data indicators are utilized.  (This needs reworking, sounds very strange)
 
-#### RDQA - Health Area 1 Scores
+## RDQA - Health Area Scores
+
+### RDQA - Health Area 1 Scores
 
 <details>
 
@@ -92,7 +94,7 @@ Data elements/Program indicators
 
 </details>
 
-#### RDQA - Health Area 2 Scores
+### RDQA - Health Area 2 Scores
 
 <details>
 
@@ -114,9 +116,21 @@ Data elements/Program indicators
 
 </details>
 
-#### RDQA - Health Area Scores
-
 All other Health Area Score are built using the same configuration, however, it is important to change the Element based in the Health Area you are going to work with. 
+
+## Health Area Data Verification Score by indicator
+
+### RDQA - Accuracy by indicator
+
+### RDQA - Availability by indicator
+
+### RDQA - Completeness by indicator
+
+### RDQA - Timeliness by indicator
+
+### RDQA - Precision by indicator
+
+### RDQA - Integrity by indicator
 
 > Working on it
 
