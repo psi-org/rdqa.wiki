@@ -78,6 +78,7 @@ The Data Visualizer App within DHIS2 is utilized to create the following tables.
 
 <summary>Configuration</summary>
 
+
 Table configuration
 
 |**Columns**|**Rows**|**Filter**|
@@ -106,6 +107,7 @@ Results:
 <details>
 
 <summary>Configuration</summary>
+
 
 Table configuration
 
@@ -141,6 +143,7 @@ As oppose to the Health Area Scores which utilize the Data Visualizer App, the v
 <details>
 <summary>Breakdown</summary>
 
+
 Table Style: Pivot table
 
 Output type: Event
@@ -163,6 +166,7 @@ Results:
 
 <details>
 <summary>Breakdown</summary>
+
 
 Table Style: Pivot table
 
@@ -187,6 +191,7 @@ Results:
 <details>
 <summary>Breakdown</summary>
 
+
 Table Style: Pivot table
 
 Output type: Event
@@ -209,6 +214,7 @@ Results:
 
 <details>
 <summary>Breakdown</summary>
+
 
 Table Style: Pivot table
 
@@ -233,6 +239,7 @@ Results:
 <details>
 <summary>Breakdown</summary>
 
+
 Table Style: Pivot table
 
 Output type: Event
@@ -255,6 +262,9 @@ Results:
 
 <details>
 <summary>Breakdown</summary>
+
+
+Table Style: Pivot table
 
 Output type: Event
 
