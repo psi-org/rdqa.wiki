@@ -125,7 +125,7 @@ In the link mentioned above are located different versions with some information
 * Android Capture App for DHIS 2 (v2.4.1): [Link v2.4.1](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.4.1)
 * Android Capture App for DHIS 2 (v2.4.2): [Link v2.4.2](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.4.2)
 
-Those specific versions have been tested and validated to perfor in accordance to quality assurance parameters.
+Those specific versions have been tested and validated to perform in accordance to quality assurance parameters.
 
 
 ## PSI Android (Unique features)
