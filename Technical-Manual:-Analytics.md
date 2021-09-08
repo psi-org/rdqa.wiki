@@ -120,19 +120,101 @@ All other Health Area Score are built using the same configuration, however, it 
 
 ## Health Area Data Verification Score by indicator
 
+As oppose to the Health Area Scores which utilize the Data Visualizer App, the verification score by indicator utilizes the Event Reports. For projects of your own, please modify your Organisation Units and Health Areas based on your needs. 
+
 ### RDQA - Accuracy by indicator
 
-### RDQA - Availability by indicator
+<details>
+<summary>Breakdown</summary>
+
+Table Style: Pivot table
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE] RDQA - Accuracy - Accuracy|Average|  
+
+</details>
+
+### RDQA - Availability  by indicator
+
+<details>
+<summary>Breakdown</summary>
+
+Table Style: Pivot table
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Availability - % of available|Average|
+
+</details>
 
 ### RDQA - Completeness by indicator
 
+<details>
+<summary>Breakdown</summary>
+
+Table Style: Pivot table
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Completeness - % of completed docs|Average|    
+
+</details>
+
 ### RDQA - Timeliness by indicator
+
+<details>
+<summary>Breakdown</summary>
+
+Table Style: Pivot table
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Timeliness - ReportsOnTime|Average|
+
+</details>
 
 ### RDQA - Precision by indicator
 
+<details>
+<summary>Breakdown</summary>
+
+Table Style: Pivot table
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Precision - Data|Average|
+
+</details>
+
 ### RDQA - Integrity by indicator
 
-> Working on it
+<details>
+<summary>Breakdown</summary>
+
+Output type: Event
+
+Layout
+|**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
+|---------|---------|---------|---------|
+|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Integrity - Data|Average|
+
+</details>
 
 # Can I modify something?
 
