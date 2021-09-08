@@ -196,6 +196,13 @@ Layout
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Completeness - % of completed docs|Average|    
 
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Completeness%20v1.png"/>
+</span>
+
 </details>
 
 ### RDQA - Timeliness by indicator
@@ -211,6 +218,13 @@ Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Timeliness - ReportsOnTime|Average|
+
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Timeliness%20v1.png"/>
+</span>
 
 </details>
 
@@ -228,6 +242,13 @@ Layout
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Precision - Data|Average|
 
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Precision%20v1.png"/>
+</span>
+
 </details>
 
 ### RDQA - Integrity by indicator
@@ -241,6 +262,13 @@ Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Integrity - Data|Average|
+
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Integrity%20v1.png"/>
+</span>
 
 </details>
 
