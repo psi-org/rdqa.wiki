@@ -284,7 +284,7 @@ Results:
 
 # Can I modify something?
 
-> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. 
+> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. For example, in the Analytics section, I can add that they are able to play with the dates, the period is represented based on their needs.
 
 We provide the basic on how to set up the RDQA Program, for changes we suggest you to check the following insights:
 
