@@ -92,6 +92,13 @@ Data elements/Program indicators
 |PI3.3 HA1 System Assessment Score|Program indicator|
 |PI4.3 HA1 Overall Data Verification Score|Program indicator|
 
+Results: 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/HA1%20DQS.png"/>
+</span>
+
 </details>
 
 ### RDQA - Health Area 2 Scores
@@ -113,6 +120,13 @@ Data elements/Program indicators
 |HA2 Overall Data Quality Score|Indicator|
 |PI3.1 HA2 System Assessment Score|Program indicator|
 |PI4.1 HA2 Overall Data Verification Score|Program indicator|
+
+Results: 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/HA2%20DQS.png"/>
+</span>
 
 </details>
 
@@ -136,6 +150,13 @@ Layout
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE] RDQA - Accuracy - Accuracy|Average|  
 
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Accuracy%20v1.png"/>
+</span>
+
 </details>
 
 ### RDQA - Availability  by indicator
@@ -151,6 +172,13 @@ Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
 |Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Availability - % of available|Average|
+
+Results:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/Availability%20v1.png"/>
+</span>
 
 </details>
 
