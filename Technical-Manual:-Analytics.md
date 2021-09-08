@@ -72,6 +72,8 @@ The Data Visualizer App within DHIS2 is utilized to create the following tables.
 
 ## RDQA - Health Area Scores
 
+The Health Area Scores provide a quick overview of the data quality, system assessment and data verification score calculated within the RDQA Program while captuiring the data and completing each event. 
+
 ### RDQA - Health Area 1 Scores
 
 <details>
@@ -136,7 +138,9 @@ All other Health Area Score are built using the same configuration, however, it 
 
 ## Health Area Data Verification Score by indicator
 
-As oppose to the Health Area Scores which utilize the Data Visualizer App, the verification score by indicator utilizes the Event Reports. For projects of your own, please modify your Organisation Units and Health Areas based on your needs. 
+In this section of the RDQA Dashboard, you find the verification score divided on all the areas the RDQA program grades. This includes accuracy, availability, completeness and other of the data within your organisation. 
+
+As oppose to the Health Area Scores which utilize the Data Visualizer App, the verification score by indicator utilizes the Event Reports. For projects of your own, modify your Organisation Units and Health Areas based on your needs. 
 
 ### RDQA - Accuracy by indicator
 
