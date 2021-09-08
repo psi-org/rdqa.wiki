@@ -150,7 +150,7 @@ Output type: Event
 Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
-|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Availability - % of available|Average|
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Availability - % of available|Average|
 
 </details>
 
@@ -166,7 +166,7 @@ Output type: Event
 Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
-|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Completeness - % of completed docs|Average|    
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Completeness - % of completed docs|Average|    
 
 </details>
 
@@ -182,7 +182,7 @@ Output type: Event
 Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
-|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Timeliness - ReportsOnTime|Average|
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Timeliness - ReportsOnTime|Average|
 
 </details>
 
@@ -198,7 +198,7 @@ Output type: Event
 Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
-|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Precision - Data|Average|
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Precision - Data|Average|
 
 </details>
 
@@ -212,7 +212,7 @@ Output type: Event
 Layout
 |**Column dimensions**|**Row dimensions**|**Value**|**Aggregation type**|
 |---------|---------|---------|---------|
-|Organisation units/<br>Periods|[DE]RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Integrity - Data|Average|
+|Organisation units/<br>Periods|[DE] RDQA - Indicator - Indicator|Aggregation:<br>[DE]RDQA - Integrity - Data|Average|
 
 </details>
 
