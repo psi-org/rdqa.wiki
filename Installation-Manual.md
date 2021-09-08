@@ -100,13 +100,40 @@ Now that you have imported the files, it is necessary to add organisation units 
 
 ## Sharings
 
+All the packages are configured to have public access in the metadata package. To be able to capture information:
 
+1. Open maintenance app
+2. Open program and select the RDQA Program
+3. Go to Access
+4. In the Roles and access section click on the program's name
+5. Click on `Public access` and change the `DATA` sharings to "can capture and view" or add the users/user groups and change the data sharings to them.
+6. Click on "Apply" and then click on "Apply to selected stages" to copy the sharing settings to all the stages.
+7. Click on the Save button to finish the process
+
+Instead of having all the metadata public, it is highly recommended to create two user groups: The RDQA-Admin, which should have access to change metadata and the RDQA-User group which will include all users that captures data.
+
+To create a user group:
+1. Open the user app
+2. Select User group in the left side menu
+3. Click in the "+" button
+4. Write the name of the group and add all the users you need
 
 # Data Capture 
-* User roles to capture data in android App
+
+## Android User roles
+Now that you have installed the packages, it is time to test the program in Tracker Capture App and the Android App. The following roles are necessary to capture data:
+
+|Metadata|Apps|Tracker|Import-Export|System|
+|--------|----|-------|-------------|------|
+|<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrolments and events*|NA|NA|
+
+* `Delete` roles can be ommitted if the user should not have permissions to delete any data in the app.
 
 ## Recommended devices
-In the next link XXXXXX could be found extensive details about the minimum and recommended specifications for different devices: mobile phones, tablets and Chromebooks. The main points are the following:
+
+If Android App or PSI App is going to be used, it is necessary to understand the minimum specifications for the devices to use. 
+
+In [this link](https://docs.dhis2.org/en/implement/implementing-with-android/mobile-device-specifications.html) can be found extensive details about the minimum and recommended specifications for different devices: mobile phones, tablets and Chromebooks. The main points are the following:
 * The device must last more than 2 years.
 * For the devices working with Android, the minimum version supported is Android 4.4 (wich will be discontinued on Apr/2022); while the minimum recommended version is Android 7.X. For the devices with Chrome OS, the operating system can be updated for at least 5 years after release.
 * The minimum RAM capacity for mobile devices should be 1.0-1.5Gb while the recommended capacity should be +2.0Gb. In the case of Chromebooks the minimum is 4Gb and the recommended is 8Gb.
