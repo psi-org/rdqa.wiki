@@ -293,4 +293,6 @@ We provide the basic on how to set up the RDQA Program, for changes we suggest y
 
 # What's next?
 
-Now that you are done with the technical manual, you are ready to go. To learn more about how to configure this "blueprint" we have provided 
+Now that you are done with the technical manual, you are ready to go. To learn more about how to configure this "blueprint" we have created useful manuals to learn how to configure your program based on your needs or the needs of your clients:
+
+[Configuration manual]
