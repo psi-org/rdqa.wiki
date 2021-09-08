@@ -117,6 +117,8 @@ Please, be sure to check out the link mentioned above for further clarification 
 
 
 ## DHIS Android versions
+To use the RDQA program in the DHIS2 Android app is necessary to have in mind that this app is constantly evolving and incorporating new functionalities and droping others. Be sure to ckeck out the GitHub repository where the releases are made: [Link to the DHIS2 Android App GitHub Repository](https://github.com/dhis2/dhis2-android-capture-app/releases)
+
 * Explain where are located (gitHub)
 * Which versions are tested by us or that we recommend (2.3.2 +)
 
