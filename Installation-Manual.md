@@ -32,6 +32,8 @@ DHIS2 is an open source software and is free for any user to install. The deploy
 The RDQA Metadata packages have been tested in versions 2.33 to 2.36. Any version outside this list, should be tested before any implementation.
 It is possible to find differences in behaviors of the legends and program rules.
 
+[Back to top](#content)
+
 # Metadata Packages
 ## Packages content
 Metadata is divided in three json files:
@@ -60,9 +62,13 @@ The Analytics file contains two dashboards:
 
 Learn more about RDQA Analytics in the [technical manual](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics).
 
+[Back to top](#content)
+
 ## Metadata packages location
 
 The three packages are located in the Metadata folder in this repository. Click [here](https://github.com/psi-mis/rdqa/tree/main/Metadata) to open the folder.
+
+[Back to top](#content)
 
 ## Requirements for installation
 ### User
@@ -86,6 +92,8 @@ The minimun roles for a user to import the metadata packages are summarized in t
 |--------|----|-------|-------------|------|
 |<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
 
+[Back to top](#content)
+
 ## Installation
 
 ### Download Packages
@@ -102,6 +110,8 @@ The minimun roles for a user to import the metadata packages are summarized in t
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png"/>
 </span>
+
+[Back to top](#content)
 
 ## Importing packages
 The same process applies to the three json files but it is important to upload the files in the following order:
@@ -137,6 +147,8 @@ To import any file:
 
 7. Repeat the process for the next file
 
+[Back to top](#content)
+
 ## Organisation Unit Assignment
 
 Now that you have imported the files, it is necessary to add organisation units to the program to be able to capture data.
@@ -161,6 +173,8 @@ Now that you have imported the files, it is necessary to add organisation units 
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/OU%20Access%20-%20Assign.png"/>
 </span>
+
+[Back to top](#content)
 
 ## Sharings
 
@@ -212,6 +226,8 @@ To create a user group:
 3. Click in the "+" button
 4. Write the name of the group and add all the users you need
 
+[Back to top](#content)
+
 # Data Capture 
 
 ## User roles
@@ -222,6 +238,8 @@ Now that you have installed the packages, it is time to test the program in Trac
 |<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrolments and events*|NA|NA|
 
 *`Delete` roles can be omitted if the user should not have permissions to delete any data in the app.
+
+[Back to top](#content)
 
 ## Recommended devices
 
@@ -236,6 +254,8 @@ In [this link](https://docs.dhis2.org/en/implement/implementing-with-android/mob
 
 Please, be sure to check out the link mentioned above for further clarification on the recommended devices and their specifications.
 
+[Back to top](#content)
+
 ## DHIS Android versions
 
 To use the RDQA program in the DHIS2 Android app is necessary to have in mind that the application is constantly evolving, incorporating new functionalities and discarting others. Be sure to ckeck out the GitHub repository where the releases are made: [Link to the DHIS2 Android App GitHub Repository](https://github.com/dhis2/dhis2-android-capture-app/releases).
@@ -248,13 +268,19 @@ In the link mentioned above are located different versions with some information
 
 Those specific versions have been tested and validated to perform in accordance to quality assurance parameters.
 
+[Back to top](#content)
+
 ## PSI Android
 
 A customized DHIS2 version, known as PSI Android, is also available. To download this version of the app click [here](https://github.com/psi-mis/rdqa/tree/main/APK). The device specifications and user roles are the same as the mentioned above.
 
+[Back to top](#content)
+
 ### Unique features
 
 The PSI Android app has the `Feedback` module which is a summary of all the scores according to each dimension and allows the user to see more information about the dimension and also to share the assessment results through mail, WhatsApp or SMS.
+
+[Back to top](#content)
 
 # What's next?
 
@@ -263,3 +289,5 @@ Learn more on how to use the three apps to capture data using the following guid
 * [Tracker User Manual](https://github.com/psi-mis/rdqa/wiki/Tracker-User-Manual)
 * [Android User Manual](https://github.com/psi-mis/rdqa/wiki/Android-User-Manual)
 * [PSI Android unique features](https://github.com/psi-mis/rdqa/wiki/PSI-Android-unique-features)
+
+[Back to top](#content)
