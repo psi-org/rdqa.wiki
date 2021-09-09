@@ -71,7 +71,7 @@ Program indicators allow to generate calculated fields which can then be used to
 
 </details>
 
-[Back to the top]()
+[Back to the top](#content)
 
 # Dashboards
 
@@ -146,6 +146,8 @@ Results:
 </details>
 
 All other Health Area Score are built using the same configuration, however, it is important to change the Element based in the Health Area you are going to work with. 
+
+[Back to the top](#content)
 
 ## Health Area Data Verification Score by indicator
 
@@ -297,6 +299,8 @@ Results:
 
 </details>
 
+[Back to the top](#content)
+
 # Can I modify something?
 
 > This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. For example, in the Analytics section, I can add that they are able to play with the dates, the period is represented based on their needs.
@@ -311,3 +315,5 @@ We provide the basic on how to set up the RDQA Program, for changes we suggest y
 Now that you are done with the technical manual, you are ready to go. To learn more about how to configure this "blueprint" we have created useful manuals to learn how to configure your program based on your needs or the needs of your clients:
 
 [Configuration manual]
+
+[Back to the top](#content)
