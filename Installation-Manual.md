@@ -40,7 +40,7 @@ Metadata is divided in three json files:
 
 ### 1. **RDQA Server Attributes**
 
-This is the first file to import into the server. This package contais attributes objects, which works as additional fields of information to most of the metadata objects. These attributes are fully compatible with any of the server versions mentioned above. 
+This is the first file to import into the server. This package contains attributes objects, which works as additional fields of information to most of the metadata objects. These attributes are fully compatible with any of the server versions mentioned above. 
 
 It is necessary to import this package since some of the objects in `RDQA Program package` refer to the attributes.
 
@@ -56,7 +56,7 @@ Learn more about RDQA Program in the [technical manual](https://github.com/psi-m
 
 The Analytics file contains two dashboards:
 
-* _Basic Dashboard:_ Displays 4 event reports and one pivot table indicating information such as number of assessments in a period of time, main scores per health area and per donor and indicator. 
+* _Basic Dashboard:_ Displays 4 event reports and one pivot table indicating information such as number of assessments in a given period of time, main scores per health area and per donor and indicator. 
 
 * _RDQA Data Quality Score, Data Verification & M&E Systems Assessment:_ Displays a pivot table per health with the 3 scores (Overall Data Quality score, Assessment Score and Data verification Score). It also displays an event report with the data verification score per dimension per indicator.
 
@@ -74,6 +74,12 @@ The three packages are located in the Metadata folder in this repository. Click 
 ### User
 The minimun roles for a user to import the metadata packages are summarized in the tables below:
 
+> I happen to believe that this can be summarized in one table only, since the functions are very similar one to another. 
+
+> Missing Dashboard app access, otherwise, the user will never be able to open the initial page and instead, will indicate that he is forbidden to see. I have not added it yet, because I am not entirely sure which section you will use to add it
+
+> This was also missing the Indicator Type, Indicator and Indicator Group within the RDQA Analytics json section. I will be adding them there. 
+
 1. For RDQA Server Attributes json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
@@ -84,13 +90,13 @@ The minimun roles for a user to import the metadata packages are summarized in t
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Private**</u> <br> Category <br>Category option <br> Data Element <br> Data Element Groups <br> Option Set <br> Program <br> Tracked Entity Attribute <br> Legend Set <br><br> <u>**Add/Update Public**</u><br> Program Rules <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Category <br> Category option <br> Data Element <br> Data Element Groups <br> Option Group <br> Legend Set <br> Option Set <br> Program <br> Tracked Entity Attribute <br><br> <u>**Add/Update Public**</u><br> Program Rule <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 3. For RDQA Analytics json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator <br> Category Combo <br><br> <u>**Add/Update Public**</u><br> Indicator <br> Indicator Group <br> Indicator Type<br>|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 [Back to top](#content)
 
