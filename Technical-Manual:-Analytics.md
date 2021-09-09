@@ -1,3 +1,12 @@
+# Content
+
+* [Program indicators](#program-indicators)
+* [Dashboards](#dashboards)
+    * [RDQA - Health Area Scores](#rdqa---health-area-scores)
+    * [Health Area Data Verification Score by indicator](#health-area-data-verification-score-by-indicator)
+* [Can I modify something?](#can-i-modify-something)
+* [What's next?](#whats-next)
+
 # Analytics
 
 This is the last part of the technical manual of the RDQA Program. You will find all program indicators in this manual plus a general overview of the tables that you can create using this program. 
@@ -61,6 +70,8 @@ Program indicators allow to generate calculated fields which can then be used to
 > Will leave this right now as it is to determine if this table is good or not. I strongly suggest doing two different tables, as worked in the RDQA Program site, one for indicators that can be changed and the ones that should not. e.g. Indicators with HA can be changed for as long as the code is kept the same. 
 
 </details>
+
+[Back to the top]()
 
 # Dashboards
 
