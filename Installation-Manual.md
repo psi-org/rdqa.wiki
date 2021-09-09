@@ -139,17 +139,46 @@ Now that you have imported the files, it is necessary to add organisation units 
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/OU%20Access%20-%20Assign.png"/>
 </span>
 
-
 ## Sharings
 
 All the packages are configured to have public access in the metadata but to be able to capture information:
 
 1. Open maintenance app
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Sharings%20-%20Open%20App.png"/>
+</span>
+
 2. Open program and select the RDQA Program
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Sharings%20-%20Open%20Program.png"/>
+</span>
+
 3. Go to Access
 4. In the `Roles and access` section click on the program's name
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Sharings%20-%20Click%20on%20program.png"/>
+</span>
+
 5. Click on `Public access` and change the `DATA` sharings to "can capture and view" or add the users/user groups and change the data sharings to them.
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Sharings%20-%20change%20Access.png"/>
+</span>
+
 6. Click on "Apply" and then click on "Apply to selected stages" to copy the sharing settings to all the stages.
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Sharings%20-%20Apply%20to%20stages.png"/>
+</span>
+
 7. Click on the Save button to finish the process
 
 Instead of having all the metadata public, it is highly recommended to create two user groups: The `RDQA-Admin`, which should have access to change metadata and the `RDQA-User` group which will include all users that captures data.
