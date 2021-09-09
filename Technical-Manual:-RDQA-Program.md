@@ -113,7 +113,7 @@ Value type: Text
 
 </details>
 
-[Back to the top](content)
+[Back to the top](#content)
 
 ## Stage: Data Verification 
 
@@ -332,12 +332,11 @@ Before moving forward, we recommend reviewing the [Configuration Manual](https:/
 |RDQA - Confidentiality - Data|Confidentiality: Client data is protected|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 |RDQA - Precision - Data|Precision: Data has sufficient detail.|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
-
 > I left Value type and Mandatory together to ensure the entire table can be seen within one single window
 
 </details>
 
-[Back to the top](content)
+[Back to the top](#content)
 
 ## Stage: M&E System Assessment
 
@@ -420,7 +419,7 @@ Value type: Number
 
 </details>
 
-[Back to the top](content)
+[Back to the top](#content)
 
 ## Stage: Action Plan
 
@@ -500,7 +499,7 @@ Value type: Text
 
 </details>
 
-[Back to the top](content)
+[Back to the top](#content)
 
 ## Program Rules
 
@@ -639,7 +638,7 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 </details>
 
-[Back to the top](content)
+[Back to the top](#content)
 
 # What's next?
 
