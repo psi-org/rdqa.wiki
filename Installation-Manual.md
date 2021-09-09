@@ -68,11 +68,17 @@ The minimun roles for a user to import the metadata packages are summarized in t
 ### Download Packages
 1. Open the Metadata folder located in [this repository](https://github.com/psi-mis/rdqa/tree/main/Metadata). 
 
-`image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Folder.png"/>
+</span>
 
 2. Click on the file and then click on the Download button. 
 
-`image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Download%20Metadata%20-%20Download%20Button.png"/>
+</span>
 
 ## Importing packages
 The same process applies to the three json files but it is important to upload the files in the following order:
