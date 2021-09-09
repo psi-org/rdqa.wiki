@@ -113,7 +113,7 @@ Value type: Text
 
 </details>
 
-[Back to the top]()
+[Back to the top](content)
 
 ## Stage: Data Verification 
 
@@ -337,6 +337,8 @@ Before moving forward, we recommend reviewing the [Configuration Manual](https:/
 
 </details>
 
+[Back to the top](content)
+
 ## Stage: M&E System Assessment
 
 This is the second part of the program. This section of the program is in charge of the qualitative assessment of the relative strengths and weaknesses of functional areas. The purpose of this is to identify potential threats to data quality posed by the design and implementation of data management and reporting systems. 
@@ -418,6 +420,8 @@ Value type: Number
 
 </details>
 
+[Back to the top](content)
+
 ## Stage: Action Plan
 
 The final part of the RDQA Program. This part of the Program provides recommendations for sites included in the assessment. 
@@ -495,6 +499,8 @@ Value type: Text
 |RDQA - ActionPlan - responsible|Person(s) responsible|TEXT|No||No|-|
 
 </details>
+
+[Back to the top](content)
 
 ## Program Rules
 
@@ -632,6 +638,8 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 |PR62 - Hide images if 'five'|`#{images}  == 'five'`|`Hide field: "RDQA - Summary Report Pict 6"`|
 
 </details>
+
+[Back to the top](content)
 
 # What's next?
 
