@@ -89,12 +89,30 @@ The same process applies to the three json files but it is important to upload t
 To import any file:
 
 1. Open the Import/Export App
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Import%20-%20Open%20app.png"/>
+</span>
+
 2. Select the `Metadata import` button at the left side menu
 3. Select the correspondent json file
 4. Select `JSON` as the format
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Import%20-%20select%20file.png"/>
+</span>
+
 5. Do a dry run before importing the file - This step will provide information if there is any incompatibility between your server and the file
 6. If the dry run is successful, start the import process
-6. Repeat the process for the next file
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/Import%20-%20Dry%20run.png"/>
+</span>
+
+7. Repeat the process for the next file
 
 ## Organisation Unit Assignment
 
