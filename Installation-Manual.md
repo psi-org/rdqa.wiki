@@ -119,8 +119,26 @@ To import any file:
 Now that you have imported the files, it is necessary to add organisation units to the program to be able to capture data.
 
 1. Open maintenance app
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/OU%20Access%20-%20Open%20App.png"/>
+</span>
+
 2. Open Program and select the RDQA Program
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/OU%20Access%20-%20Open%20Program.png"/>
+</span>
+
 3. In the Access Menu select the capture org units
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Installation%20Manual/OU%20Access%20-%20Assign.png"/>
+</span>
+
 
 ## Sharings
 
