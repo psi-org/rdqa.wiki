@@ -127,7 +127,7 @@ Now that you have installed the packages, it is time to test the program in Trac
 |--------|----|-------|-------------|------|
 |<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrolments and events*|NA|NA|
 
-* `Delete` roles can be omitted if the user should not have permissions to delete any data in the app.
+*`Delete` roles can be omitted if the user should not have permissions to delete any data in the app.
 
 ## Recommended devices
 
@@ -164,7 +164,7 @@ The PSI Android app has the `Feedback` module which is a summary of all the scor
 
 # What's next?
 
-Learn how to use the three apps to capture data in the following manuals:
+Learn more on how to use the three apps to capture data using the following guides:
 
 * [Tracker User Manual](https://github.com/psi-mis/rdqa/wiki/Tracker-User-Manual)
 * [Android User Manual](https://github.com/psi-mis/rdqa/wiki/Android-User-Manual)
