@@ -156,7 +156,7 @@ Instead of having all the metadata public, it is highly recommended to create tw
 
 To create a user group:
 1. Open the user app
-2. Select ``User group in the left side menu
+2. Select `User group` in the left side menu
 3. Click in the "+" button
 4. Write the name of the group and add all the users you need
 
