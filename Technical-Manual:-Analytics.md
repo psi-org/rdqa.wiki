@@ -77,6 +77,8 @@ Program indicators allow to generate calculated fields which can then be used to
 
 This section includes pivot tables that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
 
+> Missing the basic dashboard (The one that includes the assessment counts) 
+
 ## RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
 The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, the following are potential tables. We strongly suggest to follow the same column and data configuration as long as the same data indicators are utilized.  (This needs reworking, sounds very strange)
