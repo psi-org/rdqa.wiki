@@ -100,34 +100,34 @@ Now that you have imported the files, it is necessary to add organisation units 
 
 ## Sharings
 
-All the packages are configured to have public access in the metadata package. To be able to capture information:
+All the packages are configured to have public access in the metadata but to be able to capture information:
 
 1. Open maintenance app
 2. Open program and select the RDQA Program
 3. Go to Access
-4. In the Roles and access section click on the program's name
+4. In the `Roles and access` section click on the program's name
 5. Click on `Public access` and change the `DATA` sharings to "can capture and view" or add the users/user groups and change the data sharings to them.
 6. Click on "Apply" and then click on "Apply to selected stages" to copy the sharing settings to all the stages.
 7. Click on the Save button to finish the process
 
-Instead of having all the metadata public, it is highly recommended to create two user groups: The RDQA-Admin, which should have access to change metadata and the RDQA-User group which will include all users that captures data.
+Instead of having all the metadata public, it is highly recommended to create two user groups: The `RDQA-Admin`, which should have access to change metadata and the `RDQA-User` group which will include all users that captures data.
 
 To create a user group:
 1. Open the user app
-2. Select User group in the left side menu
+2. Select ``User group in the left side menu
 3. Click in the "+" button
 4. Write the name of the group and add all the users you need
 
 # Data Capture 
 
 ## Android User roles
-Now that you have installed the packages, it is time to test the program in Tracker Capture App and the Android App. The following roles are necessary to capture data:
+Now that you have installed the packages, it is time to test the program in Tracker Capture App and in the Android App. The following roles are necessary to capture data:
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
 |<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrolments and events*|NA|NA|
 
-* `Delete` roles can be ommitted if the user should not have permissions to delete any data in the app.
+* `Delete` roles can be omitted if the user should not have permissions to delete any data in the app.
 
 ## Recommended devices
 
@@ -142,8 +142,8 @@ In [this link](https://docs.dhis2.org/en/implement/implementing-with-android/mob
 
 Please, be sure to check out the link mentioned above for further clarification on the recommended devices and their specifications.
 
-
 ## DHIS Android versions
+
 To use the RDQA program in the DHIS2 Android app is necessary to have in mind that the application is constantly evolving, incorporating new functionalities and discarting others. Be sure to ckeck out the GitHub repository where the releases are made: [Link to the DHIS2 Android App GitHub Repository](https://github.com/dhis2/dhis2-android-capture-app/releases).
 
 In the link mentioned above are located different versions with some information about the changes introduced in each version. It is important to mention that the tested and recommended versions for the RDQA program are the following:
@@ -154,8 +154,18 @@ In the link mentioned above are located different versions with some information
 
 Those specific versions have been tested and validated to perform in accordance to quality assurance parameters.
 
+## PSI Android
 
-## PSI Android (Unique features)
-# Metadata - system attributes
-* Where to find the PSI App (This gitHub repository)
-* Versions and differences (To confirm with Rodolfo)
+A customized DHIS2 version, known as PSI Android, is also available. To download this version of the app click [here](https://github.com/psi-mis/rdqa/tree/main/APK). The device specifications and user roles are the same as the mentioned above.
+
+### Unique features
+
+The PSI Android app has the `Feedback` module which is a summary of all the scores according to each dimension and allows the user to see more information about the dimension and also to share the assessment results through mail, WhatsApp or SMS.
+
+# What's next?
+
+Learn how to use the three apps to capture data in the following manuals:
+
+* [Tracker User Manual](https://github.com/psi-mis/rdqa/wiki/Tracker-User-Manual)
+* [Android User Manual](https://github.com/psi-mis/rdqa/wiki/Android-User-Manual)
+* [PSI Android unique features](https://github.com/psi-mis/rdqa/wiki/PSI-Android-unique-features)
