@@ -120,7 +120,7 @@ To create a user group:
 
 # Data Capture 
 
-## Android User roles
+## User roles
 Now that you have installed the packages, it is time to test the program in Tracker Capture App and in the Android App. The following roles are necessary to capture data:
 
 |Metadata|Apps|Tracker|Import-Export|System|
