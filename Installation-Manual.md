@@ -182,6 +182,8 @@ Now that you have imported the files, it is necessary to add organisation units 
 
 [Back to top](#content)
 
+> You should include an additional screenshot on how the selected Organisation should look like when "selected" 
+
 ## Sharings
 
 All the packages are configured to have public access in the metadata but to be able to capture information:
