@@ -23,6 +23,8 @@ This technical manual is currently partitioned in three parts, RDQA Program, Att
     * [Program Rules](#program-rules-1)
 * [What's next?](#whats-next)
 
+> This content list can be shorter, for instance, as a result of using expand/hide for the tables, most of this manual is hidden, thus, some sections of the content list are irrelevant (e.g. Data verification is not too long and may be kept as a one section rather than 3 sections as shown in the content list) 
+
 ## Metadata Management 
 
 RDQA is a tracker program with three stages:
@@ -31,11 +33,11 @@ RDQA is a tracker program with three stages:
 2. M&E Assessment 
 3. Action Plan
 
-This technical guide provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
+This technical manual provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
 
 ## Program
 
-The next tables show the configuration required to set up the base program within DHIS2. For more information about how to create a program please refer to [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses)
+This section contains the basic program configuration within DHIS2 to get started with the RDQA Program. To learn more about how to modify this program, please visit: [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses). There, you will find everything you need to configure this program based on your or your client's needs. 
 
 <details>
 <summary> RDQA Program: Program details </summary>
@@ -117,7 +119,7 @@ Value type: Text
 
 ## Stage: Data Verification 
 
-Data verification is the stage where the quantitative comparison of reported data is performed. This includes the review of the timeliness, completeness and availability. To do so, the following program settings has to be set. To know more about how to configure this part please visit. 
+Data verification is the stage where the quantitative comparison of reported data is performed. This includes the review of the timeliness, completeness and availability. To do so, the following program settings have to be set. To know more about how to configure this part please visit: [Do not click here yet](#Cheese). 
 
 <details>
 <summary>Stage settings</summary>
@@ -262,7 +264,9 @@ Value type: Number
 
 ### Data Verification: Data Elements
 
-Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. 
+Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. Data elements in this tehcnical manual are set with standard names, that are intended to be modified when handling real life scenarios.
+
+> As described in the Program Rule, I should divide the data elements that the users should/can modify based on their needs. 
 
 <details>
 
