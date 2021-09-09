@@ -21,6 +21,7 @@ This technical manual is currently partitioned in three parts, RDQA Program, Att
 * [Program Rules](#program-rules)
     * [Program Rule Variables](#program-rule-variables)
     * [Program Rules](#program-rules-1)
+* [What's next?](#whats-next)
 
 ## Metadata Management 
 
@@ -112,7 +113,7 @@ Value type: Text
 
 </details>
 
-[Back to the stop]()
+[Back to the top]()
 
 ## Stage: Data Verification 
 
