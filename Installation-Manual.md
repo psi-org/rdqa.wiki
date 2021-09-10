@@ -243,7 +243,7 @@ Now that you have installed the packages, it is time to test the program in Trac
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrolments and events*|NA|NA|
+|<u>**Add/Update Public**</u> <br> Data Value|Browser Cache Cleaner app <br> Tracker Capture app |Update Tracked Entities <br>Search tracked entity instance across all organisation units <br> Delete enrollment and associated events* <br> Delete tracked entity instance and associated enrollments and events*|NA|NA|
 
 *`Delete` roles can be omitted if the user should not have permissions to delete any data in the app.
 
