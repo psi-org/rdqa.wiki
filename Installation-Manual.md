@@ -253,9 +253,9 @@ Now that you have installed the packages, it is time to test the program in Trac
 
 If Android App or PSI App is going to be used, it is necessary to understand the minimum specifications for the devices to use. 
 
-In [this link](https://docs.dhis2.org/en/implement/implementing-with-android/mobile-device-specifications.html) can be found extensive details about the minimum and recommended specifications for different devices: mobile phones, tablets and Chromebooks. The main points are the following:
+In [this link](https://docs.dhis2.org/en/implement/implementing-with-android/mobile-device-specifications.html) you can find extensive details about the minimum and recommended specifications for the following devices: mobile phones, tablets and Chromebooks. The main points are the following:
 * The device must last more than 2 years.
-* For the devices working with Android, the minimum version supported is Android 4.4 (wich will be discontinued on Apr/2022); while the minimum recommended version is Android 7.X. For the devices with Chrome OS, the operating system can be updated for at least 5 years after release.
+* For the devices working with Android, the minimum version supported is Android 4.4 (which will be discontinued on April, 2022); while the minimum recommended version is Android 7.X. For the devices with Chrome OS, the operating system can be updated for at least 5 years after release.
 * The minimum RAM capacity for mobile devices should be 1.0-1.5Gb while the recommended capacity should be +2.0Gb. In the case of Chromebooks the minimum is 4Gb and the recommended is 8Gb.
 * Regarding storage, it is important to note that the DHIS 2 app does not require much storage space, but the user may need additional space for images or videos. Therefore the minimum capacity needed is 8Gb and the recommended capacity is +32Gb.
 * Any device is required to have Bluetooth 4.0 or better and WiFi 2.4GHz & 5.0GHz. Additionally, for the mobile devices the 4G(LTE)/3G connectivity is recommended.
