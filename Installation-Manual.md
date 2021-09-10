@@ -74,7 +74,7 @@ The three packages are located in the Metadata folder in this repository. Click 
 ### User
 The minimun roles for a user to import the metadata packages are summarized in the tables below:
 
-> I happen to believe that this can be summarized in one table only, since the functions are very similar one to another. 
+> I happen to believe that this can be summarized in two tables, considering that Analytics is optional. One for both the Server Attributes and Program, and the last table for Analytics. For instance, functions within Server Attributes and Program are almost the same, and I doubt someone would create a user per table. 
 
 > Missing Dashboard app access, otherwise, the user will never be able to open the initial page and instead, will indicate that he is forbidden to see. I have not added it yet, because I am not entirely sure which section you will use to add it
 
