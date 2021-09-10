@@ -120,6 +120,9 @@ The minimun roles for a user to import the metadata packages are summarized in t
 [Back to top](#content)
 
 ## Importing packages
+
+> When it comes to importing/exporting metadata into the 2.34 server, the screen looks slightly different from what you guys are showing in the following screenshot. You may consider either, adding a quick screenshot OR simply indicating that from server to server, you may see a different screen but steps are essentially the same 
+
 The same process applies to the three json files but it is important to upload the files in the following order:
 1. RDQA Server Attributes
 2. RDQA Program
