@@ -1,7 +1,7 @@
 # Using DHIS2 Tracker web
 ## Login
 
-<summary>## How to access RDQA Program</summary>
+## How to access RDQA Program
 Select the Tracker Capture app from the button at the top right or type Tracker Capture in the search box.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
