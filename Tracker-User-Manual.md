@@ -4,40 +4,57 @@
 ## How to access RDQA Program
 Select the Tracker Capture app from the button at the top right or type Tracker Capture in the search box.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Select%20Tracker%20Capture.png"/>
+</span>
 
 The box on the left shows the two options included in Tracker Capture app: “Registration and Data Entry” and “Reports”. When the first option is selected the Organization Units are unfolded below.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Capture%20Home%20Content.png"/>
+</span>
 
 In order to show the past entries in the program, type in the green magnifying glass icon the name of an organization unit or select it from the list displayed below.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Select%20Organization%20Unit.png"/>
+</span>
 
 ## Header Section, Options and Filters
 
-`Image`
-
 1. Here can be found the box to filter the different programs associated to the previous organization unit selected. It can be typed the name for selecting a specific program.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Programs%20Filter.png"/>
+</span>
 
 2. Next to the program filter are located 3 buttons to change the view of the main box of the page.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Option%20Buttons.png"/>
+</span>
 
 The first button shows the past entries listed for the current organization unit selected. 
 The second button let search for a specific past entry.
 The third button is for capturing the data of a new entry.
 
 3. The “lists” button is activated by default and let show additional filters:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Filters.png"/>
+</span>
+
 The first button shows any previous enrollment status
 The second button shows only the entries with active enrollment
 The third button shows only the entries with completed enrollment
 The second button shows only the entries with cancelled enrollment
 The last button let customize the working list; the user can add, modify, and eliminate different fields to segment the past entries.
-
-`Image`
 
 
 ## How to make a search (previous assessment)
