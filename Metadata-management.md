@@ -1,5 +1,3 @@
-# Metadata management
-
 Overall description (option set)
 
 ## Health Areas
