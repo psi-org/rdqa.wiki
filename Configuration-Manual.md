@@ -1,5 +1,7 @@
 # Metadata management
 
+Overall description (option set)
+
 ## Health Areas
 * Updating an existing Health Area
 * Adding a new Health Area
@@ -15,22 +17,12 @@
 * Adding a new Project
 * Removing a Project
 
-## Indicator
+## RDQA Indicators
 * Updating an existing Indicator
 * Adding a new Indicator
 * Removing a Indicator
-
-## Program rules
-* Hide/Show option Groups
+* Hide/Show Indicators according to health area
 * Hide/Show Other
 
-## Program Indicators
-* Adding program indicators
 
-## Dashboards
-* Adding a new report
-* Changing periods
-* Changing org units
-
-## Data capture users
 
