@@ -174,6 +174,12 @@ After completing the form, the yellow box with the name and the status of the st
 
 ## Indicators section
 
+The Indicators section show different boxes with the name of the indicator and its value. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed. 
+
+`Image`
+
+
+
 
 
 # Data Capture
