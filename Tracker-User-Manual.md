@@ -141,29 +141,21 @@ After completing the form, the yellow box with the name and the status of the st
 
 ## How to complete the Action Plan stage
 
-When the M&E System Assessment form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
+When the Data Verification form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
 `Image`
 
-A pop-up window will be displayed to select the second stage, it is needed to specify the report date.
+A pop-up window will be displayed to select the third stage, it is needed to specify the report date.
 
 `Image`
 
-The previous step will create a yellow box with the name of the current stage (Data Verification) and a light gray box with the previous stage (M&E System Assessment), both with the respective status. Under this, eight sections will be displayed to respond acording to each case; the eight sections are:
-* Indicator
-* Availability and Completeness
-* DATA ENTRY - Accuracy - Period 1
-* DATA ENTRY - Accuracy - Period 2
-* DATA ENTRY - Accuracy - Period 3
-* CALCULATIONS - Accuracy
-* Timeliness
-* Integrity, Confidentiality and Precision
+The previous step will create a yellow box with the name of the current stage (Action Plan) and a light gray box with the previous stages (M&E System Assessment and Data Verification), all with the respective status. Under this, a single sections will be displayed to respond acording to each case:
 
-The "DATA ENTRY - Accuracy - Period 2" and "DATA ENTRY - Accuracy - Period 3" sections only will be displayed if the previous section is completed. Some possible answers range from a choice list to numbers or specific dates.
+Some possible answers range from a choice list to numbers or specific dates.
 
 `GIF`
 
-At the end of the form are still located the three buttons with “Complete”, “Delete” and “Print form” actions, as they were in the previous stage. The operation of the buttons is the same described above.
+At the end of the form are still located the three buttons with “Complete”, “Delete” and “Print form” actions, as they were in the previous stages. The operation of the buttons is the same described above.
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
