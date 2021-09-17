@@ -218,7 +218,7 @@ For all the actions below follow the next steps to open the correct option set.
 [Back to top](#content)
 ## RDQA Indicators - Form Logic
 
-For all the actions below follow the next steps to open the correct program rules
+For all the actions below follow the next steps to open the correct program rules.
 
 1. Open Maintenance app.
 <span style="clear: both;width: 100%;box-sizing: border-box;">
