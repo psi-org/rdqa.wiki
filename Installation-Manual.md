@@ -74,8 +74,6 @@ The three packages are located in the Metadata folder in this repository. Click 
 ### User
 The minimun roles for a user to import the metadata packages are summarized in the tables below:
 
-> I happen to believe that this can be summarized in two tables, considering that Analytics is optional. One for both the Server Attributes and Program, and the last table for Analytics. For instance, functions within Server Attributes and Program are almost the same, and I doubt someone would create a user per table. 
-
 > Missing Dashboard app access, otherwise, the user will never be able to open the initial page and instead, will indicate that he is forbidden to see. I have not added it yet, because I am not entirely sure which section you will use to add it
 
 > This was also missing the Indicator Type, Indicator and Indicator Group within the RDQA Analytics json section. I will be adding them there. 
@@ -84,19 +82,19 @@ The minimun roles for a user to import the metadata packages are summarized in t
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Private**</u> <br> Attribute|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|NA|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Attribute|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Dashboard App|NA|Export metadata <br> Import metadata|NA|
 
 2. For RDQA Program json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Private**</u> <br> Category <br> Category option <br> Data Element <br> Data Element Groups <br> Option Group <br> Legend Set <br> Option Set <br> Program <br> Tracked Entity Attribute <br><br> <u>**Add/Update Public**</u><br> Program Rule <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app|Manage Program Rule|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Category <br> Category option <br> Data Element <br> Data Element Groups <br> Option Group <br> Legend Set <br> Option Set <br> Program <br> Tracked Entity Attribute <br><br> <u>**Add/Update Public**</u><br> Program Rule <br> Program Stage|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Dashboard App|Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 3. For RDQA Analytics json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
 |--------|----|-------|-------------|------|
-|<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator <br> Category Combo <br><br> <u>**Add/Update Public**</u><br> Indicator <br> Indicator Group <br> Indicator Type<br>|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app |Manage Program Rule|Export metadata <br> Import metadata|NA|
+|<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator <br> Category Combo <br><br> <u>**Add/Update Public**</u><br> Indicator <br> Indicator Group <br> Indicator Type<br>|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app <br> Dashboard App|Manage Program Rule|Export metadata <br> Import metadata|NA|
 
 [Back to top](#content)
 
@@ -121,7 +119,7 @@ The minimun roles for a user to import the metadata packages are summarized in t
 
 ## Importing packages
 
-> When it comes to importing/exporting metadata into the 2.34 server, the screen looks slightly different from what you guys are showing in the following screenshot. You may consider either, adding a quick screenshot OR simply indicating that from server to server, you may see a different screen but steps are essentially the same 
+> The following screenshots are from servers 2.35 and above
 
 The same process applies to the three json files but it is important to upload the files in the following order:
 1. RDQA Server Attributes
@@ -184,8 +182,6 @@ Now that you have imported the files, it is necessary to add organisation units 
 </span>
 
 [Back to top](#content)
-
-> You should include an additional screenshot on how the selected Organisation should look like when "selected" 
 
 ## Sharings
 
@@ -294,11 +290,12 @@ The PSI Android app has the `Feedback` module which is a summary of all the scor
 [Back to top](#content)
 
 # What's next?
-
 Learn more on how to use the three apps to capture data using the following guides:
 
 * [Tracker User Manual](https://github.com/psi-mis/rdqa/wiki/Tracker-User-Manual)
 * [Android User Manual](https://github.com/psi-mis/rdqa/wiki/Android-User-Manual)
 * [PSI Android unique features](https://github.com/psi-mis/rdqa/wiki/PSI-Android-unique-features)
+
+You can also configure (edit and create) your metadata using the [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management) guide
 
 [Back to top](#content)
