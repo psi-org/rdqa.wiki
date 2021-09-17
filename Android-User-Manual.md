@@ -23,14 +23,14 @@ When the app has loaded and the user is logged in, the landing page will display
 
 The menu icon is located in the upper left corner, when it is clicked shows the following information:
 
-* **Username** - the name of the user currently logged in will be displayed below the DHIS2 logo
-* **Home** – will bring you back to the landing page (screenshot above)
-* **Import QR data** – this feature is used to import data into the database from QR codes (currently not to be used)
-* **Settings** – see section 2.2.1
-* **Set pin** – see section 2.2.2
-* **Log Out** – the app will log out the user currently logged in and the screen will go back to log in page in section 1.3 above
-* **Report Jira issue** – a feature that will help you report any issues on Jira which is more like a help desk platform for app issues
-* **About** – see section 2.2.3
+* **Username:** the name of the user currently logged in will be displayed below the DHIS2 logo.
+* **Home:** will bring the user back to the landing page.
+* **Import QR data:** this feature allows to import data into the database from QR codes.
+* **Settings:** 
+* **Set pin:** 
+* **Log Out:** the app will log out the user currently logged in and the screen will go back to log in page in section 1.3 above
+* **Report Jira issue:** a feature that will help you report any issues on Jira which is more like a help desk platform for app issues
+* **About:** see section 2.2.3
 
 
 
