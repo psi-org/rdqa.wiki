@@ -60,20 +60,29 @@ The last button let customize the working list; the user can add, modify, and el
 
 To display the Search for assessment section, first it is needed to select the search button mentioned in the last section.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Search%20past%20entries.png"/>
+</span>
 
 In this section can be possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown below.
 
 A pop-up windows will show all the past entries resulted from the selected filters.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Search%20results.png"/>
+</span>
 
 
 ## How to make a new Registration
 
 To display the Enrollment and Profile sections, first it is needed to select the register button mentioned in a previous section.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20register.png"/>
+</span>
 
 After completing all the fields, four buttons are shown to end the registration steps: save and continue with the next stages, save and add a new entry, print the current form and cancel the registration steps.
 
@@ -82,11 +91,17 @@ After completing all the fields, four buttons are shown to end the registration 
 
 When an entry has been enrolled, select the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20Stage%201.png"/>
+</span>
 
 A pop-up window will be displayed to select the first stage, it is needed to specify the report date.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20M%26E%20System%20Assessment%20stage.png"/>
+</span>
 
 The last step will create a yellow box with the name of the stage (M&E System Assessment) and the status of it. Under this, two sections with twelve and five questions respectively will be displayed and all of them have four possible answers:
 * Yes – completely
@@ -94,29 +109,44 @@ The last step will create a yellow box with the name of the stage (M&E System As
 * No – not at all
 * N/A – not applicable
 
-`GIF`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/M%26E%20System%20Assessment%20form.gif"/>
+</span>
 
 At the end of the form are located three buttons with different call to action: “Complete” will allow saving the current stage, “Delete” will eliminate the responses given in the form, and “Print form” will connect to the default printer to get the form in a physical copy.
 
 Under the buttons is a space for leaving notes about the current stage. It is possible to leave several notes if necessary.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Bottom%20buttons%20for%20stages.png"/>
+</span>
 
 When selecting the “Complete” button a pop-up window will be displayed asking a verification to complete the stage. There are three possible options: “Complete” will allow saving the current stage and return to the form window, “Complete and exit” will allow saving the current stage and return to the list of past entries view in the Tracker Capture app, and “Cancel” will return to the form window.
 
 After selecting any of the complete buttons, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Complete%20M%26E%20System%20Assessment%20stage.png"/>
+</span>
 
 ## How to complete the Data Verification stage
 
 When the M&E System Assessment form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20Stage%202.png"/>
+</span>
 
 A pop-up window will be displayed to select the second stage, it is needed to specify the report date.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20Data%20Verification%20stage.png"/>
+</span>
 
 The previous step will create a yellow box with the name of the current stage (Data Verification) and a light gray box with the previous stage (M&E System Assessment), both with the respective status. Under this, six sections will be displayed to respond acording to each case; the six sections are:
 * Indicator
@@ -130,7 +160,10 @@ The previous step will create a yellow box with the name of the current stage (D
 
 The "DATA ENTRY - Accuracy - Period 2" and "DATA ENTRY - Accuracy - Period 3" sections only will be displayed if the previous section is completed. Some possible answers range from a choice list to numbers or specific dates.
 
-`GIF`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Data%20Verification%20form.gif"/>
+</span>
 
 At the end of the form are still located the three buttons with “Complete”, “Delete” and “Print form” actions, as they were in the previous stage. The operation of the buttons is the same described above.
 
@@ -141,17 +174,26 @@ After completing the form, the yellow box with the name and the status of the st
 
 When the Data Verification form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20Stage%203.png"/>
+</span>
 
 A pop-up window will be displayed to select the third stage, it is needed to specify the report date.
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20Action%20Plan%20stage.png"/>
+</span>
 
 The previous step will create a yellow box with the name of the current stage (Action Plan) and a light gray box with the previous stages (M&E System Assessment and Data Verification), all with the respective status. Under this, a single sections will be displayed to respond acording to each case:
 
 Some possible answers range from a choice list to numbers or specific dates.
 
-`GIF`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Action%20Plan%20form.gif"/>
+</span>
 
 At the end of the form are still located the three buttons with “Complete”, “Delete” and “Print form” actions, as they were in the previous stages. The operation of the buttons is the same described above.
 
@@ -174,7 +216,10 @@ After completing the form, the yellow box with the name and the status of the st
 
 The Indicators section show different boxes with the name of the indicator and its value. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed. 
 
-`Image`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Indicators%20Section.png"/>
+</span>
 
 
 
