@@ -28,9 +28,9 @@ The menu icon is located in the upper left corner, when it is clicked shows the 
 * **Import QR data:** this feature allows to import data into the database from QR codes.
 * **Settings:** 
 * **Set pin:** 
-* **Log Out:** the app will log out the user currently logged in and the screen will go back to log in page in section 1.3 above
-* **Report Jira issue:** a feature that will help you report any issues on Jira which is more like a help desk platform for app issues
-* **About:** see section 2.2.3
+* **Log Out:** close the sesion to the current user.
+* **Report Jira issue:** feature to report any issues on Jira.
+* **About:** versions, privacy policy, developer information, among other characteristics of the app.
 
 
 
