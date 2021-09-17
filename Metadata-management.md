@@ -6,10 +6,22 @@ This guide will help you to edit, create or remove health areas, donors, project
 For all the actions below follow the next steps to open the correct option set
 
 1. Open Maintenance app
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
 
 2. Open `Option set` menu (in `Other` section)
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Option%20set%20menu.png"/>
+</span>
 
 3. Search for `RDQA - Health Areas`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Health%20Area.png"/>
+</span>
 
 ### Action: Update an existing Health Area
 
@@ -17,9 +29,20 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Change the `Name`, `Color` or `Icon` parameter according to your necessity
 
+3. Save changes
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Update%20Health%20Area.png"/>
+</span>
+
 ### Action: Add a new Health Area
 
 1. In the `Options` section click on `ADD OPTION` button
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Add%20option.png"/>
+</span>
 
 2. Add the name of the health area
 
@@ -28,20 +51,37 @@ For all the actions below follow the next steps to open the correct option set
 4. OPTIONAL - Select a color and Icon
 
 5. Save new option
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Save%20new%20option.png"/>
+</span>
 
 > For each health area it is necessary to create an `option group` which will contain all the indicators related to the health area created.
 
 1. Open `Option group` object
 
-2. Click on the  "+" button 
+2. Click on the  "+" button
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Option%20group.png"/>
+</span> 
 
 3. Add a name and short name
 
 4. Select `RDQA - Indicators` in the option set parameter
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Add%20group.png"/>
+</span> 
+
 5. Select all the new indicators that are related to the health area
 
 6. Save the option group
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Add%20options%20to%20group.png"/>
+</span> 
 
 ### Action: Remove a Health Area
 
@@ -49,13 +89,26 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Select `Delete` option
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Delete.png"/>
+</span> 
+
 ## RDQA Indicators
 
 For all the actions below follow the next steps to open the correct option set
 
 1. Open Maintenance app
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
 
 2. Open `Option set` menu (in `Other` section)
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Option%20set%20menu.png"/>
+</span>
 
 3. Search for `RDQA - Indicators`
 
@@ -101,6 +154,11 @@ For all the actions below follow the next steps to open the correct program rule
 
 1. Open Maintenance app
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
+
 2. Select `Program` Menu and open `Program rule` section
 
 3. Filter the rules by `RDQA Program`
@@ -142,8 +200,16 @@ For all the actions below follow the next steps to open the correct program rule
 For all the actions below follow the next steps to open the correct option set
 
 1. Open Maintenance app
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
 
 2. Open `Option set` menu (in `Other` section)
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Option%20set%20menu.png"/>
+</span>
 
 3. Search for `RDQA - Donor List`
 
@@ -176,8 +242,16 @@ For all the actions below follow the next steps to open the correct option set
 For all the actions below follow the next steps to open the correct option set
 
 1. Open Maintenance app
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
 
 2. Open `Option set` menu (in `Other` section)
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Option%20set%20menu.png"/>
+</span>
 
 3. Search for `RDQA - Project List`
 
@@ -208,6 +282,10 @@ For all the actions below follow the next steps to open the correct option set
 ## Remove Donor AND/OR Project fields from the form
 
 1. Open maintenance App
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
+</span>
 
 2. Open RDQA - Program
 
