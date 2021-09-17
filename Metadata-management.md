@@ -49,6 +49,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Health%20Area.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Update an existing Health Area
 
 1. In the `Options` section select the health area you want to update
@@ -62,6 +63,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Update%20Health%20Area.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Add a new Health Area
 
 1. In the `Options` section click on `ADD OPTION` button
@@ -110,6 +112,8 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Add%20options%20to%20group.png"/>
 </span> 
 
+[Back to top](#content)
+
 ### Action: Remove a Health Area
 
 1. Click on the 3 dot menu in the health area you want to remove
@@ -121,6 +125,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Delete.png"/>
 </span> 
 
+[Back to top](#content)
 ## RDQA Indicators
 
 For all the actions below follow the next steps to open the correct option set
@@ -143,6 +148,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Update an existing Indicator
 
 1. In the `Options` section select the indicator you want to update
@@ -154,6 +160,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Update.png"/>
 </span>
 
+[Back to top](#content)
 
 ### Action: Add a new Indicator
 
@@ -195,6 +202,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Add%20options%20to%20group.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Remove an Indicator
 
 1. Open Maintenance app
@@ -207,6 +215,7 @@ For all the actions below follow the next steps to open the correct option set
 
 > These steps don't remove the indicator from the option set but will remove it from the form. This will prevent the user from selecting the wrong indicator.
 
+[Back to top](#content)
 ## RDQA Indicators - Form Logic
 
 For all the actions below follow the next steps to open the correct program rules
@@ -229,16 +238,19 @@ For all the actions below follow the next steps to open the correct program rule
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Filter%20rules.png"/>
 </span>
 
+[Back to top](#content)
 ### Hide/Show Indicators according to health area
 
 > These rules manage the logic of hiding and showing the list of RDQA indicators in the data verification stage according to the health area selected in the registration form.
 
+[Back to top](#content)
 #### To update rules names:
 
 1. Select any rule from PR34 to PR41
 
 2. Change the name of the rule
 
+[Back to top](#content)
 #### To create a new rule:
 
 > Follow these steps if you added a new health area to the option set.
@@ -269,6 +281,7 @@ For all the actions below follow the next steps to open the correct program rule
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20change%20action.png"/>
 </span>
 
+[Back to top](#content)
 ## Donors
 
 For all the actions below follow the next steps to open the correct option set
@@ -291,6 +304,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Update an existing Donor
 
 1. In the `Options` section select the donor you want to update
@@ -302,6 +316,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20update.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Add a new Donor
 
 1. In the `Options` section click on `ADD OPTION` button
@@ -319,6 +334,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20Add%20new.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Remove a Donor
 
 1. Click on the 3 dot menu in the donor you want to remove
@@ -330,6 +346,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20Delete.png"/>
 </span>
 
+[Back to top](#content)
 ## Projects
 
 For all the actions below follow the next steps to open the correct option set
@@ -352,6 +369,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Update an existing Project
 
 1. In the `Options` section select the project you want to update
@@ -362,6 +380,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20update.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Add a new Project
 
 1. In the `Options` section click on `ADD OPTION` button
@@ -379,6 +398,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20Add%20new.png"/>
 </span>
 
+[Back to top](#content)
 ### Action: Remove a Project
 
 1. Click on the 3 dot menu in the project you want to remove
@@ -390,6 +410,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20Delete.png"/>
 </span>
 
+[Back to top](#content)
 ## Remove Donor AND/OR Project fields from the form
 
 1. Open maintenance App
@@ -422,3 +443,4 @@ AND/OR
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Remove%20fields%20-%20clear%20field.png"/>
 </span>
 
+[Back to top](#content)
