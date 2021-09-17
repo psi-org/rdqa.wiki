@@ -23,7 +23,7 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Add the name of the health area
 
-3. Add the code. We recommend to use lowercase letters or lowercaseletters and numbers.
+3. Add the code. We recommend to use letters or letters and numbers.
 
 4. OPTIONAL - Select a color and Icon
 
@@ -71,13 +71,13 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Add the name of the health area
 
-3. Add the code. We recommend to use lowercase letters or lowercaseletters and numbers.
+3. Add the code. We recommend to use letters or letters and numbers.
 
 4. OPTIONAL - Select a color and Icon
 
 5. Save new option
 
-6. Exit the option set and open `Option grpup` object
+6. Exit the option set and open `Option group` object
 
 7. Select the health area group that the indicator belongs to
 
@@ -159,7 +159,7 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Add the name of the donor
 
-3. Add the code. We recommend to use lowercase letters or lowercaseletters and numbers.
+3. Add the code. We recommend to use letters or letters and numbers.
 
 4. OPTIONAL - Select a color and Icon
 
@@ -193,7 +193,7 @@ For all the actions below follow the next steps to open the correct option set
 
 2. Add the name of the project
 
-3. Add the code. We recommend to use lowercase letters or lowercaseletters and numbers.
+3. Add the code. We recommend to use letters or letters and numbers.
 
 4. OPTIONAL - Select a color and Icon
 
