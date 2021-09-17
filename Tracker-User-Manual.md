@@ -26,14 +26,14 @@ In order to show the past entries in the program, type in the green magnifying g
 
 ## Header Section, Options and Filters
 
-1. Here can be found the box to filter the different programs associated to the previous organization unit selected. It can be typed the name for selecting a specific program.
+Here can be found the box to filter the different programs associated to the previous organization unit selected. It can be typed the name for selecting a specific program.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Programs%20Filter.png"/>
 </span>
 
-2. Next to the program filter are located 3 buttons to change the view of the main box of the page.
+Next to the program filter are located 3 buttons to change the view of the main box of the page.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -44,7 +44,7 @@ In order to show the past entries in the program, type in the green magnifying g
 * The `Search` button allows you to search for a specific past entry.
 * The `Register` button is for capturing data of a new entry.
 
-3. The “lists” button is activated by default and displays additional filters:
+The “lists” button is activated by default and displays additional filters:
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
