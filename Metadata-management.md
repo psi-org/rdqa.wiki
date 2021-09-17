@@ -29,21 +29,21 @@ This guide will help you to edit, create or remove health areas, donors, project
 > The following images are from servers 2.35 and above
 
 ## Health Areas
-For all the actions below follow the next steps to open the correct option set
+For all the actions below follow the next steps to open the correct option set.
 
-1. Open Maintenance app
+1. Open Maintenance app.
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
 </span>
 
-2. Open `Option set` menu (in `Other` section)
+2. Open `Option set` menu (in `Other` section).
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Option%20set%20menu.png"/>
 </span>
 
-3. Search for `RDQA - Health Areas`
+3. Search for `RDQA - Health Areas`.
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Health%20Area.png"/>
