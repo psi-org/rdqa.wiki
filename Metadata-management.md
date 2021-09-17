@@ -22,6 +22,8 @@
 * [Remove Donor AND/OR Project fields from the form](#remove-donor-andor-project-fields-from-the-form)
 
 
+# Metadata Management
+
 This guide will help you to edit, create or remove health areas, donors, projects and indicators. All of these are configured as `option sets` objects and it is necessary to have a user with access to edit, update and delete this type of object.
 
 > The following images are from servers 2.35 and above
