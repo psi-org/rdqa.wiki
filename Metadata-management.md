@@ -119,6 +119,7 @@ For all the actions below follow the next steps to open the correct option set
 3. Open Data Verification Stage
 
 4. In the `Create data entry form` section remove the fields by clicking the "X".
+
 Remove: 
 * RDQA - Donor List AND RDQA - Donor List - Other
 AND/OR 
