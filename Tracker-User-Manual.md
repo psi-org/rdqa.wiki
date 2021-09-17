@@ -1,5 +1,4 @@
 # Using DHIS2 Tracker web
-## Login
 
 ## How to access RDQA Program
 Select the Tracker Capture app from the button at the top right or type Tracker Capture in the search box.
@@ -65,8 +64,6 @@ To display the Search for assessment section, first it is needed to select the s
 
 In this section can be possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown below.
 
-`Image`
-
 A pop-up windows will show all the past entries resulted from the selected filters.
 
 `Image`
@@ -109,6 +106,7 @@ When selecting the “Complete” button a pop-up window will be displayed askin
 
 After selecting any of the complete buttons, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
+`Image`
 
 ## How to complete the Data Verification stage
 
