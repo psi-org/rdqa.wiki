@@ -112,12 +112,22 @@ For all the actions below follow the next steps to open the correct option set
 </span>
 
 3. Search for `RDQA - Indicators`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator.png"/>
+</span>
 
 ### Action: Update an existing Indicator
 
 1. In the `Options` section select the indicator you want to update
 
 2. Change the `Name`, `Color` or `Icon` parameter according to your necessity
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Update.png"/>
+</span>
+
 
 ### Action: Add a new Indicator
 
@@ -131,11 +141,33 @@ For all the actions below follow the next steps to open the correct option set
 
 5. Save new option
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Add%20new.png"/>
+</span>
+
+> We recommend to create an "other" indicator if there is a new health area. This will prevent blocking of the data entry in case the user can't find the indicator to assess.
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Add%20new%20-%20other.png"/>
+</span>
+
 6. Exit the option set and open `Option group` object
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Option%20Group.png"/>
+</span>
+
 
 7. Select the health area group that the indicator belongs to
 
 8. Add the new indicator to the list and save changes.
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Add%20options%20to%20group.png"/>
+</span>
 
 ### Action: Remove an Indicator
 
@@ -154,15 +186,22 @@ For all the actions below follow the next steps to open the correct option set
 For all the actions below follow the next steps to open the correct program rules
 
 1. Open Maintenance app
-
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Maintenance%20App.png"/>
 </span>
 
 2. Select `Program` Menu and open `Program rule` section
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20program%20rule.png"/>
+</span>
 
 3. Filter the rules by `RDQA Program`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20Filter%20rules.png"/>
+</span>
 
 ### Hide/Show Indicators according to health area
 
@@ -179,22 +218,30 @@ For all the actions below follow the next steps to open the correct program rule
 > Follow these steps if you added a new health area to the option set.
 
 1. Click on the 3 dot menu of any rule from PR34 to PR 41 and select `clone`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20clone%20rule.png"/>
+</span>
 
 2. Change the name of the rule
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20change%20name.png"/>
+</span>
 
 3. In the rule expression change the code in single quote to the one from the new health area (see the code in the option)
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20change%20expression.png"/>
+</span>
 
 4. In the rule action, click on the current `show option group action` and change the group to the new one (which is the one according to the health area)
 
 5. Click on commit and then save the program rule
-
-### Hide/Show Other
-
-> This kind of rule is necessary only if you have created a new health area. Once a health area is created, you'll need to create the indicators that apply to that new health area. Always include an "other" indicator to prevent blocking the data entry.
-
-1. Click on the 3 dot menu of any rule from PR34 to PR 41 and select `clone`
-
-2. Change the name of the rule
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Indicator%20-%20change%20action.png"/>
+</span>
 
 ## Donors
 
@@ -213,12 +260,21 @@ For all the actions below follow the next steps to open the correct option set
 </span>
 
 3. Search for `RDQA - Donor List`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor.png"/>
+</span>
 
 ### Action: Update an existing Donor
 
 1. In the `Options` section select the donor you want to update
 
 2. Change the `Name`, `Color` or `Icon` parameter according to your necessity
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20update.png"/>
+</span>
 
 ### Action: Add a new Donor
 
@@ -232,11 +288,21 @@ For all the actions below follow the next steps to open the correct option set
 
 5. Save new option
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20Add%20new.png"/>
+</span>
+
 ### Action: Remove a Donor
 
 1. Click on the 3 dot menu in the donor you want to remove
 
 2. Select `Delete` option
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Donor%20-%20Delete.png"/>
+</span>
 
 ## Projects
 
@@ -255,12 +321,20 @@ For all the actions below follow the next steps to open the correct option set
 </span>
 
 3. Search for `RDQA - Project List`
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project.png"/>
+</span>
 
 ### Action: Update an existing Project
 
 1. In the `Options` section select the project you want to update
 
 2. Change the `Name`, `Color` or `Icon` parameter according to your necessity
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20update.png"/>
+</span>
 
 ### Action: Add a new Project
 
@@ -274,11 +348,21 @@ For all the actions below follow the next steps to open the correct option set
 
 5. Save new option
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20Add%20new.png"/>
+</span>
+
 ### Action: Remove a Project
 
 1. Click on the 3 dot menu in the project you want to remove
 
 2. Select `Delete` option
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Project%20-%20Delete.png"/>
+</span>
 
 ## Remove Donor AND/OR Project fields from the form
 
@@ -289,8 +373,16 @@ For all the actions below follow the next steps to open the correct option set
 </span>
 
 2. Open RDQA - Program
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Remove%20fields%20-%20Program.png"/>
+</span>
 
 3. Open Data Verification Stage
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Remove%20fields%20-%20create%20data%20entry%20form.png"/>
+</span>
 
 4. In the `Create data entry form` section remove the fields by clicking the "X".
 
@@ -299,5 +391,8 @@ Remove:
 AND/OR 
 * RDQA - Project AND RDQA - Project - Other
 
-
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Remove%20fields%20-%20clear%20field.png"/>
+</span>
 
