@@ -38,9 +38,9 @@ The menu icon is located in the upper left corner, when it is clicked shows the 
 
 The filter icon is located in the upper right corner, when it is clicked shows the following filters:
 
-* **DATE:** 
-* **ORG. UNIT:**
-* **SYNC:**
+* DATE 
+* ORG. UNIT
+* SYNC
 
 After selecting any filter, programs with data captured within those specific conditions will appear in the home screen.
 
