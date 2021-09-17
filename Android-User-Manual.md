@@ -46,7 +46,7 @@ After selecting any filter, programs with data captured within those specific co
 
 ## How to make a search (previous assessment)
 
-
+On the home screen appears the RDQA program tab with the total assessment already performed. Taping in the tab will display the list of the previous entries. 
 
 
 
