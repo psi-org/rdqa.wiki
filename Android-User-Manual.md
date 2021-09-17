@@ -21,28 +21,60 @@ When the app has loaded and the user is logged in, the landing page will display
 
 ## Menu & Filters
 
+`Image`
+
 The menu icon is located in the upper left corner, when it is clicked shows the following information:
 
 * **Username:** the name of the user currently logged in will be displayed below the DHIS2 logo.
 * **Home:** will bring the user back to the landing page.
 * **Import QR data:** this feature allows to import data into the database from QR codes.
-* **Settings:** 
-* **Set pin:** 
+* **Settings:** will display a new window where is possible to: sync data, sync configuration, sync parameters, see reserved values, open sync error log, delete local data, reset app data & configuration, and see SMS settings.
+* **Set pin:** create a PIN of four digits to lock the app when the user exit the app.
 * **Log Out:** close the sesion to the current user.
 * **Report Jira issue:** feature to report any issues on Jira.
 * **About:** versions, privacy policy, developer information, among other characteristics of the app.
 
+`Image`
+
+The filter icon is located in the upper right corner, when it is clicked shows the following filters:
+
+* **DATE:** 
+* **ORG. UNIT:**
+* **SYNC:**
+
+After selecting any filter, programs with data captured within those specific conditions will appear in the home screen.
+
+## How to make a search (previous assessment)
 
 
-* How to make a search (previous assessment)
-* How to create a new Assessment (Enrollment)
-* How to create the M&E Assessment
-  -
-* How to create a Data Verification form
-  -
-* How to create an Action plan form
-  -
-* How to complete a form
+
+
+
+## How to create a new Assessment (Enrollment)
+
+
+
+
+## How to create the M&E Assessment
+
+
+
+
+
+## How to create a Data Verification form
+
+
+
+
+
+## How to create an Action plan form
+
+
+
+
+
+
+## How to complete a form
 * How to edit the Assessment properties
 * Indicators section
 
