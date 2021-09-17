@@ -56,6 +56,7 @@ For all the actions below follow the next steps to open the correct option set
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/HA%20-%20Save%20new%20option.png"/>
 </span>
 
+
 > For each health area it is necessary to create an `option group` which will contain all the indicators related to the health area created.
 
 1. Open `Option group` object
