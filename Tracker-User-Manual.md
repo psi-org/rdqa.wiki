@@ -204,19 +204,6 @@ At the end of the form are still located the three buttons with “Complete”, 
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
-
-
-
-
-
-## How to complete a form
-
-
-
-## How to edit the Assessment properties
-
-
-
 ## Indicators section
 
 The Indicators section show different boxes with the name of the indicator and its value. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed. 
@@ -226,26 +213,5 @@ The Indicators section show different boxes with the name of the indicator and i
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Indicators%20Section.png"/>
 </span>
 
-
-
-
-
-# Data Capture
-
-## Module 1 - M&E system assessment
-* Type of fields (text fields with an option set)
-* Option set (options, codes are used as the score and possibilty of customizing the scores)
-* Legends
-> End user manual (PSI)
-
-## Module 2 –Data Verification (by indicator)
-* Indicators (The list displays the values according to the health area selected in the enrollment form)
-* legends
-> End user manual (PSI)
-
-## Module 3 – Action Plan
-* fields can be removed or change according to the user's needs.
-> End user manual (PSI)
-
-
+## How to complete the enrollment
 
