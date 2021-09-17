@@ -1,3 +1,27 @@
+# Content
+* [Health Areas](#health-areas)
+  - [Action: Update an existing Health Area](#action-update-an-existing-health-area)
+  - [Action: Add a new Health Area](#action-add-a-new-health-area)
+  - [Action: Remove a Health Area](#action-remove-a-health-area)
+* [RDQA Indicators](#rdqa-indicators)
+  - [Action: Update an existing Indicator](#action-update-an-existing-indicator)
+  - [Action: Add a new Indicator](#action-add-a-new-indicator)
+  - [Action: Remove an Indicator](#action-remove-an-indicator)
+* [RDQA Indicators - Form Logic](#rdqa-indicators---form-logic)
+    - [Hide/Show Indicators according to health area](#hideshow-indicators-according-to-health-area)
+      - [Update rules names](#to-update-rule-names)
+      - [Create new rule](#to-create-a-new-rule)
+* [Donors](#donors)
+   - [Action: Update an existing Donor](#action-update-an-existing-donor) 
+   - [Action: Add a new Donor](#action-add-a-new-donor) 
+   - [Action: Remove a Donor](#action-remove-a-donor) 
+* [Projects](#projects)
+   - [Action: Update an existing Project](#action-update-an-existing-project) 
+   - [Action: Add a new Project](#action-add-a-new-project) 
+   - [Action: Remove a Project](#action-remove-a-project) 
+* [Remove Donor AND/OR Project fields from the form](#remove-donor-andor-project-fields-from-the-form)
+
+
 This guide will help you to edit, create or remove health areas, donors, projects and indicators. All of these are configured as `option sets` objects and it is necessary to have a user with access to edit, update and delete this type of object.
 
 > The following images are from servers 2.35 and above
@@ -207,7 +231,7 @@ For all the actions below follow the next steps to open the correct program rule
 
 > These rules manage the logic of hiding and showing the list of RDQA indicators in the data verification stage according to the health area selected in the registration form.
 
-#### To update rule names:
+#### To update rules names:
 
 1. Select any rule from PR34 to PR41
 
