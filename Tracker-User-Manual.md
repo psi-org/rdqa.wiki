@@ -38,36 +38,35 @@ In order to show the past entries in the program, type in the green magnifying g
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Option%20Buttons.png"/>
 </span>
 
-The first button shows the past entries listed for the current organization unit selected. 
-The second button let search for a specific past entry.
-The third button is for capturing the data of a new entry.
+* The `Lists` button shows the past entries listed for the current organization unit selected. 
+* The `Search` button allows you to search for a specific past entry.
+* The `Register` button is for capturing data of a new entry.
 
-3. The “lists” button is activated by default and let show additional filters:
+3. The “lists” button is activated by default and displays additional filters:
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Filters.png"/>
 </span>
 
-The first button shows any previous enrollment status
-The second button shows only the entries with active enrollment
-The third button shows only the entries with completed enrollment
-The second button shows only the entries with cancelled enrollment
-The last button let customize the working list; the user can add, modify, and eliminate different fields to segment the past entries.
-
+* The first button shows any previous enrollment status
+* The second button shows only the entries with active enrollment
+* The third button shows only the entries with completed enrollment
+* The fourth button shows only the entries with cancelled enrollment
+* The last button let customize the working list; the user can add, modify, and eliminate different fields to filter the past entries.
 
 ## How to make a search (previous assessment)
 
-To display the Search for assessment section, first it is needed to select the search button mentioned in the last section.
+To make a search, select the `search` button mentioned in the previous section.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Search%20past%20entries.png"/>
 </span>
 
-In this section can be possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown below.
+It is possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown in the image below.
 
-A pop-up windows will show all the past entries resulted from the selected filters.
+A pop-up window will display all the past entries resulted from the selected filters.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -77,19 +76,25 @@ A pop-up windows will show all the past entries resulted from the selected filte
 
 ## How to make a new Registration
 
-To display the Enrollment and Profile sections, first it is needed to select the register button mentioned in a previous section.
+To display the Enrollment and Profile sections, first it is needed to select the `Register` button.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/New%20register.png"/>
 </span>
 
-After completing all the fields, four buttons are shown to end the registration steps: save and continue with the next stages, save and add a new entry, print the current form and cancel the registration steps.
+After completing all the fields, four buttons are shown to end the registration steps: 
+1. Save and continue: completes the registration and opens the registered TEI's dashboard
+2. Save and add a new: completes the registration but stays on the same page. Use this option when you want to register and enroll one TEI after another without enter data.
+3. Print form
+4. Cancel: This action will delete the current registration.
+
+> NOTE: All mandatory attributes have to be filled in to be able to save. 
 
 
-## How to complete the M&E Assessment stage
+## M&E Assessment stage
 
-When an entry has been enrolled, select the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
+In the Assessment dashboard, select the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it. Select a report date and click on the `Save` button to finish the creation process.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
