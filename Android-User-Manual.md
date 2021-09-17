@@ -55,19 +55,19 @@ On the home screen appears the RDQA program tab with the total assessment alread
 
 
 
-## How to create the M&E Assessment
+## M&E Assessment
 
 
 
 
 
-## How to create a Data Verification form
+## Data Verification form
 
 
 
 
 
-## How to create an Action plan form
+## Action plan form
 
 
 ## Indicators
