@@ -167,7 +167,17 @@ When the form is finished click on the save icon to complete the Data Verificati
 
 ## Action plan form
 
+After completing the Data Verification stage the app return to the TEI dashboard. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
 
+`Image`
+
+The next page must be fill with the event date and the organization unit respective to create a new Action Plan event.
+
+`Image`
+
+Based on the findings of the data verification, please describe any key issue, its priority level, the action point, the current status, the person responsible and an estimate of the length of time the improvement measure could take.
+
+`Image`
 
 ## Indicators
 
