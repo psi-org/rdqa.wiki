@@ -15,7 +15,7 @@ Note: First time login you must be connected to the internet, the app will downl
 
 ## How to access RDQA Program (Tracker capture app)
 
-When the app has loaded and the user is logged in, the landing page will display the RDQA Program along with another program the user has available.
+When the app has loaded and the user is logged in, the home page will display the RDQA Program along with another program the user has available.
 
 `Image`
 
@@ -46,7 +46,7 @@ After selecting any filter, programs with data captured within those specific co
 
 ## How to make a search (previous assessment)
 
-On the home screen appears the RDQA program tab with the total assessment already performed. Taping in the tab will display the list of the previous entries.
+On the home screen appears the RDQA program tab with the total assessment already performed. Taping on the tab will display the list of the previous entries.
 
 To make a search, click in the magnifying class in the upper right corner and select the health area where the assessment was performed. A list of the past assessment in that health area will be displayed.
 
@@ -54,7 +54,7 @@ To make a search, click in the magnifying class in the upper right corner and se
 
 ## How to create a new Assessment (Enrollment)
 
-After making a search in one health area a cross icon will appears in the lower right corner, clicking in it will show a pop-up window to select the Organization Unit and start a new enrollment. 
+After making a search in one health area a cross icon will appears in the lower right corner, clicking on it will show a pop-up window to select the Organization Unit and start a new enrollment. 
 
 `Image`
 
@@ -68,14 +68,16 @@ After this steps, the user should fill out the others fields needed to complete 
 
 ## M&E Assessment
 
-The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The forma has two sections with twelve and five questions respectively and all of them have four possible answers:
+The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The form has two sections with twelve and five questions respectively and all of them have four possible answers:
 
 * Yes – completely
 * Partly
 * No – not at all
 * N/A – not applicable
 
+Please, read the instructions, fill the form, and do not leave blank questions. For more information about each question, click on the info icon and a full description will show. When the form is finished click on the save icon to complete the M&E System Assessment stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
 
+`Image`
 
 ## Data Verification form
 
