@@ -181,9 +181,16 @@ Based on the findings of the data verification, please describe any key issue, i
 
 ## Indicators
 
+The Indicators section show different boxes with the name of the indicator and its value and sometimes with charts. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed.
 
+`Image`
+
+The visualization options for the charts are line, bar, table and value.
+
+`Image`
 
 ## How to complete the assessment (enrollment)
 
+After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
 
-
+`Image`
