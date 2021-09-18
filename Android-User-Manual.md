@@ -105,30 +105,57 @@ In this section, the user will introduce integer number values for 3 fields aske
 * RDQA - Availability - Docs expected
 * RDQA - Completeness - Records complete
 
-The app automatically will show 2 calculated fields with the values entered above:
+The app automatically will show 2 calculated fields base on the values entered above:
 
 * RDQA - Availability - % of available docs
 * RDQA - Completeness - % of completed docs
 
-There is also a field to specify the number of photography evidence the user want to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
+There is also a field to specify the number of photography evidence the user wants to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
 
 `Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 1
 
+In this section the user is asked to select the dates for starting and ending the reports. Additionally is asked to enter integer number values for 3 fields:
 
+* RDQA - Accuracy - period1Docs
+* RDQA - Accuracy - period1Reports
+* RDQA - Accuracy - period1Platform
+
+To end the section, the user needs to select if there are a second report for data entry.
+
+`Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 2
 
+In case of the user selected _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, the user needs to select if there are a third report for data entry.
+
+`Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 3
 
+In case of the user selected _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
+
+`Image`
 
 ### Section: CALCULATIONS - Accuracy
 
+This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
+
+`Image`
 
 ### Section: Timeliness
 
+In this section, the user will introduce integer number values for 3 fields asked:
+
+* RDQA - Timeliness - ExpectedSummaryReports
+* RDQA - Timeliness - ReceivedSummaryReports
+
+The app automatically will show 1 calculated field base on the values entered above:
+
+* RDQA - Timeliness - ReportsOnTime
+
+`Image`
 
 ### Section: Integrity, Confidentiality and Precision
 
