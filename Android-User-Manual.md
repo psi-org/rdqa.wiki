@@ -92,12 +92,44 @@ The next page must be fill with the event date and the organization unit respect
 This stage has many fields grouped in seven sections, more is specified below:
 
 ### Section: Indicator
+
+In this section the user choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed to type the donor and the project. 
+
+`Image`
+
 ### Section: Availability and Completeness
+
+In this section, the user will introduce integer number values for 3 fields asked:
+
+* RDQA - Availability - Docs available
+* RDQA - Availability - Docs expected
+* RDQA - Completeness - Records complete
+
+The app automatically will show 2 calculated fields with the values entered above:
+
+* RDQA - Availability - % of available docs
+* RDQA - Completeness - % of completed docs
+
+There is also a field to specify the number of photography evidence the user want to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
+
+`Image`
+
 ### Section: DATA ENTRY - Accuracy - Period 1
+
+
+
 ### Section: DATA ENTRY - Accuracy - Period 2
+
+
 ### Section: DATA ENTRY - Accuracy - Period 3
+
+
 ### Section: CALCULATIONS - Accuracy
+
+
 ### Section: Timeliness
+
+
 ### Section: Integrity, Confidentiality and Precision
 
 
