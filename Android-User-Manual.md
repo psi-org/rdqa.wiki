@@ -93,48 +93,48 @@ This stage has many fields grouped in seven sections, more is specified below:
 
 ### Section: Indicator
 
-In this section the user choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed to type the donor and the project. 
+In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed for each one to type the donor and the project. 
 
 `Image`
 
 ### Section: Availability and Completeness
 
-In this section, the user will introduce integer number values for 3 fields asked:
+In this section, integer number values should be typed for the three fields asked:
 
 * RDQA - Availability - Docs available
 * RDQA - Availability - Docs expected
 * RDQA - Completeness - Records complete
 
-The app automatically will show 2 calculated fields base on the values entered above:
+The app automatically will show two calculated fields base on the values entered above:
 
 * RDQA - Availability - % of available docs
 * RDQA - Completeness - % of completed docs
 
-There is also a field to specify the number of photography evidence the user wants to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
+There is also a field to specify the number of photography evidence to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
 
 `Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 1
 
-In this section the user is asked to select the dates for starting and ending the reports. Additionally is asked to enter integer number values for 3 fields:
+Select the dates for starting and ending the reports. Additionally, integer number values should be typed for the three fields asked:
 
 * RDQA - Accuracy - period1Docs
 * RDQA - Accuracy - period1Reports
 * RDQA - Accuracy - period1Platform
 
-To end the section, the user needs to select if there are a second report for data entry.
+To end the section, it is needed to select if there are a second report for data entry.
 
 `Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 2
 
-In case of the user selected _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, the user needs to select if there are a third report for data entry.
+In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
 
 `Image`
 
 ### Section: DATA ENTRY - Accuracy - Period 3
 
-In case of the user selected _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
+In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
 
 `Image`
 
@@ -146,12 +146,12 @@ This section is no needed to be filled because all the fields are calculated fie
 
 ### Section: Timeliness
 
-In this section, the user will introduce integer number values for 3 fields asked:
+In this section, integer number values should be typed for the three fields asked:
 
 * RDQA - Timeliness - ExpectedSummaryReports
 * RDQA - Timeliness - ReceivedSummaryReports
 
-The app automatically will show 1 calculated field base on the values entered above:
+The app automatically will show one calculated field base on the values entered above:
 
 * RDQA - Timeliness - ReportsOnTime
 
@@ -159,15 +159,14 @@ The app automatically will show 1 calculated field base on the values entered ab
 
 ### Section: Integrity, Confidentiality and Precision
 
+For the three fields shown, select from the option lists the appropiate answer.
 
+`Image`
 
-
-
-
-
-
+When the form is finished click on the save icon to complete the Data Verification stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
 
 ## Action plan form
+
 
 
 ## Indicators
