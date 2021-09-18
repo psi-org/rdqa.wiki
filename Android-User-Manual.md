@@ -81,6 +81,29 @@ Please, read the instructions, fill the form, and do not leave blank questions. 
 
 ## Data Verification form
 
+After completing the M&E System Assessment stage the app return to the Track Entity Instance (TEI) dashboard, where is possible to see details about the current entry: enrollment details, the different stages and their respective number of events, and the status of the entry. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
+
+`Image`
+
+The next page must be fill with the event date and the organization unit respective to create a new Data Verification event.
+
+`Image`
+
+This stage has many fields grouped in seven sections, more is specified below:
+
+### Section: Indicator
+### Section: Availability and Completeness
+### Section: DATA ENTRY - Accuracy - Period 1
+### Section: DATA ENTRY - Accuracy - Period 2
+### Section: DATA ENTRY - Accuracy - Period 3
+### Section: CALCULATIONS - Accuracy
+### Section: Timeliness
+### Section: Integrity, Confidentiality and Precision
+
+
+
+
+
 
 
 
