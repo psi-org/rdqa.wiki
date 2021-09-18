@@ -62,18 +62,18 @@ A new pop-up window will be displayed to select the enrollment date.
 
 `Image`
 
-After this steps, the user could fill out the others fields needed to complete the enrollment.
+After this steps, the user should fill out the others fields needed to complete the enrollment. Then clicking the save icon would take the user to the M&E System Assessment stage.
 
 `Image`
 
-
-
-
-
-
 ## M&E Assessment
 
+The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The forma has two sections with twelve and five questions respectively and all of them have four possible answers:
 
+* Yes – completely
+* Partly
+* No – not at all
+* N/A – not applicable
 
 
 
