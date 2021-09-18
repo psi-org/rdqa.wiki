@@ -21,10 +21,11 @@
    - [Action: Remove a Project](#action-remove-a-project) 
 * [Remove Donor AND/OR Project fields from the form](#remove-donor-andor-project-fields-from-the-form)
 
+> I strongly recommend indicating the steps within this guide in the order they appear in DHIS2. They do not see "Option set" when looking for it, they must click "Other" to see it. Thus, I recommend going through every single section to change the sentence "Open `Option set` menu (in `Other` section)" for "Go to `Other` section and select from the left side of the screen the `Option set` menu". 
 
 # Metadata Management
 
-This guide will help you to edit, create or remove health areas, donors, projects and indicators. All of these are configured as `option sets` objects and it is necessary to have an user with access to edit, update and delete this type of object.
+This guide will help you to edit, create or remove health areas, donors, projects and indicators. All of these are configured as `option sets` objects, thus it is necessary to have an user with access to edit, update and delete this type of object.
 
 > The following images are from servers 2.35 and above
 
