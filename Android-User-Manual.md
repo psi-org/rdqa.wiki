@@ -46,11 +46,27 @@ After selecting any filter, programs with data captured within those specific co
 
 ## How to make a search (previous assessment)
 
-On the home screen appears the RDQA program tab with the total assessment already performed. Taping in the tab will display the list of the previous entries. 
+On the home screen appears the RDQA program tab with the total assessment already performed. Taping in the tab will display the list of the previous entries.
 
+To make a search, click in the magnifying class in the upper right corner and select the health area where the assessment was performed. A list of the past assessment in that health area will be displayed.
 
+`Image`
 
 ## How to create a new Assessment (Enrollment)
+
+After making a search in one health area a cross icon will appears in the lower right corner, clicking in it will show a pop-up window to select the Organization Unit and start a new enrollment. 
+
+`Image`
+
+A new pop-up window will be displayed to select the enrollment date.
+
+`Image`
+
+After this steps, the user could fill out the others fields needed to complete the enrollment.
+
+`Image`
+
+
 
 
 
