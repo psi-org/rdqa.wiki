@@ -83,7 +83,7 @@ Both sections allow to display `only failed` questions. To activate it just mark
 
 ## Sharing
 
-Share the scores by clicking the sharing icon at the bottom right corner. Select the platform.
+Share the scores by clicking the sharing icon at the bottom right corner. The app will send a message including the date of the assessment and the Feedback Webapp URL to see the complete feedback.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;height: max-content; overflow: hidden;">
     <span style="width: 45%;box-sizing: border-box;height: auto;float: left;padding-right: 4px;">
