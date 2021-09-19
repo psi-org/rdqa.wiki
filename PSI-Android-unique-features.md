@@ -22,7 +22,7 @@ To open the feedback module:
 
 ## By Indicator screen
 
-The default screen when opening the feedback module the first time is the "by indicator" one. This feedback displays each indicator as collapsable sections and inside of each one you'll finde the 7 dimensions with their respective scores (Availability, Completeness, Timeliness, Integrity, Confidentiality, Precision and Accuracy. 
+The default screen when opening the feedback module the first time is the "by indicator" one. This feedback displays each indicator as collapsable sections and inside of each one you'll finde the 7 dimensions with their respective scores (Availability, Completeness, Timeliness, Integrity, Confidentiality, Precision and Accuracy). 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;height: max-content; overflow: hidden;">
     <span style="width: 45%;box-sizing: border-box;height: auto;float: left;padding-right: 4px;">
