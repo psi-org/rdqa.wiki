@@ -23,6 +23,8 @@
 
 > I strongly recommend indicating the steps within this guide in the order they appear in DHIS2. They do not see "Option set" when looking for it, they must click "Other" to see it. Thus, I recommend going through every single section to change the sentence "Open `Option set` menu (in `Other` section)" for "Go to `Other` section and select from the left side of the screen the `Option set` menu". 
 
+> The first stepS for "new Option set" barely makes any sense unless you modify the Indicator Option set. Either, the screenshot is wrong for the option set group OR the instructions needs to be re-structured. 
+
 # Metadata Management
 
 This guide will help you to edit, create or remove health areas, donors, projects and indicators. All of these are configured as `option sets` objects, thus it is necessary to have an user with access to edit, update and delete this type of object.
