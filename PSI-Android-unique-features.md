@@ -41,6 +41,12 @@ As mentioned on the `by indicator` section, the indicator row will not be shown 
 
 ## Show only failed
 
-Both sections allow to display `only failed` questions. To activate it just check the checkbox a the top right corner. Scores with yellow and red labels are
+Both sections allow to display `only failed` questions. To activate it just mark the checkbox a the top right corner. Scores with yellow and red labels are considered as `fail`.
 
-## Sharin
+`image`
+
+## Sharing
+
+Share the scores by clicking the sharing icon at the bottom right corner. Select the platform.
+
+[ASK RODOLFO]
