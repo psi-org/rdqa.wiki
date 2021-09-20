@@ -171,28 +171,28 @@ When the form is finished click on the save icon to complete the Data Verificati
 
 After completing the Data Verification stage the app return to the TEI dashboard. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
 
-`Image`
+`Image New Action Plan`
 
 The next page must be fill with the event date and the organization unit respective to create a new Action Plan event.
 
-`Image`
+`Image Action Plan Details`
 
 Based on the findings of the data verification, please describe any key issue, its priority level, the action point, the current status, the person responsible and an estimate of the length of time the improvement measure could take.
 
-`Image`
+`Gif Action Plan`
 
 ## Indicators
 
 The Indicators section show different boxes with the name of the indicator and its value and sometimes with charts. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed.
 
-`Image`
+`Gif Indicators`
 
 The visualization options for the charts are line, bar, table and value.
 
-`Image`
+`Image Indicators`
 
 ## How to complete the assessment (enrollment)
 
 After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
 
-`Image`
+`Image How to complete the assessment (enrollment)`
