@@ -1,8 +1,8 @@
 # Technical documentation
 
-As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how this program is 
+As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how this program is configured, you will also find links to the other guides available in order for you to perform changes on your own. 
 
-This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. At the end of this section, you will find the links to the other sections to make the experience easier. 
+This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. At the end of this section, you will find the links to the other sections.
 
 ## Content 
 
@@ -33,7 +33,7 @@ RDQA is a tracker program with three stages:
 2. M&E Assessment 
 3. Action Plan
 
-This technical manual provides the configuration required to re-create the default version of the app. To know more about how to make additional changes, please refer to [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual). 
+To give you  . 
 
 ## Program
 
