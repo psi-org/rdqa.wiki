@@ -67,8 +67,6 @@ Program indicators allow to generate calculated fields which can then be used to
 |PI4.7 HA3 Overall Data Verification Score|Average/Event|`(((#{vKV40XCuno0.SZ2OrnqWHRl} + #{vKV40XCuno0.RLZAabjkJuH}`<br>` + #{vKV40XCuno0.LMeJ75Bjffa})/3)+(#{vKV40XCuno0.QHms8PT9aH6})`<br>` +(#{vKV40XCuno0.sOi40s2JqKB}) +(#{vKV40XCuno0.Sg6B9cSGTfO}*100)`<br>` +(#{vKV40XCuno0.jJcDCaPqZwH}*100) +(#{vKV40XCuno0.CzfIL9uW9EH}*100)`<br>` +#{vKV40XCuno0.jWWgAo2rkHo})/7`|`A{FHZRRuX1lyN} == 'HA3'`|
 |PI4.8 HA5 Overall Data Verification Score|Average/Event|`(((#{vKV40XCuno0.SZ2OrnqWHRl} + #{vKV40XCuno0.RLZAabjkJuH}`<br>` + #{vKV40XCuno0.LMeJ75Bjffa})/3)+(#{vKV40XCuno0.QHms8PT9aH6})`<br>` +(#{vKV40XCuno0.sOi40s2JqKB}) +(#{vKV40XCuno0.Sg6B9cSGTfO}*100)`<br>` +(#{vKV40XCuno0.jJcDCaPqZwH}*100) +(#{vKV40XCuno0.CzfIL9uW9EH}*100)`<br>` +#{vKV40XCuno0.jWWgAo2rkHo})/7`|`A{FHZRRuX1lyN} == 'HA5'`|
 
-> Will leave this right now as it is to determine if this table is good or not. I strongly suggest doing two different tables, as worked in the RDQA Program site, one for indicators that can be changed and the ones that should not. e.g. Indicators with HA can be changed for as long as the code is kept the same. 
-
 </details>
 
 [Back to the top](#content)
