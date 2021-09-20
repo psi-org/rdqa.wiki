@@ -5,6 +5,15 @@ Good quality data are essential for making evidence-based decisions when managin
 
 > The RDQA DHIS2 configuration evaluates assessment outcomes in real time using PSI’s DHIS2 Android app as well as standard DHIS2 dashboards, allowing for improved data quality and decision making at facility, district, and country levels. As gaps are identified, management can allocate resources and technical assistance where needed.
 
+|The RDQA DHIS2 configuration evaluates assessment outcomes in real time using PSI’s DHIS2 Android app as well as standard DHIS2 dashboards, allowing for improved data quality and decision making at facility, district, and country levels. As gaps are identified, management can allocate resources and technical assistance where needed.|
+|-------|
+
+
+***
+The RDQA DHIS2 configuration evaluates assessment outcomes in real time using PSI’s DHIS2 Android app as well as standard DHIS2 dashboards, allowing for improved data quality and decision making at facility, district, and country levels. As gaps are identified, management can allocate resources and technical assistance where needed.
+***
+
+
 PSI’s RDQA methodology was based on the DQA tool (Data Quality Tool) originally developed by various multilateral and bilateral organizations in 2007 as an evaluation tool for external agents to an organization. The RDQA tool is designed to be used by personnel who are part of the organization. The tool is available as a series of MS Excel templates as part of [Measure’s data quality tools collection](https://www.measureevaluation.org/resources/tools/health-information-systems/data-quality-assurance-tools/index.html).
 
 Improved data quality allows for better decision making at all levels of health systems. At service level, routine data quality assessments (RDQA) are a critical activity to
