@@ -1,8 +1,9 @@
 # Content
 
-# Using DHIS2 Tracker web
 
-## How to access RDQA Program
+
+
+# How to access RDQA Program
 Select the Tracker Capture app from the button at the top right or type Tracker Capture in the search box.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
@@ -24,7 +25,7 @@ In order to show the past entries in the program, type in the green magnifying g
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Select%20Organization%20Unit.png"/>
 </span>
 
-## Header Section, Options and Filters
+# Header Section, Options and Filters
 
 Here can be found the box to filter the different programs associated to the previous organization unit selected. It can be typed the name for selecting a specific program.
 
@@ -57,7 +58,7 @@ The “lists” button is activated by default and displays additional filters:
 * The fourth button shows only the entries with cancelled enrollment
 * The last button let customize the working list; the user can add, modify, and eliminate different fields to filter the past entries.
 
-## How to make a search (previous assessment)
+# How to make a search (previous assessment)
 
 To make a search, select the `search` button mentioned in the previous section.
 
@@ -66,7 +67,7 @@ To make a search, select the `search` button mentioned in the previous section.
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Search%20past%20entries.png"/>
 </span>
 
-It is possible to filter the search by Organization Unit, Organization Unit Scope, and the RDQA – Health Area as shown in the image below.
+It is possible to filter the search by Organization Unit, Organization Unit Scope, and Health Area as shown in the image below.
 
 A pop-up window will display all the past entries resulted from the selected filters.
 
@@ -76,7 +77,7 @@ A pop-up window will display all the past entries resulted from the selected fil
 </span>
 
 
-## How to make a new Registration
+# How to make a new Registration
 
 To display the Enrollment and Profile sections, first it is needed to select the `Register` button.
 
@@ -94,7 +95,7 @@ After completing all the fields, four buttons are shown to end the registration 
 > NOTE: All mandatory attributes have to be filled in to be able to save. 
 
 
-## M&E Assessment stage
+# M&E Assessment stage
 
 In the Assessment dashboard, select the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it. Select a report date and click on the `Save` button to finish the creation process.
 
@@ -139,7 +140,7 @@ After selecting any of the complete buttons, the yellow box with the name and th
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Complete%20M%26E%20System%20Assessment%20stage.png"/>
 </span>
 
-## How to complete the Data Verification stage
+# How to complete the Data Verification stage
 
 When the M&E System Assessment form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
@@ -156,28 +157,69 @@ A pop-up window will be displayed to select the second stage, it is needed to sp
 </span>
 
 The previous step will create a yellow box with the name of the current stage (Data Verification) and a light gray box with the previous stage (M&E System Assessment), both with the respective status. Under this, six sections will be displayed to respond acording to each case; the six sections are:
-* Indicator
-* Availability and Completeness
-* DATA ENTRY - Accuracy - Period 1
-* DATA ENTRY - Accuracy - Period 2
-* DATA ENTRY - Accuracy - Period 3
-* CALCULATIONS - Accuracy
-* Timeliness
-* Integrity, Confidentiality and Precision
 
-The "DATA ENTRY - Accuracy - Period 2" and "DATA ENTRY - Accuracy - Period 3" sections only will be displayed if the previous section is completed. Some possible answers range from a choice list to numbers or specific dates.
+### Section: Indicator
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Data%20Verification%20form.gif"/>
-</span>
+In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select other and a new blank field will be displayed for each one to type the donor and the project.
+
+### Section: Availability and Completeness
+
+In this section, integer number values should be typed for the three fields asked:
+
+* RDQA - Availability - Docs available
+* RDQA - Availability - Docs expected
+* RDQA - Completeness - Records complete
+
+The app automatically will show two calculated fields base on the values entered above:
+
+* RDQA - Availability - % of available docs
+* RDQA - Completeness - % of completed docs
+
+There is also a field to specify the number of photography evidence to add to the assessment: RDQA - Summary Report Picture. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
+
+### Section: DATA ENTRY - Accuracy - Period 1
+
+Select the dates for starting and ending the reports. Additionally, integer number values should be typed for the three fields asked:
+
+* RDQA - Accuracy - period1Docs
+* RDQA - Accuracy - period1Reports
+* RDQA - Accuracy - period1Platform
+
+To end the section, it is needed to select if there are a second report for data entry.
+
+### Section: DATA ENTRY - Accuracy - Period 2
+
+In case of selecting yes in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
+
+### Section: DATA ENTRY - Accuracy - Period 3
+
+In case of selecting yes in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
+
+### Section: CALCULATIONS - Accuracy
+
+This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
+
+### Section: Timeliness
+
+In this section, integer number values should be typed for the three fields asked:
+
+* RDQA - Timeliness - ExpectedSummaryReports
+* RDQA - Timeliness - ReceivedSummaryReports
+
+The app automatically will show one calculated field base on the values entered above:
+
+* RDQA - Timeliness - ReportsOnTime
+
+### Section: Integrity, Confidentiality and Precision
+
+For the three fields shown, select from the option lists the appropiate answer.
 
 At the end of the form are still located the three buttons with “Complete”, “Delete” and “Print form” actions, as they were in the previous stage. The operation of the buttons is the same described above.
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
 
-## How to complete the Action Plan stage
+# How to complete the Action Plan stage
 
 When the Data Verification form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
@@ -206,7 +248,7 @@ At the end of the form are still located the three buttons with “Complete”, 
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
-## Indicators section
+# Indicators section
 
 The Indicators section show different boxes with the name of the indicator and its value. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed. 
 
@@ -215,5 +257,5 @@ The Indicators section show different boxes with the name of the indicator and i
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Indicators%20Section.png"/>
 </span>
 
-## How to complete the enrollment
+# How to complete the enrollment
 
