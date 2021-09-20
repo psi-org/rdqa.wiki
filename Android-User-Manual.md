@@ -60,7 +60,7 @@ After this steps, the user should fill out the others fields needed to complete 
 
 `Image Attribute`
 
-## M&E Assessment
+## M&E System Assessment
 
 The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The form has two sections with twelve and five questions respectively and all of them have four possible answers:
 
@@ -73,7 +73,7 @@ Please, read the instructions, fill the form, and do not leave blank questions. 
 
 `Image`
 
-## Data Verification form
+## Data Verification
 
 After completing the M&E System Assessment stage the app return to the Track Entity Instance (TEI) dashboard, where is possible to see details about the current entry: enrollment details, the different stages and their respective number of events, and the status of the entry. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
 
@@ -85,13 +85,13 @@ The next page must be fill with the event date and the organization unit respect
 
 This stage has many fields grouped in seven sections, more is specified below:
 
-### Section: Indicator
+#### Section: Indicator
 
 In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed for each one to type the donor and the project. 
 
 `Image`
 
-### Section: Availability and Completeness
+#### Section: Availability and Completeness
 
 In this section, integer number values should be typed for the three fields asked:
 
@@ -108,7 +108,7 @@ There is also a field to specify the number of photography evidence to add to th
 
 `Image`
 
-### Section: DATA ENTRY - Accuracy - Period 1
+#### Section: DATA ENTRY - Accuracy - Period 1
 
 Select the dates for starting and ending the reports. Additionally, integer number values should be typed for the three fields asked:
 
@@ -120,25 +120,25 @@ To end the section, it is needed to select if there are a second report for data
 
 `Image`
 
-### Section: DATA ENTRY - Accuracy - Period 2
+#### Section: DATA ENTRY - Accuracy - Period 2
 
 In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
 
 `Image`
 
-### Section: DATA ENTRY - Accuracy - Period 3
+#### Section: DATA ENTRY - Accuracy - Period 3
 
 In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
 
 `Image`
 
-### Section: CALCULATIONS - Accuracy
+#### Section: CALCULATIONS - Accuracy
 
 This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
 
 `Image`
 
-### Section: Timeliness
+#### Section: Timeliness
 
 In this section, integer number values should be typed for the three fields asked:
 
@@ -151,7 +151,7 @@ The app automatically will show one calculated field base on the values entered 
 
 `Image`
 
-### Section: Integrity, Confidentiality and Precision
+#### Section: Integrity, Confidentiality and Precision
 
 For the three fields shown, select from the option lists the appropiate answer.
 
@@ -159,7 +159,7 @@ For the three fields shown, select from the option lists the appropiate answer.
 
 When the form is finished click on the save icon to complete the Data Verification stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
 
-## Action plan form
+## Action Plan
 
 After completing the Data Verification stage the app return to the TEI dashboard. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
 
