@@ -62,6 +62,8 @@ After this steps, the user should fill out the others fields needed to complete 
 
 ## M&E System Assessment
 
+`GIF M&E System Assessment`
+
 The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The form has two sections with twelve and five questions respectively and all of them have four possible answers:
 
 * Yes – completely
@@ -71,17 +73,21 @@ The M&E System Assessment form will be displayed by default, this could be chang
 
 Please, read the instructions, fill the form, and do not leave blank questions. For more information about each question, click on the info icon and a full description will show. When the form is finished click on the save icon to complete the M&E System Assessment stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
 
-`Image`
+`Image Finish M&E System Assessment`
 
 ## Data Verification
 
-After completing the M&E System Assessment stage the app return to the Track Entity Instance (TEI) dashboard, where is possible to see details about the current entry: enrollment details, the different stages and their respective number of events, and the status of the entry. To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
+After completing the M&E System Assessment stage the app return to the Track Entity Instance (TEI) dashboard, where is possible to see details about the current entry: enrollment details, the different stages and their respective number of events, and the status of the entry. 
 
-`Image`
+`Image TEI Dashboard`
+
+To start a new stage, in this case the Data Verification stage, click on the plus icon located at the side of the box and then select _Add new_.
+
+`Image Data Verification`
 
 The next page must be fill with the event date and the organization unit respective to create a new Data Verification event.
 
-`Image`
+`Image Data Verification Details`
 
 This stage has many fields grouped in seven sections, more is specified below:
 
