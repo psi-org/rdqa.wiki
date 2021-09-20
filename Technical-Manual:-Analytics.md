@@ -75,15 +75,27 @@ Program indicators allow to generate calculated fields which can then be used to
 
 This section includes pivot tables that you need to create your own dashboard. To perform these dashboards we created new organisation units intended to work as examples, for real projects, please use your own organisation units.
 
-> Missing the basic dashboard (The one that includes the assessment counts) 
+## RDQA Dashboard
+
+Within this RDQA Dashboard section, you will find a quick overview of the assessments performed during a time period, disaggregated by location, health area, projects and donors. 
+
+### RDQA - Number of assessments conducted per country
+
+### RDQA - Number of assessments conducted per health area
+
+### RDQA - Overall Data Quality, Data Verification & System Assessment Score
+
+### RDQA - Overall Data quality score per health area
+
+### RDQA - Data verification score per Indicator & Donor
 
 ## RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
-The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, the following are potential tables. We strongly suggest to follow the same column and data configuration as long as the same data indicators are utilized.  (This needs reworking, sounds very strange)
+The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, however, we strongly suggest to follow the same column and data configuration.
 
 ## RDQA - Health Area Scores
 
-The Health Area Scores provide a quick overview of the data quality, system assessment and data verification score calculated within the RDQA Program while captuiring the data and completing each event. 
+The Health Area Scores provide a quick overview of the data quality, system assessment and data verification score calculated within the RDQA Program while capturing the data and completing each event. 
 
 ### RDQA - Health Area 1 Scores
 
