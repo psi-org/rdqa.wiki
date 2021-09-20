@@ -649,6 +649,17 @@ Program rules define the logic behind the stages of the RDQA Program. You will f
 
 Once you have set up the base of the RDQA Program, you may continue with the attributes and the analytics. We strongly recommend following the order described at the beginning of this technical manual. 
 
-[Technical Manual Attributes](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Attributes)
+[Technical Manual: Attributes](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Attributes)
 
-[Technical Manual Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual---Analytics)
+[Technical Manual: Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics)
+
+If you are planning on simply downloading and importing the metadata files (to minimize the work), please visit our [Installation manual](https://github.com/psi-mis/rdqa/wiki/Installation-Manual).
+
+# Should I modify anything in this section?
+
+If you are planning on creating this RDQA Program from scratch and planning on making changes, we recommend:
+
+1. Do not modify the program and program stage details. 
+2. Do not attempt to modify the structure of the program rules.
+3. Data elements should be keep as they are. 
+4. Option sets should be modified according to your donors, projects, indicators and health areas. To learn how to do this, please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management). 
