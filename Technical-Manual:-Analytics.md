@@ -77,7 +77,9 @@ This section includes pivot tables that you need to create your own dashboard. T
 
 ## RDQA Dashboard
 
-Within this RDQA Dashboard section, you will find a quick overview of the assessments performed during a time period, disaggregated by location, health area, projects and donors. The following pivot tables were constructed using the Events Reports App and The Data Visualizer App within DHIS2. We will indicate which one was used. 
+Within this RDQA Dashboard section, you will find a quick overview of the number of assessments performed during a time period, disaggregated by location, health area, projects and donors. The following pivot tables were constructed using the Events Reports App and The Data Visualizer App within DHIS2. We will indicate which one was used. 
+
+Also, it is worth to mention that the periods are modified depending on the period the data was acquired, on this technical manual, we have included randomized data during the periods of June and July of 2021. Also, organisation units were created along the way to serve as examples, please consider using your own organisation units to ensure data appears within DHIS2 accordingly. 
 
 ### RDQA - Number of assessments conducted per country
 
@@ -210,9 +212,11 @@ Results:
 
 </details>
 
+[Back to the top](#content)
+
 ## RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
-The Data Visualizer App within DHIS2 is utilized to create the following tables. You are able to create your own dashboards using your own visualizations, however, we strongly suggest to follow the same column and data configuration.
+The Data Visualizer App within DHIS2 is utilized to create the following tables.
 
 ## RDQA - Health Area Scores
 
