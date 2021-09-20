@@ -440,6 +440,8 @@ We provide the basic on how to set up the RDQA Program, for changes we suggest y
 1. If you decide to change the name of any Health Area (coded "HA"), as long as you keep the same code, the program will work as intended. 
 2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator.  You can always visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management) guide for instructions. 
 
+[Back to the top](#content)
+
 # What's next?
 
 Now that you are done with the technical manual all that is left is to modify the program in order to meets all of your requirements. To learn more please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management).
