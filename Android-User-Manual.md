@@ -1,3 +1,28 @@
+# Content
+* [Server Information](#server-information)
+  - [DHIS2 Installation](#dhis2-installation)
+  - [Recommended versions](#recommended-versions)
+* [Metadata Packages](#metadata-packages)
+  - [Packages content](#packages-content)
+    - [1. RDQA Server Attributes](#1-rdqa-server-attributes)
+    - [2. RDQA Program](#2-rdqa-program)
+    - [3. RDQA Analytics](#3-rdqa-analytics)
+  - [Metadata packages location](#metadata-packages-location)
+  - [Requirements for installation](#requirements-for-installation)
+    - [User](#user)
+  - [Installation](#installation)
+    - [Download Packages](#download-packages)
+    - [Importing packages](#importing-packages)
+    - [Organisation Unit Assignment](#organisation-unit-assignment)
+    - [Sharings](#sharings)
+* [Data Capture](#data-capture)
+  - [User roles](#user-roles)
+  - [Recommended devices](#recommended-devices)
+  - [DHIS Android versions](#dhis-android-versions)
+  - [PSI Android](#psi-android)
+    - [Unique features](#unique-features)
+* [What's next?](#whats-next)
+
 # RDQA in DHIS for Android
 
 ## Download the App
