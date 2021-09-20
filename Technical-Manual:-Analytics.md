@@ -77,17 +77,108 @@ This section includes pivot tables that you need to create your own dashboard. T
 
 ## RDQA Dashboard
 
-Within this RDQA Dashboard section, you will find a quick overview of the assessments performed during a time period, disaggregated by location, health area, projects and donors. 
+Within this RDQA Dashboard section, you will find a quick overview of the assessments performed during a time period, disaggregated by location, health area, projects and donors. The following pivot tables were constructed using the Events Reports App and The Data Visualizer App within DHIS2. We will indicate which one was used. 
 
 ### RDQA - Number of assessments conducted per country
 
+<details>
+<summary> Configuration </summary>
+
+This is performed through the Events Reports App. 
+
+Table style: Pivot table
+
+Output type: Event
+
+Table Layout
+|**Reporter Filter**|**Column dimensions**|**Row dimensions**|**Value**|
+|---------|---------|---------|---------|
+|None|Periods|Organisation units|**Aggregation:** Number of events<br>**Time field:** Event date<br>**Org unit field:** Event org unit|
+
+Results: 
+
+> It is worth to mention that no Data Elements, Indicators or Program Indicators are used to set this table. 
+
+</details>
+
 ### RDQA - Number of assessments conducted per health area
+
+<details>
+<summary> Configuration </summary>
+
+This is performed through the Events Reports App. 
+
+Table style: Pivot table
+
+Output type: Enrollment
+
+Table Layout
+|**Reporter Filter**|**Column dimensions**|**Row dimensions**|**Value**|
+|---------|---------|---------|---------|
+|Organisation units|Periods|[PA] RDQA - Health Area|**Aggregation:** Number of events<br>**Time field:** Event date<br>**Org unit field:** Event org unit|
+
+</details>
 
 ### RDQA - Overall Data Quality, Data Verification & System Assessment Score
 
+<details>
+<summary> Configuration </summary>
+
+This is performed through the Data Visualizer App. 
+
+Table Layout
+|**Columns**|**Rows**|**Filter**|
+|----------|----------|----------|
+|Data|Period|Organisation Unit|
+
+Data elements/Program indicators
+
+|**Element**|**Type**|
+|----------|----------|
+|1. Overall Data Quality Score|Program indicator|
+|2. System Assessment Score|Program indicator|
+|3. Overall Data Verification Score|Program indicator|
+
+Results: 
+
+
+</details>
+
 ### RDQA - Overall Data quality score per health area
 
+<details>
+<summary> Configuration </summary>
+
+This is performed through the Events Reports App. 
+
+Table style: Line List
+
+Output type: Enrollment
+
+Table Layout
+|**Excluded dimensiones**|**Column dimensions**| 
+|---------|---------|
+|Longitude<br>Latitude|Event date<br>Organisation unit<br>[PA] RDQA - Health Area<br>[PI] 1. Overall Data Quality Score<br>[PI] 2. System Assessment Score<br> [PI] 3. Overall Data Verification Score| 
+
+</details>
+
 ### RDQA - Data verification score per Indicator & Donor
+
+<details>
+<summary> Configuration </summary>
+
+This is performed through the Events Reports App. 
+
+Table style: Line List
+
+Output type: Enrollment
+
+Table Layout
+|**Excluded dimensiones**|**Column dimensions**| 
+|---------|---------|
+|Longitude<br>Latitude|Event date<br>Organisation unit<br>[DE] RDQA - Accuracy - Accuracy<br>[DE] RDQA - Availability - % of available docs<br>[DE] RDQA - Completeness - % of completed docs<br>[DE] RDQA - Timeliness - ReportsOnTime<br>[DE] RDQA - Integrity - Data<br>[DE] RDQA - Confidentiality - Data<br>[DE] RDQA - Precision - Data<br>[DE] RDQA - Precision - Data<br>[DE] RDQA - Indicator - Indicator<br>[DE] RDQA - Donor List|
+
+</details>
 
 ## RDQA Data Quality Score, Data Verification & M&E Systems Assessment
 
@@ -171,7 +262,6 @@ As oppose to the Health Area Scores which utilize the Data Visualizer App, the v
 
 <details>
 <summary>Breakdown</summary>
-
 
 Table Style: Pivot table
 
