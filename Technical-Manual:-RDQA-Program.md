@@ -1,5 +1,7 @@
 # Technical documentation
 
+As you progress with the implementation of the RDQA Program within your organizatio, many questions may arise 
+
 This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. At the end of this section, you will find the links to the other sections to make the experience easier. 
 
 ## Content 
@@ -22,8 +24,6 @@ This technical manual is currently partitioned in three parts, RDQA Program, Att
     * [Program Rule Variables](#program-rule-variables)
     * [Program Rules](#program-rules-1)
 * [What's next?](#whats-next)
-
-> This content list can be shorter, for instance, as a result of using expand/hide for the tables, most of this manual is hidden, thus, some sections of the content list are irrelevant (e.g. Data verification is not too long and may be kept as a one section rather than 3 sections as shown in the content list) 
 
 ## Metadata Management 
 
