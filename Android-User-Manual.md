@@ -7,21 +7,19 @@ The information related to this step is available in the **DHIS Android Versions
 ## Login
 Open the app and in the main windows type the assigned credentials that include: server url, username and password. The server url will be the same for the organization, but each user will have individual user account for capturing real data.
 
-`Image`
+`Image Login`
 
 Note: First time login you must be connected to the internet, the app will download meta-data from the online instance. Please be patient as this will take a few minutes. 
-
-`Image`
 
 ## How to access RDQA Program (Tracker capture app)
 
 When the app has loaded and the user is logged in, the home page will display the RDQA Program along with another program the user has available.
 
-`Image`
+`Image How to...`
 
 ## Menu & Filters
 
-`Image`
+`Image Menu`
 
 The menu icon is located in the upper left corner, when it is clicked shows the following information:
 
@@ -34,7 +32,7 @@ The menu icon is located in the upper left corner, when it is clicked shows the 
 * **Report Jira issue:** feature to report any issues on Jira.
 * **About:** versions, privacy policy, developer information, among other characteristics of the app.
 
-`Image`
+`Image Filters`
 
 The filter icon is located in the upper right corner, when it is clicked shows the following filters:
 
