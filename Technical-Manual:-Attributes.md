@@ -1,6 +1,6 @@
 # Technical Manual Attributes
 
-This is the continuation of the Technical Manual: RDQA Program. In this manual, we guide you through the attributes required to set up the RDQA Program. This guide does not include any steps to modify the existing data, therefore, we strongly suggest looking at out [Configuration Manual] for more information. 
+This is the continuation of the Technical Manual: RDQA Program. In this manual, we guide you through the attributes required to set up the RDQA Program. This guide does not include any steps to modify the existing data, since we do not recommend performing any changes to this section to avoid affecting the performance of the RDQA Program. 
 
 ## RDQA Program Attributes
 
@@ -16,7 +16,7 @@ This is the continuation of the Technical Manual: RDQA Program. In this manual, 
 
 ## Stage Attributes
 
-For this section, we include the attributes required within the Data Verification and Action Plan stages. 
+For this section, we include the attributes required within the **Data Verification** and **Action Plan** stages. 
 
 <details>
 <summary>Attributes</summary>
