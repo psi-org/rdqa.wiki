@@ -10,14 +10,15 @@ This technical manual is currently partitioned in three parts, RDQA Program, Att
     * [RDQA Program: Option set](#rdqa-program-option-set)
     * [RDQA Program: Tracked Entity Attributes](#rdqa-program-tracked-entity-attributes)
 * [Stage: Data Verification](#stage-data-verification)
+    * [Data Verification: Stage details](#data-verification-stage-details)
     * [Data Verification: Option set](#data-verification-option-set)
     * [Data Verification: Data Elements](#data-verification-data-elements)
 * [Stage: M&E System Assessment](#stage-me-system-assessment)
-    * [M&E System Assessment: Stage Details](#me-system-assessment-stage-details)
+    * [M&E System Assessment: Stage details](#me-system-assessment-stage-details)
     * [M&E System Assessment: Option set](#me-system-assessment-option-set)
     * [M&E System Assessment: Stage Data Elements](#me-system-assessment-stage-data-elements)
 * [Stage: Action Plan](#stage-action-plan)
-    * [Action Plan: Stage Details](#action-plan-stage-details)
+    * [Action Plan: Stage details](#action-plan-stage-details)
     * [Action Plan: Option set](#action-plan-option-set)
     * [Action Plan: Data Elements](#action-plan-data-elements)
 * [Program Rules](#program-rules)
@@ -33,11 +34,13 @@ RDQA is a tracker program with three stages:
 2. M&E Assessment 
 3. Action Plan
 
-To give you  . 
+Currently, this guide only provides the required set up (program set up, stages, data elements, etc.), to know how to change these based on your needs, you can always visit our [metadata management guide](https://github.com/psi-mis/rdqa/wiki/Metadata-management). There you will find everything you need to make changes without affecting the overall performance of the RDQA program. 
+
+Each of the stages is divided in three sections, the **stage details** where you will find the configuration for such stage, the **option set** and **data elements**. We strongly recommend, if planning to work from scratch, to start with the option sets, proceed with the data elements and finally with the stage details to include the corresponding data elements on it. 
 
 ## Program
 
-This section contains the basic program configuration within DHIS2 to get started with the RDQA Program. To learn more about how to modify this program, please visit: [Missing this but will add as soon as other guides are available, do not click this link unless you want to know more about type of cheeses](https://en.wikipedia.org/wiki/List_of_cheeses). There, you will find everything you need to configure this program based on your or your client's needs. 
+This section contains the basic program configuration within DHIS2 to get started with the RDQA Program and its stages. 
 
 <details>
 <summary> RDQA Program: Program details </summary>
@@ -119,7 +122,9 @@ Value type: Text
 
 ## Stage: Data Verification 
 
-Data verification is the stage where the quantitative comparison of reported data is performed. This includes the review of the timeliness, completeness and availability. To do so, the following program settings have to be set. To know more about how to configure this part please visit: [Do not click here yet](#Cheese). 
+Data verification is the stage where the quantitative comparison of reported data is performed. This includes the review of the timeliness, completeness and availability. To perform these tasks, a set of data elements and options sets are required. 
+
+### Data Verification: Stage Details
 
 <details>
 <summary>Stage settings</summary>
@@ -263,10 +268,6 @@ Value type: Number
 </details>
 
 ### Data Verification: Data Elements
-
-Before moving forward, we recommend reviewing the [Configuration Manual](https://github.com/psi-mis/rdqa/wiki/Configuration-Manual) article for insights about data element configuration. Data elements in this tehcnical manual are set with standard names, that are intended to be modified when handling real life scenarios.
-
-> As described in the Program Rule, I should divide the data elements that the users should/can modify based on their needs. 
 
 <details>
 
