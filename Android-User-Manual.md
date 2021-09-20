@@ -48,21 +48,17 @@ On the home screen appears the RDQA program tab with the total assessment alread
 
 To make a search, click in the magnifying class in the upper right corner and select the health area where the assessment was performed. A list of the past assessment in that health area will be displayed.
 
-`Image`
+`Image How to make a search (previous assessment)`
 
 ## How to create a new Assessment (Enrollment)
 
-After making a search in one health area a cross icon will appears in the lower right corner, clicking on it will show a pop-up window to select the Organization Unit and start a new enrollment. 
+After making a search in one health area a cross icon will appears in the lower right corner, clicking on it will show a pop-up window to select the Organization Unit and start a new enrollment. A new pop-up window will be displayed to select the enrollment date. 
 
-`Image`
-
-A new pop-up window will be displayed to select the enrollment date.
-
-`Image`
+`Image How to create a new Assessment (Enrollment)`
 
 After this steps, the user should fill out the others fields needed to complete the enrollment. Then clicking the save icon would take the user to the M&E System Assessment stage.
 
-`Image`
+`Image Attribute`
 
 ## M&E Assessment
 
