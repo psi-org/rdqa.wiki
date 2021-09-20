@@ -91,11 +91,13 @@ The next page must be fill with the event date and the organization unit respect
 
 This stage has many fields grouped in seven sections, more is specified below:
 
+`Gif Data Verification`
+
 #### Section: Indicator
 
 In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed for each one to type the donor and the project. 
 
-`Image`
+`Image Section: Indicator`
 
 #### Section: Availability and Completeness
 
@@ -112,7 +114,7 @@ The app automatically will show two calculated fields base on the values entered
 
 There is also a field to specify the number of photography evidence to add to the assessment: _RDQA - Summary Report Picture_. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
 
-`Image`
+`Image Section: Availability and Completeness`
 
 #### Section: DATA ENTRY - Accuracy - Period 1
 
@@ -124,25 +126,25 @@ Select the dates for starting and ending the reports. Additionally, integer numb
 
 To end the section, it is needed to select if there are a second report for data entry.
 
-`Image`
+`Image Section: DATA ENTRY - Accuracy - Period 1`
 
 #### Section: DATA ENTRY - Accuracy - Period 2
 
 In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
 
-`Image`
+`Image Section: DATA ENTRY - Accuracy - Period 2`
 
 #### Section: DATA ENTRY - Accuracy - Period 3
 
 In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
 
-`Image`
+`Image Section: DATA ENTRY - Accuracy - Period 3`
 
 #### Section: CALCULATIONS - Accuracy
 
 This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
 
-`Image`
+`Image Section: CALCULATIONS - Accuracy`
 
 #### Section: Timeliness
 
@@ -155,13 +157,13 @@ The app automatically will show one calculated field base on the values entered 
 
 * RDQA - Timeliness - ReportsOnTime
 
-`Image`
+`Image Section: Timeliness`
 
 #### Section: Integrity, Confidentiality and Precision
 
 For the three fields shown, select from the option lists the appropiate answer.
 
-`Image`
+`Image Section: Integrity, Confidentiality and Precision`
 
 When the form is finished click on the save icon to complete the Data Verification stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
 
