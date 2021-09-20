@@ -315,17 +315,15 @@ Results:
 
 # Can I modify something?
 
-> This section can be placed right at the beginning of the sections in which the user should be safe to make changes without affecting the program functionality. Requires additional inputs, do not take it as the final paragraph for this section. For example, in the Analytics section, I can add that they are able to play with the dates, the period is represented based on their needs.
-
 We provide the basic on how to set up the RDQA Program, for changes we suggest you to check the following insights:
 
 1. If you decide to change the name of any Health Area (coded "HA"), as long as you keep the same code, the program will work as intended. 
-2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator. 
+2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator.  You can always visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management) guide for instructions. 
 
 # What's next?
 
-Now that you are done with the technical manual, you are ready to go. To learn more about how to configure this "blueprint" we have created useful manuals to learn how to configure your program based on your needs or the needs of your clients:
+Now that you are done with the technical manual all that is left is to modify the program in order to meets all of your requirements. To learn more please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management).
 
-[Configuration manual]
+Also, to learn how to install the program successfully, please look at our [Installation manual](https://github.com/psi-mis/rdqa/wiki/Installation-Manual).
 
 [Back to the top](#content)
