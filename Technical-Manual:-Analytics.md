@@ -123,6 +123,7 @@ Table Layout
 |Organisation units|Periods|[PA] RDQA - Health Area|**Aggregation:** Number of events<br>**Time field:** Event date<br>**Org unit field:** Event org unit|
 
 Results:
+
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/AssessmentHealthAreaV1.png"/>
@@ -151,6 +152,7 @@ Data elements/Program indicators
 |3. Overall Data Verification Score|Program indicator|
 
 Results: 
+
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/SystemAssessmentScoreV1.png"/>
@@ -175,6 +177,7 @@ Table Layout
 |Longitude<br>Latitude|Event date<br>Organisation unit<br>[PA] RDQA - Health Area<br>[PI] 1. Overall Data Quality Score<br>[PI] 2. System Assessment Score<br> [PI] 3. Overall Data Verification Score| 
 
 Results:
+
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/OverallDataQualityHealthAreaV1.png"/>
@@ -199,6 +202,7 @@ Table Layout
 |Longitude<br>Latitude|Event date<br>Organisation unit<br>[DE] RDQA - Accuracy - Accuracy<br>[DE] RDQA - Availability - % of available docs<br>[DE] RDQA - Completeness - % of completed docs<br>[DE] RDQA - Timeliness - ReportsOnTime<br>[DE] RDQA - Integrity - Data<br>[DE] RDQA - Confidentiality - Data<br>[DE] RDQA - Precision - Data<br>[DE] RDQA - Precision - Data<br>[DE] RDQA - Indicator - Indicator<br>[DE] RDQA - Donor List|
 
 Results:
+
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/DataVerificationScoreDonorIndicatorV1.png"/>
