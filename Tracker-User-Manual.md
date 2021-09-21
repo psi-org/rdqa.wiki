@@ -1,6 +1,24 @@
 # Content
 
+# Content
 
+* [How to access RDQA Program](#how-to-access-rdqa-program)
+* [Header Section, Options and Filters](#header-section-options-and-filters)
+* [How to make a search (previous assessment)](#how-to-make-a-search-previous-assessment)
+* [How to create a new Assessment (Enrollment)](#how-to-create-a-new-assessment-enrollment)
+* [M&E System Assessment](#me-system-assessment)
+* [Data Verification](#data-verification)
+  - [Section: Indicator](#section-indicator)
+  - [Section: Availability and Completeness](#section-availability-and-completeness)
+  - [Section: DATA ENTRY - Accuracy - Period 1](#section-data-entry---accuracy---period-1)
+  - [Section: DATA ENTRY - Accuracy - Period 2](#section-data-entry---accuracy---period-2)
+  - [Section: DATA ENTRY - Accuracy - Period 3](#section-data-entry---accuracy---period-3)
+  - [Section: CALCULATIONS - Accuracy](#section-calculations---accuracy)
+  - [Section: Timeliness](#section-timeliness)
+  - [Section: Integrity, Confidentiality and Precision](#section-integrity-confidentiality-and-precision)
+* [Action Plan](#action-plan)
+* [Indicators](#indicators)
+* [How to complete the assessment (enrollment)](#how-to-complete-the-assessment-enrollment)
 
 
 # How to access RDQA Program
@@ -77,7 +95,7 @@ A pop-up window will display all the past entries resulted from the selected fil
 </span>
 
 
-# How to make a new Assessment (Enrollment)
+# How to create a new Assessment (Enrollment)
 
 To display the Enrollment and Profile sections, first it is needed to select the `Register` button.
 
@@ -95,7 +113,7 @@ After completing all the fields, four buttons are shown to end the registration 
 > NOTE: All mandatory attributes have to be filled in to be able to save. 
 
 
-# M&E Assessment stage
+# M&E System Assessment
 
 The M&E System Assessment form will be displayed by default, this could be changed in the configuration of the program. The form has two sections with twelve and five questions respectively and all of them have four possible answers:
 
@@ -128,7 +146,7 @@ When selecting the “Complete” button a pop-up window will be displayed askin
 After selecting any of the complete buttons, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
 
-# How to complete the Data Verification stage
+# Data Verification
 
 When the M&E System Assessment form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
@@ -232,7 +250,7 @@ At the end of the form are still located the three buttons with “Complete”, 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
 
-# How to complete the Action Plan stage
+# Action Plan
 
 When the Data Verification form has been completed, select again the button with a plus icon in the “Timeline Data Entry” section. This action will allow to add a new stage and then complete it.
 
@@ -270,7 +288,7 @@ The Indicators section show different boxes with the name of the indicator and i
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Indicators%20Section.png"/>
 </span>
 
-# How to complete the enrollment
+# How to complete the assessment (enrollment)
 
 After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
 
