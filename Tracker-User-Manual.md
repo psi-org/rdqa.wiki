@@ -1,7 +1,5 @@
 # Content
 
-# Content
-
 * [How to access RDQA Program](#how-to-access-rdqa-program)
 * [Header Section, Options and Filters](#header-section-options-and-filters)
 * [How to make a search (previous assessment)](#how-to-make-a-search-previous-assessment)
