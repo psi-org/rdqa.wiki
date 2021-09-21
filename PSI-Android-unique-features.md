@@ -1,6 +1,9 @@
 # Content
-
-
+* [Activate the Feedback Module](#activate-the-feedback-module)
+* [By Indicator screen](#by-indicator-screen)
+* [By Technical area screen](#by-technical-area-screen)
+* [Show only failed](#show-only-failed)
+* [Sharing](#sharing)
 
 
 
