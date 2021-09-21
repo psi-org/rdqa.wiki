@@ -26,6 +26,7 @@ To open the feedback module:
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/PSI%20Manual%20-%20open%20feedback.png"/>
 </span>
 
+[Back to top](#content)
 
 ## By Indicator screen
 
@@ -58,6 +59,8 @@ If a dimension doesn't have a score, the row will not be shown in the section. C
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/PSI%20Manual%20-%20by%20indicator%20-%20image%203.png"/>
 </span>
 
+[Back to top](#content)
+
 ## By Technical area screen
 Open the `technical area` view by clicking on the name at the top bar. This screen contains the same information as the previous one but instead of having the indicators as section, it uses the dimensions. Inside of each one, the feedback text will be displayed followed by the RDQA indicator's name and the score. Collapse or expand the feedback text the same way as explained in the previous section. 
 
@@ -79,6 +82,8 @@ As mentioned on the `by indicator` section, the indicator row will not be shown 
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/PSI%20Manual%20-%20by%20technical%20area%20-%20image%203.png"/>
 </span>
 
+[Back to top](#content)
+
 ## Show only failed
 
 Both sections allow to display `only failed` questions. To activate it just mark the checkbox a the top right corner. Scores with yellow and red labels are considered as `fail`.
@@ -87,6 +92,8 @@ Both sections allow to display `only failed` questions. To activate it just mark
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/PSI%20Manual%20-%20Show%20only%20failed.png"/>
 </span>
+
+[Back to top](#content)
 
 ## Sharing
 
@@ -102,3 +109,5 @@ Share the scores by clicking the sharing icon at the bottom right corner. The ap
         <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/PSI%20Manual%20-%20sharing%20-%20message.png"/>
     </span>
 </span>
+
+[Back to top](#content)
