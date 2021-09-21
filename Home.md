@@ -1,7 +1,7 @@
 # RDQA DHIS2 config
 ## Routine Data Quality Assessments DHIS2 configuration
 
-Good quality data are essential for making evidence-based decisions when managing health programs. Assessing and improving overall data quality on a health system goes beyond implementing data collection validations and other mechanisms to ensure that the collected data is within expected ranges. A health system needs to ensure that as the data flows between different forms and systems, the process is done with the necessary accuracy in a timely manner. When necessary, corrective measures in the form of action plans, capacity building and other activities should be recommended and implemented to ensure appropriate data quality.
+Good quality data is essential for making evidence-based decisions when managing health programs. Assessing and improving overall data quality on a health system goes beyond implementing data collection validations and other mechanisms to ensure that the collected data is within expected ranges. A health system needs to ensure that as the data flows between different forms and systems, the process is done with the necessary accuracy in a timely manner. When necessary, corrective measures in the form of action plans, capacity building and other activities should be recommended and implemented to ensure appropriate data quality.
 
 |The RDQA DHIS2 configuration evaluates assessment outcomes in real time using PSI’s DHIS2 Android app as well as standard DHIS2 dashboards, allowing for improved data quality and decision making at facility, district, and country levels. As gaps are identified, management can allocate resources and technical assistance where needed.|
 |-------|
