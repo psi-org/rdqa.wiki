@@ -1,5 +1,12 @@
 # Content
 
+* [RDQA DHIS2 config](#rdqa-dhis2-config)
+    * [RDQA - steps](#rdqa---steps)
+* [DHIS2 Data Quality tool](#dhis2-data-quality-tool)
+    * [Data Verification: Stage details](#data-verification-stage-details)
+    * [Data Verification: Option set](#data-verification-option-set)
+    * [Data Verification: Data Elements](#data-verification-data-elements)
+
 # RDQA DHIS2 config
 ## Routine Data Quality Assessments DHIS2 configuration
 
