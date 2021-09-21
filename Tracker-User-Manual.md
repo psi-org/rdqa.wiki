@@ -40,6 +40,7 @@ In order to show the past entries in the program, type in the green magnifying g
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Select%20Organization%20Unit.png"/>
 </span>
+
 [Back to top](#content)
 
 # Header Section, Options and Filters
