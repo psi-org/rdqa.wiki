@@ -84,7 +84,7 @@ Also, it is worth to mention that the periods are modified depending on the peri
 ### RDQA - Number of assessments conducted per country
 
 <details>
-<summary> Configuration </summary>
+<summary> Breakdown </summary>
 
 This is performed through the Events Reports App. 
 
@@ -111,7 +111,7 @@ Results:
 ### RDQA - Number of assessments conducted per health area
 
 <details>
-<summary> Configuration </summary>
+<summary> Breakdown </summary>
 
 This is performed through the Events Reports App. 
 
@@ -136,7 +136,7 @@ Results:
 ### RDQA - Overall Data Quality, Data Verification & System Assessment Score
 
 <details>
-<summary> Configuration </summary>
+<summary> Breakdown </summary>
 
 This is performed through the Data Visualizer App. 
 
@@ -165,7 +165,7 @@ Results:
 ### RDQA - Overall Data quality score per health area
 
 <details>
-<summary> Configuration </summary>
+<summary> Breakdown </summary>
 
 This is performed through the Events Reports App. 
 
@@ -190,7 +190,7 @@ Results:
 ### RDQA - Data verification score per Indicator & Donor
 
 <details>
-<summary> Configuration </summary>
+<summary> Breakdown </summary>
 
 This is performed through the Events Reports App. 
 
