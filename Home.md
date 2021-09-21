@@ -3,9 +3,9 @@
 * [RDQA DHIS2 config](#rdqa-dhis2-config)
     * [RDQA - steps](#rdqa---steps)
 * [DHIS2 Data Quality tool](#dhis2-data-quality-tool)
-    * [Data Verification: Stage details](#data-verification-stage-details)
-    * [Data Verification: Option set](#data-verification-option-set)
-    * [Data Verification: Data Elements](#data-verification-data-elements)
+    * [DHIS2 Validation rule analysis](#dhis2-validation-rule-analysis)
+    * [DHIS2 Outlier analysis](#dhis2-outlier-analysis)
+* [RDQA and DHIS2 Data Quality app](#rdqa-and-dhis2-data-quality-app)
 
 # RDQA DHIS2 config
 ## Routine Data Quality Assessments DHIS2 configuration
@@ -28,6 +28,8 @@ We modeled the RDQA workflows in DHIS2 tracker, and created a fork of the Univer
 
 The system needs to be configured with your own list of Health Areas and Indicators. Additionally you can also tailor the feedback content, action plan level of detail, as well as the district and country level dashboards.
 
+[Back to the top](#content)
+
 ### RDQA - steps
 
 * **System assessment** - enables the qualitative assessment of the strengths and weaknesses of the functional areas of the data management and reporting system.
@@ -37,6 +39,8 @@ The system needs to be configured with your own list of Health Areas and Indicat
 * **Action plan** - for developing an improvement plan to strengthen the data management and reporting system to improve data quality. 
 
 The process ensures M&E teams can invest their time to solve data quality issues at the service delivery point with an evidence-based approach. PSI has already implemented RDQA in over 10 countries across several health areas including HIV, VMMC, TB, SRHR, IMCI, Safe Motherhood, Malaria, DREAMS, and WASH. 
+
+[Back to the top](#content)
 
 ## DHIS2 Data Quality tool
 
@@ -54,6 +58,10 @@ DHIS2 allows you to run two types of outlier analysis post data entry: (i) Minim
 
 Read more at [DHIS2 Documentation](https://docs.dhis2.org/en/use/user-guides/dhis-core-version-master/collecting-data/data-quality.html)
 
+[Back to the top](#content)
+
 ## RDQA and DHIS2 Data Quality app
 
 DHIS2 Quality app helps to identify out of range values for the captured data based on outlier analytics or by using explicit defined validations rules. RDQA is a tool to conduct data quality assessments that looks holistically into all M&E processes, and the full life cycle of the data for a selected set of data points at a facility. DHIS2 Data Quality app doesn’t require a site visit (physical or remote). DHIS2 Data Quality app is limited to flag values that can be out of range and can be marked for follow up. RDQA is a holistic assessment that is conducted on site or remotely and looks not just at the data, but to the people and processes that manipulate that data to ensure that best practices are being followed. As gaps are identified, it suggests corrective actions and encourages the creation of improvement plans to address gaps across related processes and people. The combination of both techniques (DHIS2 Data Quality and RDQA assessments) should result in better data across your health systems in the medium and long term.
+
+[Back to the top](#content)
