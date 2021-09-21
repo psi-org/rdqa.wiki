@@ -25,6 +25,8 @@
 
 The information related to this step is available in the **DHIS Android Versions** of the Installation Manual that can be found in [this link](https://github.com/psi-mis/rdqa/wiki/Installation-Manual#dhis-android-versions). It is important to notice, this manual is based on the 2.4.2 version.
 
+[Back to top](#content)
+
 # Login
 Open the app and in the main windows type the assigned credentials that include: server url, username and password. The server url will be the same for the organization, but each user will have individual user account for capturing real data.
 
@@ -35,6 +37,8 @@ Open the app and in the main windows type the assigned credentials that include:
 
 Note: First time login you must be connected to the internet, the app will download meta-data from the online instance. Please be patient as this will take a few minutes. 
 
+[Back to top](#content)
+
 # How to access RDQA Program
 
 When the app has loaded and the user is logged in, the home page will display the RDQA Program along with another program the user has available.
@@ -43,6 +47,8 @@ When the app has loaded and the user is logged in, the home page will display th
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20How%20to%20access%20RDQA%20Program.png"/>
 </span>
+
+[Back to top](#content)
 
 # Menu & Filters
 
@@ -75,6 +81,8 @@ After selecting any filter, programs with data captured within those specific co
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Filters.png"/>
 </span>
 
+[Back to top](#content)
+
 # How to make a search (previous assessment)
 
 On the home screen appears the RDQA program tab with the total assessment already performed. Taping on the tab will display the list of the previous entries.
@@ -85,6 +93,8 @@ To make a search, click in the magnifying class in the upper right corner and se
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20How%20to%20make%20a%20search%20(previous%20assessment).png"/>
 </span>
+
+[Back to top](#content)
 
 # How to create a new Assessment (Enrollment)
 
@@ -101,6 +111,8 @@ After this steps, the user should fill out the others fields needed to complete 
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Attributes.png"/>
 </span>
+
+[Back to top](#content)
 
 # M&E System Assessment
 
@@ -122,6 +134,8 @@ Please, read the instructions, fill the form, and do not leave blank questions. 
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Finish%20M%26E%20System%20Assessment.png"/>
 </span>
+
+[Back to top](#content)
 
 # Data Verification
 
@@ -153,6 +167,8 @@ This stage has many fields grouped in seven sections, more is specified below:
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Data%20Verification.gif"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: Indicator
 
 In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select _other_ and a new blank field will be displayed for each one to type the donor and the project. 
@@ -182,6 +198,8 @@ There is also a field to specify the number of photography evidence to add to th
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20Availability%20and%20Completeness.png"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: DATA ENTRY - Accuracy - Period 1
 
 Select the dates for starting and ending the reports. Additionally, integer number values should be typed for the three fields asked:
@@ -197,6 +215,8 @@ To end the section, it is needed to select if there are a second report for data
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20DATA%20ENTRY%20-%20Accuracy%20-%20Period%201.png"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: DATA ENTRY - Accuracy - Period 2
 
 In case of selecting _yes_ in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
@@ -205,6 +225,8 @@ In case of selecting _yes_ in the last field of the past section, an identical s
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20DATA%20ENTRY%20-%20Accuracy%20-%20Period%202.png"/>
 </span>
+
+[Back to top](#content)
 
 ### Section: DATA ENTRY - Accuracy - Period 3
 
@@ -215,6 +237,8 @@ In case of selecting _yes_ in the last field of the past section, an identical s
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20DATA%20ENTRY%20-%20Accuracy%20-%20Period%203.png"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: CALCULATIONS - Accuracy
 
 This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
@@ -223,6 +247,8 @@ This section is no needed to be filled because all the fields are calculated fie
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20CALCULATIONS%20-%20Accuracy.png"/>
 </span>
+
+[Back to top](#content)
 
 ### Section: Timeliness
 
@@ -240,6 +266,8 @@ The app automatically will show one calculated field base on the values entered 
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Section%20Timeliness.png"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: Integrity, Confidentiality and Precision
 
 For the three fields shown, select from the option lists the appropiate answer.
@@ -250,6 +278,8 @@ For the three fields shown, select from the option lists the appropiate answer.
 </span>
 
 When the form is finished click on the save icon to complete the Data Verification stage. Two options will be displayed: _finish and complete_ will close the stage and no further changes can be made, while _finish_ will save the answers but remain the stage open.
+
+[Back to top](#content)
 
 # Action Plan
 
@@ -274,6 +304,8 @@ Based on the findings of the data verification, please describe any key issue, i
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Action%20Plan.gif"/>
 </span>
 
+[Back to top](#content)
+
 # Indicators
 
 The Indicators section show different boxes with the name of the indicator and its value and sometimes with charts. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed.
@@ -290,6 +322,8 @@ The visualization options for the charts are line, bar, table and value.
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20Visualization%20Options.png"/>
 </span>
 
+[Back to top](#content)
+
 # How to complete the assessment (enrollment)
 
 After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
@@ -298,3 +332,5 @@ After finishing all the stages and to complete the assessment click on the three
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Android%20Manual%20-%20How%20to%20complete%20the%20assessment%20(enrollment).png"/>
 </span>
+
+[Back to top](#content)
