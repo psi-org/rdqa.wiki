@@ -1,10 +1,4 @@
-# Technical documentation
-
-As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how such action is performed, you will also find links to the other guides in order for you to perform some changes on your own. 
-
-This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. At the end of this section, you will find the links to the other sections.
-
-## Content 
+# Content 
 
 * [Program](#Program)
     * [RDQA Program: Option set](#rdqa-program-option-set)
