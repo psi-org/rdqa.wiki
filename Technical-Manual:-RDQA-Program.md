@@ -1,6 +1,6 @@
 # Technical documentation
 
-As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how this program is configured, you will also find links to the other guides available in order for you to perform changes on your own. 
+As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how such action is performed, you will also find links to the other guides in order for you to perform some changes on your own. 
 
 This technical manual is currently partitioned in three parts, RDQA Program, Attributes and Analytics. We strongly recommend starting with RDQA Program since this is the base of the entire program, then proceed with attributes and finally with analytics. At the end of this section, you will find the links to the other sections.
 
@@ -34,7 +34,7 @@ RDQA is a tracker program with three stages:
 2. M&E Assessment 
 3. Action Plan
 
-Currently, this guide only provides the required set up (program set up, stages, data elements, etc.), to know how to change these based on your needs, you can always visit our [metadata management guide](https://github.com/psi-mis/rdqa/wiki/Metadata-management). There you will find everything you need to make changes without affecting the overall performance of the RDQA program. 
+Currently, this guide only provides the required set up (program set up, stages, data elements, etc.) in a very standarized way, to know how to change these based on your needs, you can always visit our [metadata management guide](https://github.com/psi-mis/rdqa/wiki/Metadata-management). There you will find everything you need to make changes without affecting the overall performance of the RDQA program. 
 
 Each of the stages is divided in three sections, the **stage details** where you will find the configuration for such stage, the **option set** and **data elements**. We strongly recommend, if planning to work from scratch, to start with the option sets, proceed with the data elements and finally with the stage details to include the corresponding data elements on it. 
 
@@ -337,8 +337,6 @@ Value type: Number
 |RDQA - Confidentiality - Data|Confidentiality: Client data is protected|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 |RDQA - Precision - Data|Precision: Data has sufficient detail.|NUMBER/<br>No|RDQA - Confidentiality/Precision Checks|No|Integrity, Confidentiality and Precision|
 
-> I left Value type and Mandatory together to ensure the entire table can be seen within one single window
-
 </details>
 
 [Back to the top](#content)
@@ -428,7 +426,7 @@ Value type: Number
 
 ## Stage: Action Plan
 
-The final part of the RDQA Program. This part of the Program provides recommendations for sites included in the assessment. 
+The final part of the RDQA Program. This part of the Program provides recommendations for the organisation units included in the assessment. Here the user is able to assign a priority and due date to the pending changes required to achieve a much higher score. It is worth to mention that this last stage does not affect the overall score, but rather, it serves as a starting point for process improvement. 
 
 ### Action Plan: Stage Details
 
@@ -661,5 +659,4 @@ If you are planning on creating this RDQA Program from scratch and planning on m
 
 1. Do not modify the program and program stage details. 
 2. Do not attempt to modify the structure of the program rules.
-3. Data elements should be keep as they are. 
-4. Option sets should be modified according to your donors, projects, indicators and health areas. To learn how to do this, please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management). 
+3. Option sets should be modified according to your donors, projects, indicators and health areas. To learn how to do this, please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management). 
