@@ -1,8 +1,10 @@
 # Technical documentation
 
-As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how such action is performed, you will also find links to the other guides in order for you to perform some changes on your own. 
+As you progress with the implementation of the RDQA Program within your organization, many questions may arise about how the program is configured to perform changes yourself. This technical manual objective is to give you an understanding on how the RDQA is made within DHIS2 configuration, you will also find links to the other guides in order for you to perform some changes on your own. 
 
-This technical manual is currently partitioned in three parts, Attributes, RDQA Program and Analytics. We strongly recommend starting with *RDQA Attributes* since that is the first metadata package that needs to be imported within DHIS2 for this program to work as intended. 
+This technical manual is currently partitioned in three parts, **Attributes**, **RDQA Program** and **Analytics**. We strongly recommend starting with **RDQA Attributes** since that is the first metadata package that needs to be imported into DHIS2 for everything to work as intended.
+
+The RDQA Program is composed of three stages, **Data Verification**, **M&E Assessment** and **Action Plan**. 
 
 # Technical Manual Attributes
 
@@ -53,6 +55,6 @@ We also include a more in detailed table of the attributes included within the R
 
 # What's next?
 
-Now that you are ready with the RDQA Program and its attributes, you are ready to go to the analytics. Please click in the link below to quickly go to this section of the technical manual. 
+Now that you are ready with the RDQA Attributes, you are ready to go to the RDQA Program set up. Please click in the link below to quickly go to this section of the technical manual. 
 
 [Program manual: Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics)
