@@ -40,6 +40,7 @@ In order to show the past entries in the program, type in the green magnifying g
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Select%20Organization%20Unit.png"/>
 </span>
+[Back to top](#content)
 
 # Header Section, Options and Filters
 
@@ -74,6 +75,8 @@ The “lists” button is activated by default and displays additional filters:
 * The fourth button shows only the entries with cancelled enrollment
 * The last button let customize the working list; the user can add, modify, and eliminate different fields to filter the past entries.
 
+[Back to top](#content)
+
 # How to make a search (previous assessment)
 
 To make a search, select the `search` button mentioned in the previous section.
@@ -92,6 +95,7 @@ A pop-up window will display all the past entries resulted from the selected fil
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Search%20results.png"/>
 </span>
 
+[Back to top](#content)
 
 # How to create a new Assessment (Enrollment)
 
@@ -110,6 +114,7 @@ After completing all the fields, four buttons are shown to end the registration 
 
 > NOTE: All mandatory attributes have to be filled in to be able to save. 
 
+[Back to top](#content)
 
 # M&E System Assessment
 
@@ -143,6 +148,7 @@ When selecting the “Complete” button a pop-up window will be displayed askin
 
 After selecting any of the complete buttons, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
+[Back to top](#content)
 
 # Data Verification
 
@@ -167,6 +173,8 @@ The previous step will create a yellow box with the name of the current stage (D
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Data%20Verification%20form.gif"/>
 </span>
 
+[Back to top](#content)
+
 ### Section: Indicator
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
@@ -175,6 +183,8 @@ The previous step will create a yellow box with the name of the current stage (D
 </span>
 
 In this section it is needed to choose which indicator will be assessed and its respective donor and project. If the donor and the project are not found, select other and a new blank field will be displayed for each one to type the donor and the project.
+
+[Back to top](#content)
 
 ### Section: Availability and Completeness
 
@@ -191,6 +201,8 @@ The app automatically will show two calculated fields base on the values entered
 
 There is also a field to specify the number of photography evidence to add to the assessment: RDQA - Summary Report Picture. This is a required field and the option list goes from none to six. Depending on the number selected new fields will appear to upload the images.
 
+[Back to top](#content)
+
 ### Section: DATA ENTRY - Accuracy - Period 1
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
@@ -206,13 +218,19 @@ Select the dates for starting and ending the reports. Additionally, integer numb
 
 To end the section, it is needed to select if there are a second report for data entry.
 
+[Back to top](#content)
+
 ### Section: DATA ENTRY - Accuracy - Period 2
 
 In case of selecting yes in the last field of the past section, an identical section will be displayed to complete de same fields. To end the section, it is needed to select if there are a second report for data entry.
 
+[Back to top](#content)
+
 ### Section: DATA ENTRY - Accuracy - Period 3
 
 In case of selecting yes in the last field of the past section, an identical section will be displayed to complete de same fields. This is the last report for data entry that can be submited.
+
+[Back to top](#content)
 
 ### Section: CALCULATIONS - Accuracy
 
@@ -222,6 +240,8 @@ In case of selecting yes in the last field of the past section, an identical sec
 </span>
 
 This section is no needed to be filled because all the fields are calculated fields base on the responses given in the Data Entry section(s).
+
+[Back to top](#content)
 
 ### Section: Timeliness
 
@@ -239,6 +259,8 @@ The app automatically will show one calculated field base on the values entered 
 
 * RDQA - Timeliness - ReportsOnTime
 
+[Back to top](#content)
+
 ### Section: Integrity, Confidentiality and Precision
 
 For the three fields shown, select from the option lists the appropiate answer.
@@ -247,6 +269,7 @@ At the end of the form are still located the three buttons with “Complete”, 
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
+[Back to top](#content)
 
 # Action Plan
 
@@ -277,6 +300,8 @@ At the end of the form are still located the three buttons with “Complete”, 
 
 After completing the form, the yellow box with the name and the status of the stage will turn gray and show the status “Completed”.
 
+[Back to top](#content)
+
 # Indicators section
 
 The Indicators section show different boxes with the name of the indicator and its value. It is needed to mention that there is no alfabetical order and that the correct value of each indicator will be displayed as soon as the forms are completed. 
@@ -286,6 +311,8 @@ The Indicators section show different boxes with the name of the indicator and i
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Indicators%20Section.png"/>
 </span>
 
+[Back to top](#content)
+
 # How to complete the assessment (enrollment)
 
 After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
@@ -294,3 +321,5 @@ After finishing all the stages and to complete the assessment click on the three
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/User%20Manual/Tracker%20Manual%20-%20Complete%20Enrollment%20and%20Assessment.png"/>
 </span>
+
+[Back to top](#content)
