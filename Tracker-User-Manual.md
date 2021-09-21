@@ -259,3 +259,4 @@ The Indicators section show different boxes with the name of the indicator and i
 
 # How to complete the enrollment
 
+After finishing all the stages and to complete the assessment click on the three points icon in the upper right corner and select the complete tab, this will save all the entries made in the assessment and no further changes can be made.
