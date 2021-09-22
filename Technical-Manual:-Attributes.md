@@ -57,4 +57,8 @@ We also include a more in detailed table of the attributes included within the R
 
 Now that you are ready with the RDQA Attributes, you are ready to go to the RDQA Program set up. Please click in the link below to quickly go to this section of the technical manual. 
 
+[Program manual: RDQA Program](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-RDQA-Program)
+
+If you wish to jump straight to our analytics section, you can click on the following link. 
+
 [Program manual: Analytics](https://github.com/psi-mis/rdqa/wiki/Technical-Manual:-Analytics)
