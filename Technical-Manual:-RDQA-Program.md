@@ -20,7 +20,7 @@
     * [Program Rules](#program-rules-1)
 * [What's next?](#whats-next)
 
-## Metadata Management 
+## Introduction to the RDQA Program
 
 RDQA is a tracker program with three stages:
 
@@ -647,7 +647,4 @@ If you are planning on simply downloading and importing the metadata files (to m
 
 # Should I modify anything in this section?
 
-If you are planning on creating this RDQA Program from scratch and planning on making changes, we recommend:
-
-1. Do not modify the program and program stage details. 
-2. Option sets should be modified according to your donors, projects, indicators and health areas. To learn how to do this, please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management). 
+If you are planning on creating this RDQA Program from scratch and planning on making changes, we recommend that option sets should be modified according to your donors, projects, indicators and health areas. To learn how to do this, please visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management). 
