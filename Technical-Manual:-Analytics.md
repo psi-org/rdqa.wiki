@@ -104,7 +104,7 @@ Results:
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Technical%20Manual/AssessmentCountryLevelV1.png"/>
 </span>
 
-> It is worth to mention that no Data Elements, Indicators or Program Indicators are used to set this table. 
+> It is worth to mention that no Data Elements, Indicators or Program Indicators are used to create this table. 
 
 </details>
 
@@ -442,7 +442,7 @@ Results:
 We provide the basic on how to set up the RDQA Program, for changes we suggest you to check the following insights:
 
 1. If you decide to change the name of any Health Area (coded "HA"), as long as you keep the same code, the program will work as intended. 
-2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator.  You can always visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management) guide for instructions. 
+2. If you add a new Health Area, thus a new code, please ensure to add its respective program rule and program indicator. You can always visit our [Metadata management](https://github.com/psi-mis/rdqa/wiki/Metadata-management) guide for instructions. 
 
 [Back to the top](#content)
 
