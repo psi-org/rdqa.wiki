@@ -13,7 +13,7 @@ This is the last part of the technical manual of the RDQA Program. You will find
 
 ## Program indicators
 
-Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2 using tables. We do not suggest you to modify program indicators to ensure the program operability, however, if are in need of adding new health areas, please ensure that you also add its respective program indicator. 
+Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2. We do not suggest you to modify program indicators to ensure the program operability, however, if are in need of adding new health areas, please ensure that you also add its respective program indicator. 
 
 <details>
 <summary>Program indicators</summary>
@@ -79,7 +79,7 @@ This section includes pivot tables that you need to create your own dashboard. T
 
 Within this RDQA Dashboard section, you will find a quick overview of the number of assessments performed during a time period, disaggregated by location, health area, projects and donors. The following pivot tables were constructed using the Events Reports App and The Data Visualizer App within DHIS2. We will indicate which one was used. 
 
-Also, it is worth to mention that the periods are modified depending on the period the data was acquired, on this technical manual, we have included randomized data during the periods of June and July of 2021. Also, organisation units were created along the way to serve as examples, please consider using your own organisation units to ensure data appears within DHIS2 accordingly. 
+Also, it is worth to mention that the time periods are modified depending on the period the data was acquired, on this technical manual, we have included randomized data during the periods of June and July of 2021. Also, organisation units were created along the way to serve as examples, please consider using your own organisation units to ensure data appears within DHIS2 accordingly. 
 
 ### RDQA - Number of assessments conducted per country
 
