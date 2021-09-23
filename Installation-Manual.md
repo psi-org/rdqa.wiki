@@ -74,10 +74,6 @@ The three packages are located in the Metadata folder in this repository. Click 
 ### User
 The minimun roles for a user to import the metadata packages are summarized in the tables below:
 
-> Missing Dashboard app access, otherwise, the user will never be able to open the initial page and instead, will indicate that he is forbidden to see. I have not added it yet, because I am not entirely sure which section you will use to add it
-
-> This was also missing the Indicator Type, Indicator and Indicator Group within the RDQA Analytics json section. I will be adding them there. 
-
 1. For RDQA Server Attributes json file:
 
 |Metadata|Apps|Tracker|Import-Export|System|
