@@ -105,6 +105,7 @@ Value type: Text
 |**Name**|**Value**|**Display in list**|**Mandatory**|**Option set**|**Searchable**|
 |------------|-----------|-----------|-----------|-----------|-----------|
 |RDQA - Health Area|Text|Yes|Yes|RDQA - Health Areas|Yes|
+|RDQA - M&E Assessment|Number|No|No|RDQA - M&E Assessment|No|
 |RDQA - OrgUnit|Text|Yes|No|-|No|
 |RDQA - Reporting Period Start|Date|No|Yes|-|No|
 |RDQA - Reporting Period End|Date|No|Yes|-|No|
