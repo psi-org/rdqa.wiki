@@ -23,7 +23,7 @@
 
 # Download the App
 
-The information related to this step is available in the **DHIS Android Versions** of the Installation Manual that can be found in [this link](https://github.com/psi-mis/rdqa/wiki/Installation-Manual#dhis-android-versions). It is important to notice, this manual is based on the 2.4.2 version.
+The information related to this step is available in the **DHIS Android Versions** section within the Installation Manual that can be found in [this link](https://github.com/psi-mis/rdqa/wiki/Installation-Manual#dhis-android-versions). It is important to notice, this manual is based on the 2.4.2 version.
 
 [Back to top](#content)
 
