@@ -261,13 +261,13 @@ Please, be sure to check out the link mentioned above for further clarification 
 
 ## DHIS Android versions
 
-In order to use the RDQA program in the DHIS2 Android app is necessary to keep in mind that the application is constantly evolving, incorporating new functionalities and discarting others. Be sure to check out the GitHub repository where the releases are available to download: [Link to the DHIS2 Android App GitHub Repository](https://github.com/dhis2/dhis2-android-capture-app/releases).
+In order to use the RDQA program in the DHIS2 Android app is necessary to keep in mind that the application is constantly evolving, incorporating new functionalities and discarting others. Be sure to check out the GitHub repository where the releases are up to date and available to download: [Link to the DHIS2 Android App GitHub Repository](https://github.com/psi-org/dhis2-android-fork/tree/main/APKs).
 
-In the link mentioned above, you can find information about the changes introduced in each DHIS2 Android app version. It is important to mention that the tested and recommended versions for the RDQA program are the following:
-* Android Capture App for DHIS 2 (v2.3.2): [Link v2.3.2](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.3.2)
-* Android Capture App for DHIS 2 (v2.4): [Link v2.4](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.4)
-* Android Capture App for DHIS 2 (v2.4.1): [Link v2.4.1](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.4.1)
-* Android Capture App for DHIS 2 (v2.4.2): [Link v2.4.2](https://github.com/dhis2/dhis2-android-capture-app/releases/tag/2.4.2)
+It is important to mention that the tested and recommended versions for the RDQA program are the following:
+* Android Capture App for DHIS 2 (V2.3.2)
+* Android Capture App for DHIS 2 (V2.4.0)
+* Android Capture App for DHIS 2 (V2.4.1)
+* Android Capture App for DHIS 2 (V2.4.2)
 
 Those specific versions have been tested and validated to perform in accordance to quality assurance parameters.
 
