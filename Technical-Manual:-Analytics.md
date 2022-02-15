@@ -13,7 +13,7 @@ This is the last part of the technical manual of the RDQA Program. You will find
 
 ## Program indicators
 
-Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2. We do not suggest you to modify program indicators to ensure the program operability, however, if are in need of adding new health areas, please ensure that you also add its respective program indicator. 
+Program indicators allow to generate calculated fields which can then be used to visualize data within DHIS2. We do not suggest you to modify program indicators to ensure the program operability, however, if you are in need of adding new health areas, please ensure that you also add its respective program indicator. 
 
 <details>
 <summary>Program indicators</summary>
