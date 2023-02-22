@@ -21,6 +21,7 @@
   - [DHIS Android versions](#dhis-android-versions)
   - [PSI Android](#psi-android)
     - [Unique features](#unique-features)
+* [User Management](#user-management)
 * [What's next?](#whats-next)
 
 # Server Information
@@ -283,6 +284,9 @@ A customized DHIS2 version, known as PSI Android, is also available. To download
 
 The PSI Android app has the `Feedback` module which is a summary of all the scores according to each dimension and allows the user to see more information about the dimension and also to share the assessment results through mail, WhatsApp or SMS.
 
+[Back to top](#content)
+
+# User Management
 [Back to top](#content)
 
 # What's next?
