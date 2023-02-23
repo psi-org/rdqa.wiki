@@ -21,7 +21,7 @@
   - [DHIS Android versions](#dhis-android-versions)
   - [PSI Android](#psi-android)
     - [Unique features](#unique-features)
-* [User Management](#user-management)
+* [User/User Group Management](#user-management)
 * [What's next?](#whats-next)
 
 # Server Information
@@ -286,7 +286,13 @@ The PSI Android app has the `Feedback` module which is a summary of all the scor
 
 [Back to top](#content)
 
-# User Management
+# User/User group Management
+DHIS2 instances supports the creation of users in order to define different roles, hierarchy and information access individually. It is also possible to create user groups, which facilitates the sharing of the different elements (programs, data elementes, tracked entity attributes, etc.).
+In the current metadata package, you'll find that each element is public, this implies that each metadata object will be accessible to all users if the have the respective roles to change metadata. It is highly recommended, once you import the package, to create user groups to gran access only to the desired users.
+
+The following tables contains the main and recommended user groups to configure in your instance:
+ 
+## PSI user groups
 [Back to top](#content)
 
 # What's next?
