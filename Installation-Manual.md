@@ -22,6 +22,7 @@
   - [PSI Android](#psi-android)
     - [Unique features](#unique-features)
 * [User/User Group Management](#useruser-group-management)
+  - [PSI user groups](#psi-user-groups)
 * [What's next?](#whats-next)
 
 # Server Information
