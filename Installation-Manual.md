@@ -287,10 +287,15 @@ The PSI Android app has the `Feedback` module which is a summary of all the scor
 [Back to top](#content)
 
 # User/User group Management
-DHIS2 instances supports the creation of users in order to define different roles, hierarchy and information access individually. It is also possible to create user groups, which facilitates the sharing of the different elements (programs, data elementes, tracked entity attributes, etc.).
-In the current metadata package, you'll find that each element is public, this implies that each metadata object will be accessible to all users if the have the respective roles to change metadata. It is highly recommended, once you import the package, to create user groups to gran access only to the desired users.
+DHIS2 instances support the creation of users in order to define different roles, hierarchy and information access individually. It is also possible to create user groups, which facilitates the sharing of the different elements (programs, data elementes, tracked entity attributes, etc.).
+In the current metadata package, you'll find that all objects are public, this implies that each metadata object will be accessible to all users if they have the respective roles to change metadata. It is highly recommended, once you import the package, to create user groups to grant access only to the desired users.
 
-The following tables contains the main and recommended user groups to configure in your instance:
+The following table contains the main and recommended user groups to configure in your instance:
+
+|**User group**|**Description**|**Sharing settings**|
+|-----------|-----------|-----------|
+|Admin| Users in this group are in charge of adding, updating and/or deleting the core elements of the system|Enable metadata permissions to the program, program stages, program indicators, data elements, tracked entity attributes, dashboards and indicators|
+|Data entry|Users in this group are able to enter data only|Enable data permissions to the program and program stages|
  
 ## PSI user groups
 [Back to top](#content)
