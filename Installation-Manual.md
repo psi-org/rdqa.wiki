@@ -295,7 +295,7 @@ The following table contains the main and recommended user groups to configure i
 |**User group**|**Description**|**Sharing settings**|
 |-----------|-----------|-----------|
 |Admin| Users in this group are in charge of adding, updating and/or deleting the core elements of the system|Enable metadata permissions to the program, program stages, program indicators, data elements, tracked entity attributes, dashboards and indicators. Data permissions are not required but can be included as "view only" or "capture and view".|
-|Data entry|Users in this group are able to enter data only|Enable data permissions to the program and program stages. Metadata access shouldn't be granted.|
+|Data entry|Users in this group are able to enter data only|Enable data permissions to the program and program stages. Metadata access isn't required but can be included as view only|
  
 ## PSI user groups
 For PSI servers, there are two main user groups:
