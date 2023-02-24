@@ -21,7 +21,7 @@
   - [DHIS Android versions](#dhis-android-versions)
   - [PSI Android](#psi-android)
     - [Unique features](#unique-features)
-* [User/User Group Management](#user-management)
+* [User/User Group Management](#useruser-group-management)
 * [What's next?](#whats-next)
 
 # Server Information
