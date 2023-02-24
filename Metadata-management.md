@@ -20,6 +20,7 @@
    - [Action: Add a new Project](#action-add-a-new-project) 
    - [Action: Remove a Project](#action-remove-a-project) 
 * [Remove Donor AND/OR Project fields from the form](#remove-donor-andor-project-fields-from-the-form)
+* [PSI protocol for new metatada requirements]()
 
 # Metadata Management
 
@@ -441,5 +442,14 @@ AND/OR
     <!-- Your image -->
     <img src="https://github.com/psi-mis/rdqa/blob/main/Images/Metadata%20management/Remove%20fields%20-%20clear%20field.png"/>
 </span>
+
+[Back to top](#content)
+
+# PSI protocol for new metatada requirements
+
+PSI utilises a centralized metadata management. The primary benefit of this approach is the establishment of a single source in charge of adding any new information to the different option sets. RDQA program elements use specific naming conventions and sharings, meaning that if a change is required, it must be asked through the correct channels.
+
+If a health area, indicator, donor or project needs to be added or removed, create a ticket in the [PSI Digital Health & Monitoring Helpdesk](https://helppsi.freshdesk.com/en/support/login).
+
 
 [Back to top](#content)
