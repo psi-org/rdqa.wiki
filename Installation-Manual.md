@@ -287,17 +287,25 @@ The PSI Android app has the `Feedback` module which is a summary of all the scor
 [Back to top](#content)
 
 # User/User group Management
-DHIS2 instances support the creation of users in order to define different roles, hierarchy and information access individually. It is also possible to create user groups, which facilitates the sharing of the different elements (programs, data elementes, tracked entity attributes, etc.).
-In the current metadata package, you'll find that all objects are public, this implies that each metadata object will be accessible to all users if they have the respective roles to change metadata. It is highly recommended, once you import the package, to create user groups to grant access only to the desired users.
+DHIS2 instances support the creation of users in order to define individual roles and access to information. It is also possible to create user groups to facilitate the sharing of the different elements (programs, data elements, tracked entity attributes, etc.).
+In the current metadata package, you'll find that all objects are public, which implies that each metadata object will be accessible to all users if they have the respective roles to change metadata. It is highly recommended, once you import the package, to create user groups to grant access only to the desired users.
 
 The following table contains the main and recommended user groups to configure in your instance:
 
 |**User group**|**Description**|**Sharing settings**|
 |-----------|-----------|-----------|
-|Admin| Users in this group are in charge of adding, updating and/or deleting the core elements of the system|Enable metadata permissions to the program, program stages, program indicators, data elements, tracked entity attributes, dashboards and indicators|
-|Data entry|Users in this group are able to enter data only|Enable data permissions to the program and program stages|
+|Admin| Users in this group are in charge of adding, updating and/or deleting the core elements of the system|Enable metadata permissions to the program, program stages, program indicators, data elements, tracked entity attributes, dashboards and indicators. Data permissions are not required but can be included as "view only" or "capture and view".|
+|Data entry|Users in this group are able to enter data only|Enable data permissions to the program and program stages. Metadata access shouldn't be granted.|
  
 ## PSI user groups
+For PSI servers, there are two main user groups:
+
+|**User group**|**Permissions**|
+|-----------|-----------|
+|RDQA - Admins|Can capture and view data AND edit and view metadata of programs and program stages <br> Can edit and view metadata of data elemens <br> Can edit and view metadata of tracked entity attributes <br> Can edit and view metadata of option sets <br> Can view and edit metadata of dashboards and data visualizer charts  |
+|RDQA - Users|Can capture and view data AND view only permissions of programs and program stages <br> Can view metadata of data elemens <br> Can view metadata of tracked entity attributes <br> Can view metadata of option sets <br> Can view metadata of dashboards and data visualizer charts|
+
+
 [Back to top](#content)
 
 # What's next?
