@@ -94,6 +94,8 @@ The minimun roles for a user to import the metadata packages are summarized in t
 |--------|----|-------|-------------|------|
 |<u>**Add/Update Private**</u> <br> Legend Set <br> Program Indicator <br> Category Combo <br><br> <u>**Add/Update Public**</u><br> Indicator <br> Indicator Group <br> Indicator Type<br>|Maintenance App <br> Import-Export app <br> Browser Cache Cleaner app <br> Pivot Table app <br> Event Reports app <br> Dashboard App|Manage Program Rule|Export metadata <br> Import metadata|NA|
 
+Also, data entry users can't have more than 30 organisation units. Having too many OUs can lead to performance issues using the Android App. 
+
 [Back to top](#content)
 
 ## Installation
